@@ -1,0 +1,34 @@
+{
+  "name": "hexC",
+  "structural_sweeps": {
+    "4095": {
+      "depth": 3,
+      "temps": {
+        "0.1": {
+          "p_correct": 0.0,
+          "h_eff_mean": 4.122306762610606e-08,
+          "committed_run_mean": 5.0,
+          "committed_run_std": 0.0
+        },
+        "0.5": {
+          "p_correct": 0.0,
+          "h_eff_mean": 0.0904807448387146,
+          "committed_run_mean": 4.966666666666667,
+          "committed_run_std": 0.1795054935711501
+        },
+        "1.0": {
+          "p_correct": 0.0,
+          "h_eff_mean": 0.657874584197998,
+          "committed_run_mean": 4.566666666666666,
+          "committed_run_std": 1.0225241100118647
+        },
+        "2.0": {
+          "p_correct": 0.0,
+          "h_eff_mean": 8.79367446899414,
+          "committed_run_mean": 1.0333333333333334,
+          "committed_run_std": 1.4019827229875395
+        }
+      }
+    }
+  }
+}

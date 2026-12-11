@@ -1,0 +1,660 @@
+{
+  "pythia-160m": {
+    "d_model": 768,
+    "available_steps": [
+      "step0",
+      "step64",
+      "step256",
+      "step1000",
+      "step4000",
+      "step16000",
+      "step32000",
+      "step64000",
+      "step100000",
+      "step143000"
+    ],
+    "lid": {
+      "curve": {
+        "step0": {
+          "global_lid": 174.75957843581216,
+          "surr_mean": 165.99506180493228,
+          "surr_std": 2.6782866320040406,
+          "z": 3.2724341473196956
+        },
+        "step64": {
+          "global_lid": 175.0304178831104
+        },
+        "step256": {
+          "global_lid": 175.34652860396247
+        },
+        "step1000": {
+          "global_lid": 139.6937143979423
+        },
+        "step4000": {
+          "global_lid": 41.42989808693706,
+          "surr_mean": 132.2343789295315,
+          "surr_std": 1.6879074098777718,
+          "z": -53.797074597338224
+        },
+        "step16000": {
+          "global_lid": 37.975419674254475
+        },
+        "step32000": {
+          "global_lid": 39.76443064542827
+        },
+        "step64000": {
+          "global_lid": 38.94314526349359
+        },
+        "step100000": {
+          "global_lid": 38.00328770650301
+        },
+        "step143000": {
+          "global_lid": 38.029976473571224,
+          "surr_mean": 150.5531098982471,
+          "surr_std": 1.7958160855556695,
+          "z": -62.65849511524921
+        }
+      },
+      "slope_p2": -70.88236024535564,
+      "slope_p3": -0.8009205395422527,
+      "ratio": 88.50111433759307
+    },
+    "bnd": {
+      "curve": {
+        "step0": {
+          "bnd_align": 0.016020891888183543,
+          "excess": -0.01277028723442775,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        },
+        "step64": {
+          "bnd_align": 0.014779838240065147,
+          "excess": -0.014011340882546146,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        },
+        "step256": {
+          "bnd_align": 0.014939160711946897,
+          "excess": -0.013852018410664396,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        },
+        "step1000": {
+          "bnd_align": 0.12240760414279066,
+          "excess": 0.09361642502017936,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        },
+        "step4000": {
+          "bnd_align": 0.14667004812508821,
+          "excess": 0.11787886900247692,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        },
+        "step16000": {
+          "bnd_align": 0.11442511370405554,
+          "excess": 0.08563393458144425,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        },
+        "step32000": {
+          "bnd_align": 0.12653324003331362,
+          "excess": 0.09774206091070232,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        },
+        "step64000": {
+          "bnd_align": 0.14433607645332813,
+          "excess": 0.11554489733071684,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        },
+        "step100000": {
+          "bnd_align": 0.11016724649816752,
+          "excess": 0.08137606737555622,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        },
+        "step143000": {
+          "bnd_align": 0.09703016346902586,
+          "excess": 0.06823898434641457,
+          "n_strata": 20,
+          "random_baseline": 0.028791179122611293
+        }
+      },
+      "peak_step": "step4000",
+      "peak_val": 0.14667004812508821,
+      "random_baseline": 0.028791179122611293
+    },
+    "geo": {
+      "n_vocab": 50304,
+      "d_model": 768,
+      "n_switchboard": 2516,
+      "bnd_thresh": 0.7654258161783218,
+      "switchboard": [
+        {
+          "id": 50298,
+          "string": "",
+          "cross_dist": 0.12905150651931763,
+          "stratum": 19
+        },
+        {
+          "id": 32972,
+          "string": "\n\n            ",
+          "cross_dist": 0.12905660271644592,
+          "stratum": 19
+        },
+        {
+          "id": 30871,
+          "string": "\n\n              ",
+          "cross_dist": 0.129057839512825,
+          "stratum": 19
+        },
+        {
+          "id": 41499,
+          "string": "\r\r         ",
+          "cross_dist": 0.12907114624977112,
+          "stratum": 19
+        },
+        {
+          "id": 39992,
+          "string": "\n                                                ",
+          "cross_dist": 0.12909750640392303,
+          "stratum": 19
+        },
+        {
+          "id": 37293,
+          "string": "\n\n\n      ",
+          "cross_dist": 0.12913042306900024,
+          "stratum": 19
+        },
+        {
+          "id": 47245,
+          "string": "       \n ",
+          "cross_dist": 0.1291445791721344,
+          "stratum": 19
+        },
+        {
+          "id": 47231,
+          "string": " \n        ",
+          "cross_dist": 0.129169300198555,
+          "stratum": 19
+        },
+        {
+          "id": 50289,
+          "string": "",
+          "cross_dist": 0.12918339669704437,
+          "stratum": 19
+        },
+        {
+          "id": 23913,
+          "string": "                                                       ",
+          "cross_dist": 0.1291978508234024,
+          "stratum": 19
+        },
+        {
+          "id": 1085,
+          "string": "                                                                ",
+          "cross_dist": 0.12925155460834503,
+          "stratum": 19
+        },
+        {
+          "id": 44652,
+          "string": "                                                                             ",
+          "cross_dist": 0.12925539910793304,
+          "stratum": 19
+        },
+        {
+          "id": 349,
+          "string": "                ",
+          "cross_dist": 0.12926526367664337,
+          "stratum": 19
+        },
+        {
+          "id": 25835,
+          "string": "\n                                                                                                                                ",
+          "cross_dist": 0.12927153706550598,
+          "stratum": 19
+        },
+        {
+          "id": 50296,
+          "string": "",
+          "cross_dist": 0.12927325069904327,
+          "stratum": 19
+        },
+        {
+          "id": 24356,
+          "string": "                                                      ",
+          "cross_dist": 0.12927640974521637,
+          "stratum": 19
+        },
+        {
+          "id": 477,
+          "string": "\n   ",
+          "cross_dist": 0.12927961349487305,
+          "stratum": 19
+        },
+        {
+          "id": 20102,
+          "string": "\n                            ",
+          "cross_dist": 0.129283145070076,
+          "stratum": 19
+        },
+        {
+          "id": 49176,
+          "string": "        \n ",
+          "cross_dist": 0.12928691506385803,
+          "stratum": 19
+        },
+        {
+          "id": 11475,
+          "string": "\n\n               ",
+          "cross_dist": 0.12928934395313263,
+          "stratum": 19
+        },
+        {
+          "id": 29942,
+          "string": "\n                                      ",
+          "cross_dist": 0.12931673228740692,
+          "stratum": 19
+        },
+        {
+          "id": 33235,
+          "string": "\r\n        ",
+          "cross_dist": 0.12932255864143372,
+          "stratum": 19
+        },
+        {
+          "id": 3263,
+          "string": "\n                                ",
+          "cross_dist": 0.12933242321014404,
+          "stratum": 19
+        },
+        {
+          "id": 467,
+          "string": "       ",
+          "cross_dist": 0.1293337494134903,
+          "stratum": 19
+        },
+        {
+          "id": 50299,
+          "string": "",
+          "cross_dist": 0.1293400675058365,
+          "stratum": 19
+        },
+        {
+          "id": 48303,
+          "string": "                                                                               ",
+          "cross_dist": 0.12934249639511108,
+          "stratum": 19
+        },
+        {
+          "id": 50300,
+          "string": "",
+          "cross_dist": 0.12934641540050507,
+          "stratum": 19
+        },
+        {
+          "id": 36321,
+          "string": "                                                                 ",
+          "cross_dist": 0.12934716045856476,
+          "stratum": 19
+        },
+        {
+          "id": 50291,
+          "string": "",
+          "cross_dist": 0.12935729324817657,
+          "stratum": 19
+        },
+        {
+          "id": 46336,
+          "string": "\n            \n           ",
+          "cross_dist": 0.12935879826545715,
+          "stratum": 19
+        }
+      ],
+      "strata": {
+        "0": {
+          "size": 2011,
+          "interior_sample": [
+            " 112",
+            " 68",
+            "112",
+            " 69",
+            " 2000",
+            " 138",
+            "001",
+            " 212",
+            " 180",
+            " 99",
+            " 510",
+            " 134"
+          ]
+        },
+        "1": {
+          "size": 2318,
+          "interior_sample": [
+            " photo",
+            " fruit",
+            " cup",
+            " fruits",
+            " fuel",
+            " tree",
+            " mail",
+            " resort",
+            " wood",
+            " apple",
+            " silver",
+            " kg"
+          ]
+        },
+        "2": {
+          "size": 2120,
+          "interior_sample": [
+            " mild",
+            " rich",
+            " superior",
+            "small",
+            " native",
+            " upper",
+            " formal",
+            " strict",
+            " fatal",
+            "white",
+            " normal",
+            " fair"
+          ]
+        },
+        "3": {
+          "size": 2784,
+          "interior_sample": [
+            " urinary",
+            "mg",
+            " immunoglobulin",
+            " mg",
+            "smallcaps",
+            " interferon",
+            " cDNA",
+            " glucose",
+            " graft",
+            " interleukin",
+            " insulin",
+            " blot"
+          ]
+        },
+        "4": {
+          "size": 2030,
+          "interior_sample": [
+            "Its",
+            " anywhere",
+            "Would",
+            "except",
+            " none",
+            " twenty",
+            " sixth",
+            " tenth",
+            " therein",
+            "about",
+            " overnight",
+            " Sixth"
+          ]
+        },
+        "5": {
+          "size": 1525,
+          "interior_sample": [
+            " ao",
+            " om",
+            " todo",
+            " pas",
+            "¿",
+            " til",
+            " entre",
+            " dell",
+            " ich",
+            " nel",
+            " au",
+            " alla"
+          ]
+        },
+        "6": {
+          "size": 1793,
+          "interior_sample": [
+            "John",
+            " Stephen",
+            " Kim",
+            " Lee",
+            " Joseph",
+            " James",
+            " Rick",
+            " Simon",
+            " Van",
+            " Ian",
+            " Allen",
+            " Dave"
+          ]
+        },
+        "7": {
+          "size": 3122,
+          "interior_sample": [
+            " preference",
+            " habit",
+            " penalty",
+            " gender",
+            " consent",
+            " verdict",
+            " fate",
+            " liability",
+            "trial",
+            " birth",
+            " division",
+            " consensus"
+          ]
+        },
+        "8": {
+          "size": 2386,
+          "interior_sample": [
+            " IV",
+            "PD",
+            "CL",
+            "DR",
+            " DE",
+            "EC",
+            " AS",
+            "COM",
+            " CF",
+            "TR",
+            "CF",
+            " ST"
+          ]
+        },
+        "9": {
+          "size": 2704,
+          "interior_sample": [
+            " Wind",
+            " Notes",
+            " Patent",
+            " Stock",
+            " Day",
+            "Up",
+            " Land",
+            " Top",
+            "Notes",
+            "Begin",
+            " Box",
+            "Sex"
+          ]
+        },
+        "10": {
+          "size": 1911,
+          "interior_sample": [
+            " \"(",
+            "[^",
+            " ^{",
+            " ^",
+            " CIRCUIT",
+            " \n\n",
+            ".(",
+            " $|",
+            " $$(",
+            "){#",
+            "~,",
+            " \\>"
+          ]
+        },
+        "11": {
+          "size": 1965,
+          "interior_sample": [
+            " atom",
+            " sum",
+            " dual",
+            " triple",
+            " mass",
+            " star",
+            " pairs",
+            " delta",
+            " phase",
+            " genus",
+            " partition",
+            " cm"
+          ]
+        },
+        "12": {
+          "size": 5758,
+          "interior_sample": [
+            " vol",
+            " cal",
+            " cant",
+            " cert",
+            " ass",
+            " ob",
+            " tal",
+            " pol",
+            " dep",
+            " prem",
+            " cas",
+            " prof"
+          ]
+        },
+        "13": {
+          "size": 1787,
+          "interior_sample": [
+            " spell",
+            " stretch",
+            " drawn",
+            " nod",
+            " slice",
+            " hint",
+            " sneak",
+            " lay",
+            " pick",
+            " blow",
+            " press",
+            " repeat"
+          ]
+        },
+        "14": {
+          "size": 5684,
+          "interior_sample": [
+            "ok",
+            "ty",
+            "gan",
+            "ass",
+            "ral",
+            "orn",
+            "iff",
+            "ush",
+            "ull",
+            "ild",
+            "ash",
+            "ued"
+          ]
+        },
+        "15": {
+          "size": 2656,
+          "interior_sample": [
+            " attributed",
+            " directed",
+            " operating",
+            " registered",
+            " dated",
+            " producing",
+            " paired",
+            " affirmed",
+            " incorporated",
+            " relate",
+            " assigned",
+            " maintained"
+          ]
+        },
+        "16": {
+          "size": 567,
+          "interior_sample": [
+            "'],",
+            ".),",
+            "}}}$",
+            "）",
+            "').",
+            "}))",
+            ")})",
+            "'))",
+            "%)",
+            "}})",
+            "$)",
+            "%),"
+          ]
+        },
+        "17": {
+          "size": 1627,
+          "interior_sample": [
+            " German",
+            " north",
+            "Supreme",
+            " Gulf",
+            " east",
+            " Texas",
+            " Swiss",
+            "Islam",
+            " Czech",
+            " Syrian",
+            " Brazil",
+            " Korean"
+          ]
+        },
+        "18": {
+          "size": 1507,
+          "interior_sample": [
+            " hero",
+            "Appellant",
+            " uncle",
+            " cousin",
+            " chief",
+            " affiliate",
+            " lord",
+            " author",
+            " teen",
+            " Judge",
+            " merchant",
+            " COURT"
+          ]
+        },
+        "19": {
+          "size": 4049,
+          "interior_sample": [
+            " url",
+            "export",
+            " func",
+            "module",
+            "find",
+            "collect",
+            "etc",
+            "document",
+            "amsmath",
+            "toString",
+            "interface",
+            "usepackage"
+          ]
+        }
+      }
+    }
+  }
+}

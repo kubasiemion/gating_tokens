@@ -1,0 +1,2761 @@
+{
+  "size": "14m",
+  "model": "pythia-14m",
+  "results": [
+    {
+      "step": "step0",
+      "sequences": {
+        "seqA": {
+          "n_tokens": 1650,
+          "n_gates": 393,
+          "gate_density": 23.81818181818182,
+          "span_median": 4.0,
+          "span_mean": 4.183673469387755,
+          "span_p95": 8.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.8545918367346939,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9,
+              "depth": 1,
+              "H_first": 10.5358247756958,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 6,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  5,
+                  6,
+                  5,
+                  4,
+                  2
+                ],
+                "trough_H": [
+                  10.7312,
+                  10.209,
+                  10.5254,
+                  10.4591,
+                  10.2105
+                ],
+                "gate_offsets": [
+                  -9,
+                  -4,
+                  2,
+                  7,
+                  11,
+                  13
+                ],
+                "gate_H_peaks": [
+                  11.7583,
+                  11.1315,
+                  11.7593,
+                  11.1306,
+                  11.3919,
+                  11.7593
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            },
+            {
+              "n": 99,
+              "depth": 2,
+              "H_first": 11.220215797424316,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 8,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  2,
+                  8,
+                  3,
+                  5,
+                  4,
+                  2,
+                  3
+                ],
+                "trough_H": [
+                  10.2027,
+                  10.4703,
+                  10.2032,
+                  10.5475,
+                  10.3585,
+                  10.2042,
+                  10.4914
+                ],
+                "gate_offsets": [
+                  -10,
+                  -8,
+                  0,
+                  3,
+                  8,
+                  12,
+                  14,
+                  17
+                ],
+                "gate_H_peaks": [
+                  11.3059,
+                  11.7652,
+                  11.2202,
+                  11.7647,
+                  11.1422,
+                  11.5318,
+                  11.7633,
+                  11.5304
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqB": {
+          "n_tokens": 1545,
+          "n_gates": 361,
+          "gate_density": 23.36569579288026,
+          "span_median": 4.0,
+          "span_mean": 4.277777777777778,
+          "span_p95": 8.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.7111111111111111,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 999,
+              "depth": 3,
+              "H_first": 11.66455364227295,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 8,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  2,
+                  3,
+                  5,
+                  3,
+                  8,
+                  2,
+                  2
+                ],
+                "trough_H": [
+                  10.3237,
+                  10.8982,
+                  10.1968,
+                  10.3208,
+                  10.2003,
+                  10.1873,
+                  10.3188
+                ],
+                "gate_offsets": [
+                  -10,
+                  -8,
+                  -5,
+                  0,
+                  3,
+                  11,
+                  13,
+                  15
+                ],
+                "gate_H_peaks": [
+                  11.2232,
+                  11.7948,
+                  11.2248,
+                  11.6646,
+                  11.7919,
+                  11.219,
+                  11.921,
+                  11.7894
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqC": {
+          "n_tokens": 1558,
+          "n_gates": 362,
+          "gate_density": 23.23491655969191,
+          "span_median": 4.0,
+          "span_mean": 4.2908587257617725,
+          "span_p95": 8.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.7008310249307479,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9999,
+              "depth": 4,
+              "H_first": 11.781852722167969,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 10,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  3,
+                  3,
+                  3,
+                  5,
+                  3,
+                  3,
+                  2,
+                  2
+                ],
+                "trough_H": [
+                  10.3287,
+                  9.1855,
+                  10.6836,
+                  10.4654,
+                  10.3272,
+                  10.8271,
+                  10.4654,
+                  10.7902,
+                  10.3253
+                ],
+                "gate_offsets": [
+                  -12,
+                  -9,
+                  -6,
+                  -3,
+                  0,
+                  5,
+                  8,
+                  11,
+                  13,
+                  15
+                ],
+                "gate_H_peaks": [
+                  11.5376,
+                  11.8529,
+                  11.5404,
+                  11.2255,
+                  11.7819,
+                  12.0693,
+                  11.2254,
+                  11.2561,
+                  11.2052,
+                  11.8544
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "step64",
+      "sequences": {
+        "seqA": {
+          "n_tokens": 1650,
+          "n_gates": 469,
+          "gate_density": 28.424242424242426,
+          "span_median": 3.0,
+          "span_mean": 3.5106837606837606,
+          "span_p95": 7.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.8803418803418803,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9,
+              "depth": 1,
+              "H_first": 9.495658874511719,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 6,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  4,
+                  7,
+                  4,
+                  7,
+                  4
+                ],
+                "trough_H": [
+                  8.4872,
+                  5.9828,
+                  8.2383,
+                  5.9828,
+                  8.5164
+                ],
+                "gate_offsets": [
+                  -8,
+                  -4,
+                  3,
+                  7,
+                  14,
+                  18
+                ],
+                "gate_H_peaks": [
+                  11.0719,
+                  11.7099,
+                  11.0721,
+                  11.7103,
+                  11.0723,
+                  11.7113
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            },
+            {
+              "n": 99,
+              "depth": 2,
+              "H_first": 10.905807495117188,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 9,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  7,
+                  4
+                ],
+                "trough_H": [
+                  10.5296,
+                  8.4309,
+                  10.3936,
+                  5.9789,
+                  10.5272,
+                  8.2197,
+                  5.979,
+                  8.6387
+                ],
+                "gate_offsets": [
+                  -8,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  14,
+                  18
+                ],
+                "gate_H_peaks": [
+                  11.0716,
+                  11.0126,
+                  11.7104,
+                  10.9058,
+                  11.0724,
+                  10.8513,
+                  11.7109,
+                  11.0723,
+                  11.7104
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqB": {
+          "n_tokens": 1545,
+          "n_gates": 432,
+          "gate_density": 27.96116504854369,
+          "span_median": 4.0,
+          "span_mean": 3.5684454756380513,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.988399071925754,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 999,
+              "depth": 3,
+              "H_first": 11.748425483703613,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 9,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  4,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  4,
+                  2
+                ],
+                "trough_H": [
+                  8.4944,
+                  10.324,
+                  5.9585,
+                  10.5377,
+                  8.5125,
+                  10.3259,
+                  5.9585,
+                  10.5377
+                ],
+                "gate_offsets": [
+                  -8,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  15,
+                  17
+                ],
+                "gate_H_peaks": [
+                  11.0618,
+                  11.6612,
+                  11.7484,
+                  11.0625,
+                  11.5614,
+                  11.6616,
+                  10.9164,
+                  11.0626,
+                  10.8423
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqC": {
+          "n_tokens": 1558,
+          "n_gates": 445,
+          "gate_density": 28.562259306803593,
+          "span_median": 3.0,
+          "span_mean": 3.490990990990991,
+          "span_p95": 8.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.9414414414414415,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9999,
+              "depth": 4,
+              "H_first": 11.547779083251953,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  3,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  5,
+                  3,
+                  3
+                ],
+                "trough_H": [
+                  5.9897,
+                  10.337,
+                  8.1925,
+                  10.3801,
+                  5.9897,
+                  10.5245,
+                  8.3599,
+                  10.3802,
+                  5.9897,
+                  10.5252
+                ],
+                "gate_offsets": [
+                  -12,
+                  -9,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  12,
+                  15,
+                  18
+                ],
+                "gate_H_peaks": [
+                  11.7964,
+                  11.1385,
+                  11.7969,
+                  11.729,
+                  11.5478,
+                  11.1392,
+                  11.8072,
+                  11.727,
+                  11.1697,
+                  11.1387,
+                  11.1693
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "step128",
+      "sequences": {
+        "seqA": {
+          "n_tokens": 1650,
+          "n_gates": 544,
+          "gate_density": 32.96969696969697,
+          "span_median": 3.0,
+          "span_mean": 3.0257826887661143,
+          "span_p95": 4.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.9705340699815838,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9,
+              "depth": 1,
+              "H_first": 8.542520523071289,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 10,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  2,
+                  2,
+                  7,
+                  4,
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "trough_H": [
+                  3.815,
+                  9.8276,
+                  7.4072,
+                  3.8149,
+                  7.6243,
+                  9.5749,
+                  3.8149,
+                  9.8259,
+                  7.2899
+                ],
+                "gate_offsets": [
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  3,
+                  7,
+                  11,
+                  14,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  11.4165,
+                  10.7716,
+                  11.3176,
+                  11.7325,
+                  10.7712,
+                  11.732,
+                  10.8679,
+                  10.7719,
+                  10.6661,
+                  11.732
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            },
+            {
+              "n": 99,
+              "depth": 2,
+              "H_first": 10.515180587768555,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 12,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "trough_H": [
+                  3.8115,
+                  9.8302,
+                  7.3249,
+                  9.5739,
+                  3.8115,
+                  9.8287,
+                  7.1802,
+                  9.5749,
+                  3.8114,
+                  9.8297,
+                  7.81
+                ],
+                "gate_offsets": [
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  14,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  10.6067,
+                  10.7719,
+                  10.9333,
+                  11.7305,
+                  10.5152,
+                  10.7722,
+                  10.4614,
+                  11.7304,
+                  10.3351,
+                  10.7722,
+                  10.2246,
+                  11.7304
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqB": {
+          "n_tokens": 1545,
+          "n_gates": 439,
+          "gate_density": 28.41423948220065,
+          "span_median": 4.0,
+          "span_mean": 3.5159817351598175,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 999,
+              "depth": 3,
+              "H_first": 11.11094856262207,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  4,
+                  2
+                ],
+                "trough_H": [
+                  3.91,
+                  9.7152,
+                  7.8412,
+                  9.5884,
+                  3.9101,
+                  9.7153,
+                  7.4146,
+                  9.5898,
+                  3.9063,
+                  9.7169
+                ],
+                "gate_offsets": [
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  15,
+                  17
+                ],
+                "gate_H_peaks": [
+                  10.4721,
+                  10.7479,
+                  10.2303,
+                  11.6845,
+                  11.1109,
+                  10.7476,
+                  11.0203,
+                  11.6841,
+                  10.6824,
+                  10.7478,
+                  10.5155
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqC": {
+          "n_tokens": 1558,
+          "n_gates": 477,
+          "gate_density": 30.61617458279846,
+          "span_median": 3.0,
+          "span_mean": 3.2626050420168067,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9999,
+              "depth": 4,
+              "H_first": 11.044803619384766,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  3,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  4,
+                  2
+                ],
+                "trough_H": [
+                  3.8747,
+                  9.7703,
+                  6.9838,
+                  9.6408,
+                  3.8785,
+                  9.7703,
+                  7.3124,
+                  9.6403,
+                  3.8748,
+                  9.7714
+                ],
+                "gate_offsets": [
+                  -12,
+                  -9,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  15,
+                  17
+                ],
+                "gate_H_peaks": [
+                  11.6686,
+                  10.7978,
+                  11.6677,
+                  11.732,
+                  11.0448,
+                  10.7989,
+                  11.5187,
+                  11.7311,
+                  10.5913,
+                  10.7988,
+                  10.5006
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "step256",
+      "sequences": {
+        "seqA": {
+          "n_tokens": 1650,
+          "n_gates": 599,
+          "gate_density": 36.303030303030305,
+          "span_median": 2.5,
+          "span_mean": 2.750836120401338,
+          "span_p95": 4.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9,
+              "depth": 1,
+              "H_first": 7.265831470489502,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 12,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "trough_H": [
+                  2.2685,
+                  6.4105,
+                  2.6017,
+                  6.5626,
+                  2.2787,
+                  6.408,
+                  3.4658,
+                  6.5626,
+                  2.2819,
+                  6.4076,
+                  3.8189
+                ],
+                "gate_offsets": [
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  14,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  10.1915,
+                  9.7374,
+                  10.5222,
+                  12.4047,
+                  8.8763,
+                  9.7394,
+                  9.1777,
+                  12.4074,
+                  10.4342,
+                  9.7379,
+                  10.6518,
+                  12.4088
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            },
+            {
+              "n": 99,
+              "depth": 2,
+              "H_first": 8.876310348510742,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 12,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "trough_H": [
+                  2.2685,
+                  6.4105,
+                  2.6017,
+                  6.5626,
+                  2.2787,
+                  6.408,
+                  3.4658,
+                  6.5626,
+                  2.2819,
+                  6.4076,
+                  3.8189
+                ],
+                "gate_offsets": [
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  14,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  10.1915,
+                  9.7374,
+                  10.5222,
+                  12.4047,
+                  8.8763,
+                  9.7394,
+                  9.1777,
+                  12.4074,
+                  10.4342,
+                  9.7379,
+                  10.6518,
+                  12.4088
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqB": {
+          "n_tokens": 1545,
+          "n_gates": 479,
+          "gate_density": 31.00323624595469,
+          "span_median": 3.0,
+          "span_mean": 3.221757322175732,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 999,
+              "depth": 3,
+              "H_first": 10.581571578979492,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  4,
+                  2
+                ],
+                "trough_H": [
+                  2.4614,
+                  6.2737,
+                  4.7756,
+                  6.578,
+                  2.4613,
+                  6.2756,
+                  3.6724,
+                  6.578,
+                  2.3317,
+                  6.2793
+                ],
+                "gate_offsets": [
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  15,
+                  17
+                ],
+                "gate_H_peaks": [
+                  11.3149,
+                  9.6674,
+                  11.3423,
+                  12.4032,
+                  10.5816,
+                  9.668,
+                  10.6543,
+                  12.408,
+                  8.9459,
+                  9.6711,
+                  9.1897
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqC": {
+          "n_tokens": 1558,
+          "n_gates": 479,
+          "gate_density": 30.744544287548138,
+          "span_median": 3.0,
+          "span_mean": 3.2468619246861925,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9999,
+              "depth": 4,
+              "H_first": 11.960603713989258,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  3,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  4,
+                  2
+                ],
+                "trough_H": [
+                  2.5074,
+                  6.3857,
+                  2.7124,
+                  6.5763,
+                  2.5039,
+                  6.3857,
+                  3.3578,
+                  6.5744,
+                  2.4934,
+                  6.3862
+                ],
+                "gate_offsets": [
+                  -12,
+                  -9,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  15,
+                  17
+                ],
+                "gate_H_peaks": [
+                  11.6108,
+                  9.7368,
+                  11.6108,
+                  12.3746,
+                  11.9606,
+                  9.738,
+                  12.1447,
+                  12.3738,
+                  8.8768,
+                  9.7405,
+                  9.1918
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "step512",
+      "sequences": {
+        "seqA": {
+          "n_tokens": 1650,
+          "n_gates": 599,
+          "gate_density": 36.303030303030305,
+          "span_median": 2.5,
+          "span_mean": 2.750836120401338,
+          "span_p95": 4.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9,
+              "depth": 1,
+              "H_first": 5.544072151184082,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 12,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "trough_H": [
+                  0.6656,
+                  6.0957,
+                  0.6573,
+                  3.6132,
+                  1.5731,
+                  6.1123,
+                  2.6085,
+                  3.5872,
+                  1.56,
+                  6.0732,
+                  2.7662
+                ],
+                "gate_offsets": [
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  14,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  9.4438,
+                  9.4903,
+                  10.6681,
+                  12.2027,
+                  7.3341,
+                  9.4876,
+                  7.9864,
+                  12.2504,
+                  9.849,
+                  9.4792,
+                  10.6921,
+                  12.1707
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            },
+            {
+              "n": 99,
+              "depth": 2,
+              "H_first": 7.334085464477539,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 12,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "trough_H": [
+                  0.6656,
+                  6.0957,
+                  0.6573,
+                  3.6132,
+                  1.5731,
+                  6.1123,
+                  2.6085,
+                  3.5872,
+                  1.56,
+                  6.0732,
+                  2.7662
+                ],
+                "gate_offsets": [
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  14,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  9.4438,
+                  9.4903,
+                  10.6681,
+                  12.2027,
+                  7.3341,
+                  9.4876,
+                  7.9864,
+                  12.2504,
+                  9.849,
+                  9.4792,
+                  10.6921,
+                  12.1707
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqB": {
+          "n_tokens": 1545,
+          "n_gates": 480,
+          "gate_density": 31.06796116504854,
+          "span_median": 3.0,
+          "span_mean": 3.219206680584551,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 999,
+              "depth": 3,
+              "H_first": 9.454336166381836,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  2,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  4,
+                  2
+                ],
+                "trough_H": [
+                  2.0568,
+                  5.8781,
+                  1.8513,
+                  4.063,
+                  1.9323,
+                  5.724,
+                  1.6826,
+                  3.9183,
+                  0.3352,
+                  5.865
+                ],
+                "gate_offsets": [
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  15,
+                  17
+                ],
+                "gate_H_peaks": [
+                  12.3487,
+                  9.3167,
+                  13.5893,
+                  11.9868,
+                  9.4543,
+                  9.5969,
+                  10.1572,
+                  12.0739,
+                  6.916,
+                  9.5677,
+                  7.7047
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqC": {
+          "n_tokens": 1558,
+          "n_gates": 480,
+          "gate_density": 30.80872913992298,
+          "span_median": 3.0,
+          "span_mean": 3.2463465553235906,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9999,
+              "depth": 4,
+              "H_first": 11.163806915283203,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  3,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  4,
+                  4,
+                  2
+                ],
+                "trough_H": [
+                  1.416,
+                  6.0373,
+                  1.3275,
+                  4.0678,
+                  0.8139,
+                  6.0191,
+                  0.8356,
+                  4.0726,
+                  2.5243,
+                  6.0969
+                ],
+                "gate_offsets": [
+                  -12,
+                  -9,
+                  -6,
+                  -4,
+                  0,
+                  3,
+                  5,
+                  7,
+                  11,
+                  15,
+                  17
+                ],
+                "gate_H_peaks": [
+                  11.0816,
+                  9.2495,
+                  11.149,
+                  12.1991,
+                  11.1638,
+                  9.3145,
+                  11.6299,
+                  12.0049,
+                  7.0445,
+                  9.8365,
+                  7.7595
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "step1000",
+      "sequences": {
+        "seqA": {
+          "n_tokens": 1650,
+          "n_gates": 736,
+          "gate_density": 44.6060606060606,
+          "span_median": 2.0,
+          "span_mean": 2.240816326530612,
+          "span_p95": 3.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9,
+              "depth": 1,
+              "H_first": 4.519105911254883,
+              "committed_run": 0,
+              "approach_width": 8,
+              "burst": {
+                "n_gates": 15,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  2,
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2
+                ],
+                "trough_H": [
+                  1.6569,
+                  2.8859,
+                  0.3192,
+                  5.0711,
+                  0.6546,
+                  1.6527,
+                  3.0514,
+                  0.2389,
+                  5.0857,
+                  0.8282,
+                  1.692,
+                  2.9674,
+                  0.3394,
+                  5.0969
+                ],
+                "gate_offsets": [
+                  -13,
+                  -11,
+                  -9,
+                  -6,
+                  -4,
+                  -2,
+                  0,
+                  2,
+                  5,
+                  7,
+                  9,
+                  11,
+                  13,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  12.3381,
+                  4.7032,
+                  9.5836,
+                  6.5296,
+                  8.8968,
+                  13.7223,
+                  4.5743,
+                  9.4289,
+                  6.5466,
+                  9.0505,
+                  12.4361,
+                  4.6192,
+                  9.9476,
+                  6.4853,
+                  9.0616
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            },
+            {
+              "n": 99,
+              "depth": 2,
+              "H_first": 5.421627044677734,
+              "committed_run": 0,
+              "approach_width": 8,
+              "burst": {
+                "n_gates": 15,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2,
+                  2
+                ],
+                "trough_H": [
+                  3.0261,
+                  0.1457,
+                  5.3159,
+                  0.1084,
+                  1.6658,
+                  2.9288,
+                  0.9666,
+                  5.3011,
+                  0.8471,
+                  1.7043,
+                  2.9141,
+                  0.6506,
+                  5.141,
+                  0.8931
+                ],
+                "gate_offsets": [
+                  -13,
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  -2,
+                  0,
+                  3,
+                  5,
+                  7,
+                  9,
+                  11,
+                  14,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  4.9873,
+                  8.2179,
+                  6.5874,
+                  7.8726,
+                  13.9962,
+                  4.9068,
+                  5.4216,
+                  6.5258,
+                  5.7007,
+                  12.5776,
+                  5.0911,
+                  7.8865,
+                  6.5841,
+                  7.3319,
+                  12.3837
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqB": {
+          "n_tokens": 1545,
+          "n_gates": 599,
+          "gate_density": 38.77022653721683,
+          "span_median": 3.0,
+          "span_mean": 2.5752508361204014,
+          "span_p95": 3.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 999,
+              "depth": 3,
+              "H_first": 8.810200691223145,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 14,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  3,
+                  3,
+                  3
+                ],
+                "trough_H": [
+                  3.0433,
+                  1.2839,
+                  4.803,
+                  0.7152,
+                  1.9802,
+                  2.9972,
+                  0.4593,
+                  4.6345,
+                  1.2104,
+                  1.8262,
+                  2.9329,
+                  0.6822,
+                  4.7694
+                ],
+                "gate_offsets": [
+                  -13,
+                  -11,
+                  -8,
+                  -6,
+                  -4,
+                  -2,
+                  0,
+                  3,
+                  5,
+                  7,
+                  9,
+                  12,
+                  15,
+                  18
+                ],
+                "gate_H_peaks": [
+                  4.924,
+                  10.8434,
+                  6.9756,
+                  11.3477,
+                  13.074,
+                  4.7087,
+                  8.8102,
+                  6.9989,
+                  8.5473,
+                  12.4912,
+                  4.8542,
+                  6.977,
+                  6.9045,
+                  6.4925
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqC": {
+          "n_tokens": 1558,
+          "n_gates": 598,
+          "gate_density": 38.382541720154045,
+          "span_median": 3.0,
+          "span_mean": 2.6013400335008376,
+          "span_p95": 4.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9999,
+              "depth": 4,
+              "H_first": 10.005467414855957,
+              "committed_run": 0,
+              "approach_width": 10,
+              "burst": {
+                "n_gates": 13,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  3,
+                  3,
+                  2,
+                  2,
+                  2,
+                  3,
+                  2,
+                  2,
+                  2,
+                  3,
+                  3,
+                  3
+                ],
+                "trough_H": [
+                  1.0031,
+                  4.8162,
+                  0.8913,
+                  2.2763,
+                  3.4069,
+                  0.3364,
+                  4.6409,
+                  0.8686,
+                  2.341,
+                  3.2973,
+                  0.6672,
+                  4.7219
+                ],
+                "gate_offsets": [
+                  -12,
+                  -9,
+                  -6,
+                  -4,
+                  -2,
+                  0,
+                  3,
+                  5,
+                  7,
+                  9,
+                  12,
+                  15,
+                  18
+                ],
+                "gate_H_peaks": [
+                  9.4316,
+                  6.7502,
+                  9.8841,
+                  12.7745,
+                  4.8156,
+                  10.0055,
+                  6.892,
+                  8.2876,
+                  12.2364,
+                  4.9532,
+                  9.3976,
+                  7.1008,
+                  7.967
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "step2000",
+      "sequences": {
+        "seqA": {
+          "n_tokens": 1650,
+          "n_gates": 459,
+          "gate_density": 27.81818181818182,
+          "span_median": 4.0,
+          "span_mean": 3.591703056768559,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9,
+              "depth": 1,
+              "H_first": 3.9244019985198975,
+              "committed_run": 2,
+              "approach_width": 5,
+              "burst": {
+                "n_gates": 9,
+                "burst_order": 9,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  5,
+                  2,
+                  4,
+                  5,
+                  2,
+                  4,
+                  5,
+                  2
+                ],
+                "trough_H": [
+                  0.0039,
+                  0.004,
+                  0.0367,
+                  0.01,
+                  0.0092,
+                  0.0409,
+                  0.0108,
+                  0.0201
+                ],
+                "gate_offsets": [
+                  -11,
+                  -6,
+                  -4,
+                  0,
+                  5,
+                  7,
+                  11,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  4.8445,
+                  5.0486,
+                  12.461,
+                  3.8972,
+                  3.9752,
+                  12.4901,
+                  4.0847,
+                  4.2531,
+                  12.6821
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            },
+            {
+              "n": 99,
+              "depth": 2,
+              "H_first": 4.782337188720703,
+              "committed_run": 2,
+              "approach_width": 2,
+              "burst": {
+                "n_gates": 9,
+                "burst_order": 9,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  5,
+                  2,
+                  4,
+                  5,
+                  2,
+                  4,
+                  5,
+                  2
+                ],
+                "trough_H": [
+                  0.0031,
+                  0.0024,
+                  0.0322,
+                  0.0258,
+                  0.0264,
+                  0.0378,
+                  0.0101,
+                  0.0093
+                ],
+                "gate_offsets": [
+                  -11,
+                  -6,
+                  -4,
+                  0,
+                  5,
+                  7,
+                  11,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  4.8093,
+                  5.0775,
+                  13.0756,
+                  4.7823,
+                  4.8481,
+                  11.198,
+                  4.6213,
+                  4.8782,
+                  12.7034
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqB": {
+          "n_tokens": 1545,
+          "n_gates": 370,
+          "gate_density": 23.948220064724918,
+          "span_median": 5.0,
+          "span_mean": 4.173441734417344,
+          "span_p95": 6.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.7262872628726287,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 999,
+              "depth": 3,
+              "H_first": 9.258783340454102,
+              "committed_run": 1,
+              "approach_width": 3,
+              "burst": {
+                "n_gates": 8,
+                "burst_order": 8,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  5,
+                  2,
+                  4,
+                  5,
+                  2,
+                  5,
+                  6
+                ],
+                "trough_H": [
+                  0.0095,
+                  0.0076,
+                  0.0379,
+                  0.0109,
+                  0.0092,
+                  0.0501,
+                  0.0057
+                ],
+                "gate_offsets": [
+                  -11,
+                  -6,
+                  -4,
+                  0,
+                  5,
+                  7,
+                  12,
+                  18
+                ],
+                "gate_H_peaks": [
+                  9.3414,
+                  9.286,
+                  11.2287,
+                  9.2588,
+                  9.2591,
+                  10.5645,
+                  5.6929,
+                  4.9234
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqC": {
+          "n_tokens": 1558,
+          "n_gates": 369,
+          "gate_density": 23.684210526315788,
+          "span_median": 5.0,
+          "span_mean": 4.220108695652174,
+          "span_p95": 6.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.7690217391304348,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9999,
+              "depth": 4,
+              "H_first": 8.825607299804688,
+              "committed_run": 1,
+              "approach_width": 4,
+              "burst": {
+                "n_gates": 8,
+                "burst_order": 8,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  6,
+                  2,
+                  4,
+                  5,
+                  2,
+                  5,
+                  6
+                ],
+                "trough_H": [
+                  0.0106,
+                  0.0149,
+                  0.0399,
+                  0.0927,
+                  0.0694,
+                  0.0348,
+                  0.0128
+                ],
+                "gate_offsets": [
+                  -12,
+                  -6,
+                  -4,
+                  0,
+                  5,
+                  7,
+                  12,
+                  18
+                ],
+                "gate_H_peaks": [
+                  4.6942,
+                  4.4205,
+                  11.5605,
+                  8.8256,
+                  9.268,
+                  10.892,
+                  8.0721,
+                  6.1443
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "step4000",
+      "sequences": {
+        "seqA": {
+          "n_tokens": 1650,
+          "n_gates": 525,
+          "gate_density": 31.818181818181817,
+          "span_median": 3.0,
+          "span_mean": 3.1431297709923665,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9,
+              "depth": 1,
+              "H_first": 3.639082670211792,
+              "committed_run": 1,
+              "approach_width": 2,
+              "burst": {
+                "n_gates": 12,
+                "burst_order": 12,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  2,
+                  3,
+                  2,
+                  4,
+                  2,
+                  3,
+                  2,
+                  4,
+                  2,
+                  3,
+                  2
+                ],
+                "trough_H": [
+                  0.0047,
+                  0.0648,
+                  0.01,
+                  0.0128,
+                  0.0041,
+                  0.0652,
+                  0.0089,
+                  0.014,
+                  0.0035,
+                  0.0642,
+                  0.0066
+                ],
+                "gate_offsets": [
+                  -11,
+                  -9,
+                  -6,
+                  -4,
+                  0,
+                  2,
+                  5,
+                  7,
+                  11,
+                  13,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  3.5616,
+                  0.5575,
+                  3.4274,
+                  4.2288,
+                  3.6448,
+                  0.6855,
+                  3.7588,
+                  4.1354,
+                  4.2256,
+                  0.6583,
+                  4.1337,
+                  4.0967
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            },
+            {
+              "n": 99,
+              "depth": 2,
+              "H_first": 4.655614852905273,
+              "committed_run": 1,
+              "approach_width": 3,
+              "burst": {
+                "n_gates": 12,
+                "burst_order": 12,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  2,
+                  3,
+                  2,
+                  4,
+                  2,
+                  3,
+                  2,
+                  4,
+                  2,
+                  3,
+                  2
+                ],
+                "trough_H": [
+                  0.0023,
+                  0.0639,
+                  0.0025,
+                  0.0156,
+                  0.0138,
+                  0.0645,
+                  0.0169,
+                  0.0139,
+                  0.0044,
+                  0.0719,
+                  0.0097
+                ],
+                "gate_offsets": [
+                  -11,
+                  -9,
+                  -6,
+                  -4,
+                  0,
+                  2,
+                  5,
+                  7,
+                  11,
+                  13,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  3.9846,
+                  0.6166,
+                  5.1532,
+                  4.1035,
+                  4.6556,
+                  1.2581,
+                  5.0586,
+                  3.8797,
+                  3.8599,
+                  0.8721,
+                  4.4222,
+                  3.9797
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqB": {
+          "n_tokens": 1545,
+          "n_gates": 479,
+          "gate_density": 31.00323624595469,
+          "span_median": 3.0,
+          "span_mean": 3.225941422594142,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.997907949790795,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 999,
+              "depth": 3,
+              "H_first": 7.389194011688232,
+              "committed_run": 1,
+              "approach_width": 3,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 11,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  2,
+                  3,
+                  2,
+                  4,
+                  2,
+                  3,
+                  2,
+                  5,
+                  2,
+                  3
+                ],
+                "trough_H": [
+                  0.0049,
+                  0.0867,
+                  0.0014,
+                  0.0153,
+                  0.0094,
+                  0.0769,
+                  0.0061,
+                  0.0187,
+                  0.0171,
+                  0.0694
+                ],
+                "gate_offsets": [
+                  -11,
+                  -9,
+                  -6,
+                  -4,
+                  0,
+                  2,
+                  5,
+                  7,
+                  12,
+                  14,
+                  17
+                ],
+                "gate_H_peaks": [
+                  6.113,
+                  1.6913,
+                  7.5147,
+                  4.2914,
+                  7.3892,
+                  2.1821,
+                  8.121,
+                  4.2536,
+                  7.3055,
+                  2.0084,
+                  5.8068
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqC": {
+          "n_tokens": 1558,
+          "n_gates": 481,
+          "gate_density": 30.872913992297818,
+          "span_median": 3.0,
+          "span_mean": 3.2395833333333335,
+          "span_p95": 5.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 1.0,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9999,
+              "depth": 4,
+              "H_first": 10.145526885986328,
+              "committed_run": 0,
+              "approach_width": 4,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 1,
+                "status": "ragged_burst",
+                "is_valid": false,
+                "is_clock_spaced": null,
+                "gaps": [
+                  2,
+                  4,
+                  2,
+                  4,
+                  2,
+                  3,
+                  2,
+                  5,
+                  2,
+                  4
+                ],
+                "trough_H": [
+                  0.0053,
+                  0.0916,
+                  0.0041,
+                  0.0166,
+                  1.0261,
+                  0.0778,
+                  0.0446,
+                  0.0127,
+                  0.0189,
+                  0.0811
+                ],
+                "gate_offsets": [
+                  -12,
+                  -10,
+                  -6,
+                  -4,
+                  0,
+                  2,
+                  5,
+                  7,
+                  12,
+                  14,
+                  18
+                ],
+                "gate_H_peaks": [
+                  2.4442,
+                  1.4116,
+                  2.5602,
+                  4.0348,
+                  10.1455,
+                  2.297,
+                  10.819,
+                  4.2382,
+                  6.8229,
+                  2.1054,
+                  5.5465
+                ],
+                "n_valid_bursts": 0,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": "step143000",
+      "sequences": {
+        "seqA": {
+          "n_tokens": 1650,
+          "n_gates": 531,
+          "gate_density": 32.18181818181819,
+          "span_median": 3.0,
+          "span_mean": 3.1037735849056602,
+          "span_p95": 6.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.9226415094339623,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9,
+              "depth": 1,
+              "H_first": 2.6559038162231445,
+              "committed_run": 1,
+              "approach_width": 3,
+              "burst": {
+                "n_gates": 10,
+                "burst_order": 10,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  2,
+                  3,
+                  2,
+                  4,
+                  2,
+                  3,
+                  6,
+                  2,
+                  3
+                ],
+                "trough_H": [
+                  0.0007,
+                  0.0273,
+                  0.0007,
+                  0.0032,
+                  0.0006,
+                  0.0316,
+                  0.0005,
+                  0.0006,
+                  0.0354
+                ],
+                "gate_offsets": [
+                  -11,
+                  -9,
+                  -6,
+                  -4,
+                  0,
+                  2,
+                  5,
+                  11,
+                  13,
+                  16
+                ],
+                "gate_H_peaks": [
+                  3.6196,
+                  0.6415,
+                  4.451,
+                  0.5134,
+                  2.6365,
+                  0.6281,
+                  3.3343,
+                  2.8999,
+                  1.0081,
+                  3.1402
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            },
+            {
+              "n": 99,
+              "depth": 2,
+              "H_first": 3.8533928394317627,
+              "committed_run": 1,
+              "approach_width": 3,
+              "burst": {
+                "n_gates": 11,
+                "burst_order": 11,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  2,
+                  3,
+                  2,
+                  4,
+                  2,
+                  3,
+                  6,
+                  2,
+                  3,
+                  2
+                ],
+                "trough_H": [
+                  0.0011,
+                  0.0518,
+                  0.0005,
+                  0.0116,
+                  0.0032,
+                  0.0528,
+                  0.0015,
+                  0.0021,
+                  0.04,
+                  0.0011
+                ],
+                "gate_offsets": [
+                  -11,
+                  -9,
+                  -6,
+                  -4,
+                  0,
+                  2,
+                  5,
+                  11,
+                  13,
+                  16,
+                  18
+                ],
+                "gate_H_peaks": [
+                  2.3971,
+                  0.5475,
+                  2.6089,
+                  0.6099,
+                  3.8534,
+                  1.4471,
+                  2.9432,
+                  3.6247,
+                  0.552,
+                  4.2312,
+                  0.5979
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqB": {
+          "n_tokens": 1545,
+          "n_gates": 372,
+          "gate_density": 24.07766990291262,
+          "span_median": 4.0,
+          "span_mean": 4.150943396226415,
+          "span_p95": 7.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.7169811320754716,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 999,
+              "depth": 3,
+              "H_first": 6.672483444213867,
+              "committed_run": 1,
+              "approach_width": 1,
+              "burst": {
+                "n_gates": 8,
+                "burst_order": 8,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  5,
+                  6,
+                  2,
+                  3,
+                  7,
+                  2,
+                  3
+                ],
+                "trough_H": [
+                  0.0041,
+                  0.0011,
+                  0.009,
+                  0.0677,
+                  0.0013,
+                  0.0023,
+                  0.0658
+                ],
+                "gate_offsets": [
+                  -11,
+                  -6,
+                  0,
+                  2,
+                  5,
+                  12,
+                  14,
+                  17
+                ],
+                "gate_H_peaks": [
+                  5.543,
+                  4.7879,
+                  6.6725,
+                  0.8729,
+                  6.6166,
+                  6.9176,
+                  1.3086,
+                  4.5517
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        },
+        "seqC": {
+          "n_tokens": 1558,
+          "n_gates": 348,
+          "gate_density": 22.33632862644416,
+          "span_median": 5.0,
+          "span_mean": 4.481268011527377,
+          "span_p95": 7.0,
+          "long_span_frac": 0.0,
+          "token_clock_frac": 0.622478386167147,
+          "burst_gate_frac": 0.0,
+          "mean_intra_gap": NaN,
+          "carries": [
+            {
+              "n": 9999,
+              "depth": 4,
+              "H_first": 9.769281387329102,
+              "committed_run": 1,
+              "approach_width": 3,
+              "burst": {
+                "n_gates": 9,
+                "burst_order": 9,
+                "status": "burst",
+                "is_valid": true,
+                "is_clock_spaced": true,
+                "gaps": [
+                  6,
+                  2,
+                  4,
+                  2,
+                  3,
+                  7,
+                  2,
+                  3
+                ],
+                "trough_H": [
+                  0.001,
+                  0.0004,
+                  0.0076,
+                  0.1266,
+                  0.0468,
+                  0.0042,
+                  0.0045,
+                  0.0405
+                ],
+                "gate_offsets": [
+                  -12,
+                  -6,
+                  -4,
+                  0,
+                  2,
+                  5,
+                  12,
+                  14,
+                  17
+                ],
+                "gate_H_peaks": [
+                  2.2822,
+                  2.1255,
+                  0.5693,
+                  9.7693,
+                  0.7497,
+                  8.4586,
+                  4.1311,
+                  0.9812,
+                  2.8737
+                ],
+                "n_valid_bursts": 1,
+                "n_total_bursts": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "meta": {
+    "checkpoints": [
+      "step0",
+      "step64",
+      "step128",
+      "step256",
+      "step512",
+      "step1000",
+      "step2000",
+      "step4000",
+      "step143000"
+    ],
+    "THETA_GATE": 0.5,
+    "THETA_PROM": 0.3,
+    "BURST_WINDOW": 10,
+    "induction_threshold": 1.0,
+    "exp35_induction": {
+      "step0": -0.0001,
+      "step64": 0.0003,
+      "step128": 0.0011,
+      "step256": 0.0153,
+      "step512": 0.0763,
+      "step1000": 9.45,
+      "step2000": 10.862,
+      "step4000": 10.554,
+      "step143000": 5.751
+    }
+  }
+}

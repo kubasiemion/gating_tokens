@@ -1,0 +1,49 @@
+Loading L0 embedding (step4000)...
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5111.64it/s]
+  shape=(50304, 512)  l0_dirs=(512, 50)
+
+Generating 20 L0 surrogates...
+  5/20
+  10/20
+  15/20
+  20/20
+
+── Q/K from step0 ──────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 9724.14it/s]
+  L3_Q: trained=0.2714  surr_mean=0.2714  surr_p95=0.2725  z=-0.02  [NULL]
+  L3_K: trained=0.2707  surr_mean=0.2707  surr_p95=0.2723  z=+0.02  [NULL]
+  L4_Q: trained=0.2646  surr_mean=0.2642  surr_p95=0.2657  z=+0.43  [NULL]
+  L4_K: trained=0.2701  surr_mean=0.2699  surr_p95=0.2712  z=+0.24  [NULL]
+  L5_Q: trained=0.2626  surr_mean=0.2624  surr_p95=0.2640  z=+0.25  [NULL]
+  L5_K: trained=0.2638  surr_mean=0.2638  surr_p95=0.2653  z=-0.06  [NULL]
+
+── Q/K from step4000 ──────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3879.17it/s]
+  L3_Q: trained=0.2689  surr_mean=0.2692  surr_p95=0.2703  z=-0.35  [NULL]
+  L3_K: trained=0.2657  surr_mean=0.2661  surr_p95=0.2670  z=-0.62  [NULL]
+  L4_Q: trained=0.2702  surr_mean=0.2697  surr_p95=0.2707  z=+0.63  [NULL]
+  L4_K: trained=0.2712  surr_mean=0.2710  surr_p95=0.2722  z=+0.17  [NULL]
+  L5_Q: trained=0.2688  surr_mean=0.2686  surr_p95=0.2697  z=+0.36  [NULL]
+  L5_K: trained=0.2660  surr_mean=0.2655  surr_p95=0.2666  z=+0.70  [NULL]
+
+── Q/K from step143000 ──────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3028.29it/s]
+  L3_Q: trained=0.2717  surr_mean=0.2712  surr_p95=0.2726  z=+0.49  [NULL]
+  L3_K: trained=0.2692  surr_mean=0.2689  surr_p95=0.2702  z=+0.35  [NULL]
+  L4_Q: trained=0.2708  surr_mean=0.2702  surr_p95=0.2713  z=+0.80  [NULL]
+  L4_K: trained=0.2654  surr_mean=0.2648  surr_p95=0.2663  z=+0.65  [NULL]
+  L5_Q: trained=0.2720  surr_mean=0.2721  surr_p95=0.2731  z=-0.13  [NULL]
+  L5_K: trained=0.2729  surr_mean=0.2725  surr_p95=0.2736  z=+0.49  [NULL]
+
+========================================================================
+                       step0        step4000      step143000
+ (z vs surr)               z               z               z
+------------------------------------------------------------------------
+        L3_Q           -0.02           -0.35           +0.49
+        L3_K           +0.02           -0.62           +0.35
+        L4_Q           +0.43           +0.63           +0.80
+        L4_K           +0.24           +0.17           +0.65
+        L5_Q           +0.25           +0.36           -0.13
+        L5_K           -0.06           +0.70           +0.49
+
+Saved → /home/kuba/claude/cuda/classifier/experiments/32_strata_gates/results/kill_test_qk_l0.json

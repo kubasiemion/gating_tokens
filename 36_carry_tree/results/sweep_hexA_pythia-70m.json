@@ -1,0 +1,34 @@
+{
+  "name": "hexA",
+  "structural_sweeps": {
+    "15": {
+      "depth": 1,
+      "temps": {
+        "0.1": {
+          "p_correct": 0.0,
+          "h_eff_mean": 0.000499437446705997,
+          "committed_run_mean": 5.0,
+          "committed_run_std": 0.0
+        },
+        "0.5": {
+          "p_correct": 0.0,
+          "h_eff_mean": 0.5275580286979675,
+          "committed_run_mean": 4.733333333333333,
+          "committed_run_std": 0.6798692684790381
+        },
+        "1.0": {
+          "p_correct": 0.0,
+          "h_eff_mean": 1.931020975112915,
+          "committed_run_mean": 3.6666666666666665,
+          "committed_run_std": 1.2736648783028532
+        },
+        "2.0": {
+          "p_correct": 0.0,
+          "h_eff_mean": 7.528130531311035,
+          "committed_run_mean": 1.0333333333333334,
+          "committed_run_std": 1.4715826703096078
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "0x0f_carry": {
+    "step1000": {
+      "baseline": 0.0008,
+      "patch_upstream": 0.0432,
+      "patch_bypass": 0.082,
+      "delta_in_norm": 38.0983,
+      "delta_out_norm": 34.4865
+    },
+    "step2000": {
+      "baseline": 0.0045,
+      "patch_upstream": 0.1317,
+      "patch_bypass": 0.2595,
+      "delta_in_norm": 39.6718,
+      "delta_out_norm": 36.8319
+    },
+    "step3000": {
+      "baseline": 0.0699,
+      "patch_upstream": 0.2094,
+      "patch_bypass": 0.3848,
+      "delta_in_norm": 40.1511,
+      "delta_out_norm": 36.3335
+    },
+    "step4000": {
+      "baseline": 0.199,
+      "patch_upstream": 0.2968,
+      "patch_bypass": 0.4296,
+      "delta_in_norm": 40.9198,
+      "delta_out_norm": 38.0491
+    },
+    "step5000": {
+      "baseline": 0.0751,
+      "patch_upstream": 0.2912,
+      "patch_bypass": 0.3985,
+      "delta_in_norm": 41.5376,
+      "delta_out_norm": 38.3527
+    },
+    "step6000": {
+      "baseline": 0.1179,
+      "patch_upstream": 0.2955,
+      "patch_bypass": 0.4232,
+      "delta_in_norm": 43.9177,
+      "delta_out_norm": 40.2522
+    },
+    "step7000": {
+      "baseline": 0.111,
+      "patch_upstream": 0.258,
+      "patch_bypass": 0.4322,
+      "delta_in_norm": 44.7591,
+      "delta_out_norm": 41.1097
+    },
+    "step8000": {
+      "baseline": 0.1291,
+      "patch_upstream": 0.2658,
+      "patch_bypass": 0.4392,
+      "delta_in_norm": 45.9555,
+      "delta_out_norm": 43.16
+    },
+    "step16000": {
+      "baseline": 0.9334,
+      "patch_upstream": 0.1399,
+      "patch_bypass": 0.3661,
+      "delta_in_norm": 52.8428,
+      "delta_out_norm": 50.1203
+    },
+    "step32000": {
+      "baseline": 0.8936,
+      "patch_upstream": 0.322,
+      "patch_bypass": 0.7463,
+      "delta_in_norm": 57.2034,
+      "delta_out_norm": 54.218
+    },
+    "step64000": {
+      "baseline": 0.9115,
+      "patch_upstream": 0.5561,
+      "patch_bypass": 0.6744,
+      "delta_in_norm": 47.9417,
+      "delta_out_norm": 51.1727
+    },
+    "step100000": {
+      "baseline": 0.9441,
+      "patch_upstream": 0.7339,
+      "patch_bypass": 0.8298,
+      "delta_in_norm": 27.4352,
+      "delta_out_norm": 24.8515
+    },
+    "step143000": {
+      "baseline": 0.9128,
+      "patch_upstream": 0.9128,
+      "patch_bypass": 0.9128,
+      "delta_in_norm": 0.0,
+      "delta_out_norm": 0.0
+    }
+  },
+  "0x09_carry": {
+    "step1000": {
+      "baseline": 0.1965,
+      "patch_upstream": 0.0392,
+      "patch_bypass": 0.0839,
+      "delta_in_norm": 22.9339,
+      "delta_out_norm": 24.247
+    },
+    "step2000": {
+      "baseline": 0.1361,
+      "patch_upstream": 0.0923,
+      "patch_bypass": 0.2304,
+      "delta_in_norm": 22.2716,
+      "delta_out_norm": 23.6091
+    },
+    "step3000": {
+      "baseline": 0.1709,
+      "patch_upstream": 0.2407,
+      "patch_bypass": 0.4706,
+      "delta_in_norm": 23.1727,
+      "delta_out_norm": 24.6828
+    },
+    "step4000": {
+      "baseline": 0.4483,
+      "patch_upstream": 0.2618,
+      "patch_bypass": 0.5542,
+      "delta_in_norm": 22.9277,
+      "delta_out_norm": 24.7525
+    },
+    "step5000": {
+      "baseline": 0.6422,
+      "patch_upstream": 0.1815,
+      "patch_bypass": 0.5161,
+      "delta_in_norm": 24.023,
+      "delta_out_norm": 25.6521
+    },
+    "step6000": {
+      "baseline": 0.65,
+      "patch_upstream": 0.3181,
+      "patch_bypass": 0.5062,
+      "delta_in_norm": 25.6701,
+      "delta_out_norm": 26.9983
+    },
+    "step7000": {
+      "baseline": 0.7864,
+      "patch_upstream": 0.4717,
+      "patch_bypass": 0.4398,
+      "delta_in_norm": 26.0834,
+      "delta_out_norm": 27.8977
+    },
+    "step8000": {
+      "baseline": 0.4582,
+      "patch_upstream": 0.1628,
+      "patch_bypass": 0.2019,
+      "delta_in_norm": 29.7384,
+      "delta_out_norm": 30.7068
+    },
+    "step16000": {
+      "baseline": 0.9155,
+      "patch_upstream": 0.6423,
+      "patch_bypass": 0.6553,
+      "delta_in_norm": 34.8067,
+      "delta_out_norm": 35.5424
+    },
+    "step32000": {
+      "baseline": 0.6031,
+      "patch_upstream": 0.6904,
+      "patch_bypass": 0.642,
+      "delta_in_norm": 38.6843,
+      "delta_out_norm": 40.131
+    },
+    "step64000": {
+      "baseline": 0.5392,
+      "patch_upstream": 0.5108,
+      "patch_bypass": 0.2347,
+      "delta_in_norm": 25.0004,
+      "delta_out_norm": 25.5188
+    },
+    "step100000": {
+      "baseline": 0.8372,
+      "patch_upstream": 0.772,
+      "patch_bypass": 0.8151,
+      "delta_in_norm": 10.4133,
+      "delta_out_norm": 11.0205
+    },
+    "step143000": {
+      "baseline": 0.7668,
+      "patch_upstream": 0.7668,
+      "patch_bypass": 0.7668,
+      "delta_in_norm": 0.0,
+      "delta_out_norm": 0.0
+    }
+  }
+}

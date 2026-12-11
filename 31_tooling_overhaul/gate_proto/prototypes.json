@@ -1,0 +1,219 @@
+[
+  {
+    "type": "Type1",
+    "source": "classify_orbital_flash_log.jsonl",
+    "line": 46,
+    "target_t": 153,
+    "actual_t": 153,
+    "note": "irrational numbers proof, '(\\\\' Assuming",
+    "features": [
+      0.4718718694310595,
+      0.2,
+      0.43333333333333335,
+      1.0,
+      0.08841600925768991,
+      0.32147602255218516,
+      0.3333333333333333,
+      0.07566458054596822
+    ],
+    "raw": {
+      "approach_peak_fd": 5.432625661775952,
+      "pre_fold_depth": 5.432625661775952,
+      "dwell_before": 4,
+      "post_committed": 13,
+      "two_stroke": true,
+      "approach_mean_tail": 0.08841600925768991,
+      "tail_at_t": 3.5330322831761407e-06,
+      "delta_h": 0.9644280676565555,
+      "approach_n_peaks": 1,
+      "exit_fd": 0.8711206761639686,
+      "exit_type": "soft"
+    }
+  },
+  {
+    "type": "Type2",
+    "source": "classify_orbital_flash_log.jsonl",
+    "line": 44,
+    "target_t": 46,
+    "actual_t": 46,
+    "note": "pasapalabra, ' known'",
+    "features": [
+      0.5930648099487393,
+      0.25,
+      0.06666666666666667,
+      0.0,
+      0.2969606308831013,
+      0.37622478906729473,
+      0.3333333333333333,
+      0.20232911058761247
+    ],
+    "raw": {
+      "approach_peak_fd": 6.82791095283657,
+      "pre_fold_depth": 6.82791095283657,
+      "dwell_before": 5,
+      "post_committed": 2,
+      "two_stroke": false,
+      "approach_mean_tail": 0.2969606308831013,
+      "tail_at_t": 0.002326487076603323,
+      "delta_h": 1.1286743672018842,
+      "approach_n_peaks": 1,
+      "exit_fd": 2.329399969588901,
+      "exit_type": "hard"
+    }
+  },
+  {
+    "type": "Type3",
+    "source": "classify_orbital_flash_log.jsonl",
+    "line": 50,
+    "target_t": 20,
+    "actual_t": 20,
+    "note": "mod-8 arithmetic, '{'",
+    "features": [
+      0.26668658993728056,
+      0.15,
+      0.8,
+      0.0,
+      0.056690118200800055,
+      0.22215283336958222,
+      0.3333333333333333,
+      0.02148013690519315
+    ],
+    "raw": {
+      "approach_peak_fd": 3.0703428324549904,
+      "pre_fold_depth": 3.0703428324549904,
+      "dwell_before": 3,
+      "post_committed": 24,
+      "two_stroke": false,
+      "approach_mean_tail": 0.056690118200800055,
+      "tail_at_t": 7.040359961685283e-09,
+      "delta_h": 0.6664585001087466,
+      "approach_n_peaks": 1,
+      "exit_fd": 0.24729921516684503,
+      "exit_type": "soft"
+    }
+  },
+  {
+    "type": "Type3b",
+    "source": "classify_orbital_flash_log.jsonl",
+    "line": 56,
+    "target_t": 62,
+    "actual_t": 62,
+    "note": "tribonacci, ' terms'",
+    "features": [
+      0.12007976631201156,
+      0.25,
+      0.0,
+      1.0,
+      0.012948104037083597,
+      0.205203821047475,
+      0.3333333333333333,
+      0.03891062702454264
+    ],
+    "raw": {
+      "approach_peak_fd": 1.382469399401232,
+      "pre_fold_depth": 1.382469399401232,
+      "dwell_before": 5,
+      "post_committed": 0,
+      "two_stroke": true,
+      "approach_mean_tail": 0.012948104037083597,
+      "tail_at_t": 2.517078978581111e-07,
+      "delta_h": 0.615611463142425,
+      "approach_n_peaks": 1,
+      "exit_fd": 0.4479751487288158,
+      "exit_type": "soft"
+    }
+  },
+  {
+    "type": "Type4",
+    "source": "classify_orbital_flash_log.jsonl",
+    "line": 50,
+    "target_t": 50,
+    "actual_t": 50,
+    "note": "mod-8 arithmetic, '7'",
+    "features": [
+      0.43984983004167577,
+      0.25,
+      0.16666666666666666,
+      0.0,
+      0.08113547985561542,
+      0.3877367129507321,
+      0.3333333333333333,
+      0.1260959630263134
+    ],
+    "raw": {
+      "approach_peak_fd": 5.063958309049636,
+      "pre_fold_depth": 5.063958309049636,
+      "dwell_before": 5,
+      "post_committed": 5,
+      "two_stroke": false,
+      "approach_mean_tail": 0.08113547985561542,
+      "tail_at_t": 0.0,
+      "delta_h": 1.1632101388521963,
+      "approach_n_peaks": 1,
+      "exit_fd": 1.451733423755588,
+      "exit_type": "soft"
+    }
+  },
+  {
+    "type": "Type6",
+    "source": "classify_compare_log.jsonl",
+    "line": 40,
+    "target_t": 288,
+    "actual_t": 288,
+    "note": "N7/N8, '1.' format token",
+    "features": [
+      0.7518745745968589,
+      0.4,
+      0.0,
+      0.0,
+      0.1904581138848706,
+      0.15392477045241848,
+      0.6666666666666666,
+      0.55157200789343
+    ],
+    "raw": {
+      "approach_peak_fd": 8.656275936339835,
+      "pre_fold_depth": 2.9353640111055825,
+      "dwell_before": 8,
+      "post_committed": 0,
+      "two_stroke": false,
+      "approach_mean_tail": 0.1904581138848706,
+      "tail_at_t": 5.010037597008576e-07,
+      "delta_h": 0.46177431135725544,
+      "approach_n_peaks": 2,
+      "exit_fd": 6.35020741544103,
+      "exit_type": "hard"
+    }
+  },
+  {
+    "type": "Type7",
+    "source": "classify_compare_log.jsonl",
+    "line": 24,
+    "target_t": 480,
+    "actual_t": 480,
+    "note": "peptide '-', 6-arc sync gate",
+    "features": [
+      0.8875319386016539,
+      0.35,
+      1.0,
+      1.0,
+      0.38345265463949757,
+      0.36056560753307765,
+      0.6666666666666666,
+      0.21693736131456318
+    ],
+    "raw": {
+      "approach_peak_fd": 10.218089056901375,
+      "pre_fold_depth": 9.20027373935926,
+      "dwell_before": 7,
+      "post_committed": 35,
+      "two_stroke": true,
+      "approach_mean_tail": 0.38345265463949757,
+      "tail_at_t": 5.879730757829549e-08,
+      "delta_h": 1.081696822599233,
+      "approach_n_peaks": 2,
+      "exit_fd": 2.4975836713818818,
+      "exit_type": "hard"
+    }
+  }
+]

@@ -1,0 +1,1262 @@
+[
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 10,
+  "nn_mean": 0.5582059621810913,
+  "synth_mean": 0.5643965728541374,
+  "frac_above": 0.5615384615384615,
+  "n_windows": 130
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 20,
+  "nn_mean": 0.5609028339385986,
+  "synth_mean": 0.5399563512079428,
+  "frac_above": 0.5703125,
+  "n_windows": 128
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 30,
+  "nn_mean": 0.5866278409957886,
+  "synth_mean": 0.5419689205451238,
+  "frac_above": 0.6111111111111112,
+  "n_windows": 126
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 50,
+  "nn_mean": 0.5647004842758179,
+  "synth_mean": 0.5332224457098845,
+  "frac_above": 0.5737704918032787,
+  "n_windows": 122
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 75,
+  "nn_mean": 0.585134744644165,
+  "synth_mean": 0.5307442448618764,
+  "frac_above": 0.5811965811965812,
+  "n_windows": 117
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 100,
+  "nn_mean": 0.5850785374641418,
+  "synth_mean": 0.5374397668028158,
+  "frac_above": 0.6071428571428571,
+  "n_windows": 112
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 150,
+  "nn_mean": 0.5644484758377075,
+  "synth_mean": 0.5322233597437303,
+  "frac_above": 0.5784313725490197,
+  "n_windows": 102
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 10,
+  "nn_mean": 0.4938857853412628,
+  "synth_mean": 0.5303438534413318,
+  "frac_above": 0.46788990825688076,
+  "n_windows": 109
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 20,
+  "nn_mean": 0.5081667900085449,
+  "synth_mean": 0.4921092589612025,
+  "frac_above": 0.4953271028037383,
+  "n_windows": 107
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 30,
+  "nn_mean": 0.4848247468471527,
+  "synth_mean": 0.47125963657423087,
+  "frac_above": 0.47619047619047616,
+  "n_windows": 105
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 50,
+  "nn_mean": 0.46397003531455994,
+  "synth_mean": 0.4516995510678712,
+  "frac_above": 0.44554455445544555,
+  "n_windows": 101
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 75,
+  "nn_mean": 0.4997028410434723,
+  "synth_mean": 0.45727493886006637,
+  "frac_above": 0.5,
+  "n_windows": 96
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 100,
+  "nn_mean": 0.47930827736854553,
+  "synth_mean": 0.45302376142277145,
+  "frac_above": 0.4835164835164835,
+  "n_windows": 91
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "log",
+  "window": 150,
+  "nn_mean": 0.46282392740249634,
+  "synth_mean": 0.43204545204666894,
+  "frac_above": 0.41975308641975306,
+  "n_windows": 81
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "log",
+  "window": 10,
+  "nn_mean": 0.46604397892951965,
+  "synth_mean": 0.4691271094338049,
+  "frac_above": 0.4482758620689655,
+  "n_windows": 87
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "log",
+  "window": 20,
+  "nn_mean": 0.4033631384372711,
+  "synth_mean": 0.38307600483270865,
+  "frac_above": 0.4,
+  "n_windows": 85
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "log",
+  "window": 30,
+  "nn_mean": 0.38840121030807495,
+  "synth_mean": 0.3509642455835144,
+  "frac_above": 0.3855421686746988,
+  "n_windows": 83
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "log",
+  "window": 50,
+  "nn_mean": 0.3817203938961029,
+  "synth_mean": 0.33669986684824654,
+  "frac_above": 0.379746835443038,
+  "n_windows": 79
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "log",
+  "window": 75,
+  "nn_mean": 0.3817896842956543,
+  "synth_mean": 0.3361197060822455,
+  "frac_above": 0.3783783783783784,
+  "n_windows": 74
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "log",
+  "window": 100,
+  "nn_mean": 0.3929087817668915,
+  "synth_mean": 0.32101793323423333,
+  "frac_above": 0.42028985507246375,
+  "n_windows": 69
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "log",
+  "window": 150,
+  "nn_mean": 0.2859538197517395,
+  "synth_mean": 0.26802817568774867,
+  "frac_above": 0.22033898305084745,
+  "n_windows": 59
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "log",
+  "window": 10,
+  "nn_mean": 0.22855453193187714,
+  "synth_mean": 0.23438730240035735,
+  "frac_above": 0.1836734693877551,
+  "n_windows": 98
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "log",
+  "window": 20,
+  "nn_mean": 0.18568581342697144,
+  "synth_mean": 0.17136977147501709,
+  "frac_above": 0.13541666666666666,
+  "n_windows": 96
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "log",
+  "window": 30,
+  "nn_mean": 0.1484123319387436,
+  "synth_mean": 0.13251795132713282,
+  "frac_above": 0.09574468085106383,
+  "n_windows": 94
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "log",
+  "window": 50,
+  "nn_mean": 0.08012071996927261,
+  "synth_mean": 0.09486703920765985,
+  "frac_above": 0.022222222222222223,
+  "n_windows": 90
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "log",
+  "window": 75,
+  "nn_mean": 0.0799015462398529,
+  "synth_mean": 0.08783010576045193,
+  "frac_above": 0.011764705882352941,
+  "n_windows": 85
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "log",
+  "window": 100,
+  "nn_mean": 0.07086588442325592,
+  "synth_mean": 0.08045964521443263,
+  "frac_above": 0.0,
+  "n_windows": 80
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "log",
+  "window": 150,
+  "nn_mean": 0.05408221110701561,
+  "synth_mean": 0.0632738591242514,
+  "frac_above": 0.0,
+  "n_windows": 70
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.6114144921302795,
+  "synth_mean": 0.6293854699645814,
+  "frac_above": 0.624,
+  "n_windows": 125
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.6042190790176392,
+  "synth_mean": 0.6136317923108378,
+  "frac_above": 0.5934959349593496,
+  "n_windows": 123
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.6074963808059692,
+  "synth_mean": 0.6164673932783313,
+  "frac_above": 0.5950413223140496,
+  "n_windows": 121
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.6166018843650818,
+  "synth_mean": 0.6144192165462761,
+  "frac_above": 0.6324786324786325,
+  "n_windows": 117
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.6430965662002563,
+  "synth_mean": 0.6209347003183078,
+  "frac_above": 0.6785714285714286,
+  "n_windows": 112
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.6529768705368042,
+  "synth_mean": 0.6270782330504066,
+  "frac_above": 0.6728971962616822,
+  "n_windows": 107
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.6598512530326843,
+  "synth_mean": 0.6139424489989328,
+  "frac_above": 0.7010309278350515,
+  "n_windows": 97
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.3794941008090973,
+  "synth_mean": 0.38403511021712367,
+  "frac_above": 0.3465346534653465,
+  "n_windows": 101
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.302974134683609,
+  "synth_mean": 0.28796697593741405,
+  "frac_above": 0.25252525252525254,
+  "n_windows": 99
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.2947341203689575,
+  "synth_mean": 0.2721681828966253,
+  "frac_above": 0.24742268041237114,
+  "n_windows": 97
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.28816792368888855,
+  "synth_mean": 0.2578410503358701,
+  "frac_above": 0.25806451612903225,
+  "n_windows": 93
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.2789047062397003,
+  "synth_mean": 0.24452974760432034,
+  "frac_above": 0.25,
+  "n_windows": 88
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.24135993421077728,
+  "synth_mean": 0.23680681618837307,
+  "frac_above": 0.20481927710843373,
+  "n_windows": 83
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.22354120016098022,
+  "synth_mean": 0.22974381671092262,
+  "frac_above": 0.1643835616438356,
+  "n_windows": 73
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.4644620418548584,
+  "synth_mean": 0.47151969071810723,
+  "frac_above": 0.45454545454545453,
+  "n_windows": 99
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.448684424161911,
+  "synth_mean": 0.4356068941431508,
+  "frac_above": 0.44329896907216493,
+  "n_windows": 97
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.4416387379169464,
+  "synth_mean": 0.42344014744579006,
+  "frac_above": 0.43157894736842106,
+  "n_windows": 95
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.4102602005004883,
+  "synth_mean": 0.3974876337035565,
+  "frac_above": 0.3956043956043956,
+  "n_windows": 91
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.41029655933380127,
+  "synth_mean": 0.3916719714512707,
+  "frac_above": 0.38372093023255816,
+  "n_windows": 86
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.44539332389831543,
+  "synth_mean": 0.393975607404735,
+  "frac_above": 0.43209876543209874,
+  "n_windows": 81
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.4398830831050873,
+  "synth_mean": 0.39829451048360526,
+  "frac_above": 0.43661971830985913,
+  "n_windows": 71
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.34428077936172485,
+  "synth_mean": 0.34709620567212635,
+  "frac_above": 0.30851063829787234,
+  "n_windows": 94
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.2683071792125702,
+  "synth_mean": 0.2718969349675612,
+  "frac_above": 0.20652173913043478,
+  "n_windows": 92
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.22343230247497559,
+  "synth_mean": 0.226189906748776,
+  "frac_above": 0.16666666666666666,
+  "n_windows": 90
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.19480840861797333,
+  "synth_mean": 0.18980106530335916,
+  "frac_above": 0.1511627906976744,
+  "n_windows": 86
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.18927069008350372,
+  "synth_mean": 0.1963821985924905,
+  "frac_above": 0.12345679012345678,
+  "n_windows": 81
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.1516047567129135,
+  "synth_mean": 0.17174564079073149,
+  "frac_above": 0.09210526315789473,
+  "n_windows": 76
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.1098303347826004,
+  "synth_mean": 0.14957348596810222,
+  "frac_above": 0.06060606060606061,
+  "n_windows": 66
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.3597615361213684,
+  "synth_mean": 0.33884952682929803,
+  "frac_above": 0.3076923076923077,
+  "n_windows": 91
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.24514009058475494,
+  "synth_mean": 0.26298021454589365,
+  "frac_above": 0.1797752808988764,
+  "n_windows": 89
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.22973419725894928,
+  "synth_mean": 0.23369624502547728,
+  "frac_above": 0.1839080459770115,
+  "n_windows": 87
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.20733514428138733,
+  "synth_mean": 0.2218944410697382,
+  "frac_above": 0.13253012048192772,
+  "n_windows": 83
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.1606481820344925,
+  "synth_mean": 0.21949829265612805,
+  "frac_above": 0.08974358974358974,
+  "n_windows": 78
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.1380375772714615,
+  "synth_mean": 0.21606285966327124,
+  "frac_above": 0.0410958904109589,
+  "n_windows": 73
+ },
+ {
+  "model": "gpt-4o",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.08208327740430832,
+  "synth_mean": 0.19637129869530792,
+  "frac_above": 0.0,
+  "n_windows": 63
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.8526005744934082,
+  "synth_mean": 0.8914363255878794,
+  "frac_above": 0.9064748201438849,
+  "n_windows": 139
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.8683211207389832,
+  "synth_mean": 0.8927402286186118,
+  "frac_above": 0.9343065693430657,
+  "n_windows": 137
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.8972968459129333,
+  "synth_mean": 0.90742788324322,
+  "frac_above": 0.9481481481481482,
+  "n_windows": 135
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.925925076007843,
+  "synth_mean": 0.9364865742953475,
+  "frac_above": 0.9770992366412213,
+  "n_windows": 131
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.9387713670730591,
+  "synth_mean": 0.9519092308976053,
+  "frac_above": 1.0,
+  "n_windows": 126
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.9459987282752991,
+  "synth_mean": 0.9593729167664564,
+  "frac_above": 1.0,
+  "n_windows": 121
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.9486510753631592,
+  "synth_mean": 0.96760402227374,
+  "frac_above": 1.0,
+  "n_windows": 111
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.8547054529190063,
+  "synth_mean": 0.894253088807413,
+  "frac_above": 0.920863309352518,
+  "n_windows": 139
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.8818398118019104,
+  "synth_mean": 0.8895418866881456,
+  "frac_above": 0.948905109489051,
+  "n_windows": 137
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.8904816508293152,
+  "synth_mean": 0.8995629762380306,
+  "frac_above": 0.9481481481481482,
+  "n_windows": 135
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.9004550576210022,
+  "synth_mean": 0.9073218126669851,
+  "frac_above": 0.9618320610687023,
+  "n_windows": 131
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.9278462529182434,
+  "synth_mean": 0.9265582310902374,
+  "frac_above": 0.9841269841269841,
+  "n_windows": 126
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.9400922060012817,
+  "synth_mean": 0.9392349684288928,
+  "frac_above": 0.9917355371900827,
+  "n_windows": 121
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.9474168419837952,
+  "synth_mean": 0.9790876342511531,
+  "frac_above": 1.0,
+  "n_windows": 111
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.8648104667663574,
+  "synth_mean": 0.9052067827777481,
+  "frac_above": 0.920863309352518,
+  "n_windows": 139
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.8928561806678772,
+  "synth_mean": 0.9090370761471875,
+  "frac_above": 0.9635036496350365,
+  "n_windows": 137
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.9190793633460999,
+  "synth_mean": 0.9330214992060927,
+  "frac_above": 0.9777777777777777,
+  "n_windows": 135
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.9247104525566101,
+  "synth_mean": 0.9472386667116631,
+  "frac_above": 0.9770992366412213,
+  "n_windows": 131
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.9476639628410339,
+  "synth_mean": 0.9674860649094221,
+  "frac_above": 1.0,
+  "n_windows": 126
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.9486374855041504,
+  "synth_mean": 0.9734846772508384,
+  "frac_above": 1.0,
+  "n_windows": 121
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.9501658082008362,
+  "synth_mean": 0.9764789774671786,
+  "frac_above": 1.0,
+  "n_windows": 111
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.6523000597953796,
+  "synth_mean": 0.6801885880360684,
+  "frac_above": 0.6762589928057554,
+  "n_windows": 139
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.6989256143569946,
+  "synth_mean": 0.6614159229703985,
+  "frac_above": 0.7372262773722628,
+  "n_windows": 137
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.6944930553436279,
+  "synth_mean": 0.6620347312893107,
+  "frac_above": 0.7185185185185186,
+  "n_windows": 135
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.7284491062164307,
+  "synth_mean": 0.6608885230127455,
+  "frac_above": 0.7709923664122137,
+  "n_windows": 131
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.7741813659667969,
+  "synth_mean": 0.6735792798019544,
+  "frac_above": 0.8253968253968254,
+  "n_windows": 126
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.7815706133842468,
+  "synth_mean": 0.6797085507203069,
+  "frac_above": 0.8264462809917356,
+  "n_windows": 121
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.8272642493247986,
+  "synth_mean": 0.704889905478187,
+  "frac_above": 0.8738738738738738,
+  "n_windows": 111
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.597586989402771,
+  "synth_mean": 0.6238036735126604,
+  "frac_above": 0.60431654676259,
+  "n_windows": 139
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.6219109296798706,
+  "synth_mean": 0.5778728853195783,
+  "frac_above": 0.6423357664233577,
+  "n_windows": 137
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.6383959650993347,
+  "synth_mean": 0.563404943447435,
+  "frac_above": 0.6518518518518519,
+  "n_windows": 135
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.6569408178329468,
+  "synth_mean": 0.5724665849051053,
+  "frac_above": 0.6870229007633588,
+  "n_windows": 131
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.6882493495941162,
+  "synth_mean": 0.5666406288208834,
+  "frac_above": 0.7222222222222222,
+  "n_windows": 126
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.728251039981842,
+  "synth_mean": 0.578300771618525,
+  "frac_above": 0.7768595041322314,
+  "n_windows": 121
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.7155311107635498,
+  "synth_mean": 0.5603690556068347,
+  "frac_above": 0.7927927927927928,
+  "n_windows": 111
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.6982043385505676,
+  "synth_mean": 0.72625949535924,
+  "frac_above": 0.7266187050359713,
+  "n_windows": 139
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.7407629489898682,
+  "synth_mean": 0.7222643780893722,
+  "frac_above": 0.7737226277372263,
+  "n_windows": 137
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.8078140616416931,
+  "synth_mean": 0.7469692472529806,
+  "frac_above": 0.8666666666666667,
+  "n_windows": 135
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.8715125918388367,
+  "synth_mean": 0.7493304029775003,
+  "frac_above": 0.9389312977099237,
+  "n_windows": 131
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.8884491324424744,
+  "synth_mean": 0.7561045892384425,
+  "frac_above": 0.9444444444444444,
+  "n_windows": 126
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.901429295539856,
+  "synth_mean": 0.7574732709932448,
+  "frac_above": 0.9834710743801653,
+  "n_windows": 121
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.9261600971221924,
+  "synth_mean": 0.7856290027472793,
+  "frac_above": 0.990990990990991,
+  "n_windows": 111
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.5357398390769958,
+  "synth_mean": 0.5455398180323163,
+  "frac_above": 0.5179856115107914,
+  "n_windows": 139
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.5369449853897095,
+  "synth_mean": 0.5021672477660644,
+  "frac_above": 0.5620437956204379,
+  "n_windows": 137
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.5504732728004456,
+  "synth_mean": 0.49488053191500664,
+  "frac_above": 0.5481481481481482,
+  "n_windows": 135
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.5406216979026794,
+  "synth_mean": 0.4615314489135661,
+  "frac_above": 0.549618320610687,
+  "n_windows": 131
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.5097007155418396,
+  "synth_mean": 0.4458859354069667,
+  "frac_above": 0.5317460317460317,
+  "n_windows": 126
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.4659518599510193,
+  "synth_mean": 0.43062279152089933,
+  "frac_above": 0.45454545454545453,
+  "n_windows": 121
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.4687311351299286,
+  "synth_mean": 0.42312427087482934,
+  "frac_above": 0.43243243243243246,
+  "n_windows": 111
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.6001522541046143,
+  "synth_mean": 0.5874213710927243,
+  "frac_above": 0.6258992805755396,
+  "n_windows": 139
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.5673429369926453,
+  "synth_mean": 0.5223737324669188,
+  "frac_above": 0.5912408759124088,
+  "n_windows": 137
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.5547059178352356,
+  "synth_mean": 0.5064500290046295,
+  "frac_above": 0.5185185185185185,
+  "n_windows": 135
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.5645121335983276,
+  "synth_mean": 0.48556527159238994,
+  "frac_above": 0.5801526717557252,
+  "n_windows": 131
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.5561020970344543,
+  "synth_mean": 0.4668056125506958,
+  "frac_above": 0.5317460317460317,
+  "n_windows": 126
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.5460465550422668,
+  "synth_mean": 0.4537201854145106,
+  "frac_above": 0.5619834710743802,
+  "n_windows": 121
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.545535683631897,
+  "synth_mean": 0.4246878364815569,
+  "frac_above": 0.5765765765765766,
+  "n_windows": 111
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 10,
+  "nn_mean": 0.5472755432128906,
+  "synth_mean": 0.536857568577891,
+  "frac_above": 0.539568345323741,
+  "n_windows": 139
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 20,
+  "nn_mean": 0.5367682576179504,
+  "synth_mean": 0.5102865892320452,
+  "frac_above": 0.5255474452554745,
+  "n_windows": 137
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 30,
+  "nn_mean": 0.5308657288551331,
+  "synth_mean": 0.4816631700408265,
+  "frac_above": 0.562962962962963,
+  "n_windows": 135
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 50,
+  "nn_mean": 0.5416231751441956,
+  "synth_mean": 0.4635616478128011,
+  "frac_above": 0.5648854961832062,
+  "n_windows": 131
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 75,
+  "nn_mean": 0.5741124749183655,
+  "synth_mean": 0.4722570293944597,
+  "frac_above": 0.5952380952380952,
+  "n_windows": 126
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 100,
+  "nn_mean": 0.5912126898765564,
+  "synth_mean": 0.47640880642485717,
+  "frac_above": 0.6115702479338843,
+  "n_windows": 121
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "source": "api",
+  "window": 150,
+  "nn_mean": 0.5575225949287415,
+  "synth_mean": 0.4569784279469683,
+  "frac_above": 0.5405405405405406,
+  "n_windows": 111
+ }
+]

@@ -1,0 +1,171 @@
+{
+  "160m": {
+    "step0": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0,
+      "nl_dec_to_zero": 0.0
+    },
+    "step64": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0001,
+      "nl_dec_to_zero": 0.0
+    },
+    "step128": {
+      "nl_inc_baseline": 0.0002,
+      "nl_dec_mid": 0.0001,
+      "nl_dec_to_zero": 0.0005
+    },
+    "step256": {
+      "nl_inc_baseline": 0.0009,
+      "nl_dec_mid": 0.0004,
+      "nl_dec_to_zero": 0.0107
+    },
+    "step512": {
+      "nl_inc_baseline": 0.0136,
+      "nl_dec_mid": 0.0033,
+      "nl_dec_to_zero": 0.0078
+    },
+    "step1000": {
+      "nl_inc_baseline": 0.1473,
+      "nl_dec_mid": 0.0228,
+      "nl_dec_to_zero": 0.0152
+    },
+    "step2000": {
+      "nl_inc_baseline": 0.2251,
+      "nl_dec_mid": 0.0197,
+      "nl_dec_to_zero": 0.0468
+    },
+    "step4000": {
+      "nl_inc_baseline": 0.6867,
+      "nl_dec_mid": 0.0336,
+      "nl_dec_to_zero": 0.0677
+    },
+    "step5000": {
+      "nl_inc_baseline": 0.6833,
+      "nl_dec_mid": 0.0283,
+      "nl_dec_to_zero": 0.0978
+    },
+    "step8000": {
+      "nl_inc_baseline": 0.9157,
+      "nl_dec_mid": 0.0653,
+      "nl_dec_to_zero": 0.187
+    },
+    "step16000": {
+      "nl_inc_baseline": 0.9403,
+      "nl_dec_mid": 0.1693,
+      "nl_dec_to_zero": 0.362
+    },
+    "step32000": {
+      "nl_inc_baseline": 0.9321,
+      "nl_dec_mid": 0.0601,
+      "nl_dec_to_zero": 0.5353
+    },
+    "step143000": {
+      "nl_inc_baseline": 0.8182,
+      "nl_dec_mid": 0.5277,
+      "nl_dec_to_zero": 0.8749
+    }
+  },
+  "410m": {
+    "step0": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0,
+      "nl_dec_to_zero": 0.0
+    },
+    "step1": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0,
+      "nl_dec_to_zero": 0.0
+    },
+    "step2": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0,
+      "nl_dec_to_zero": 0.0
+    },
+    "step4": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0,
+      "nl_dec_to_zero": 0.0
+    },
+    "step8": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0,
+      "nl_dec_to_zero": 0.0
+    },
+    "step16": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0,
+      "nl_dec_to_zero": 0.0001
+    },
+    "step32": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0,
+      "nl_dec_to_zero": 0.0
+    },
+    "step64": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0,
+      "nl_dec_to_zero": 0.0
+    },
+    "step128": {
+      "nl_inc_baseline": 0.0,
+      "nl_dec_mid": 0.0001,
+      "nl_dec_to_zero": 0.0002
+    },
+    "step256": {
+      "nl_inc_baseline": 0.0003,
+      "nl_dec_mid": 0.0002,
+      "nl_dec_to_zero": 0.0005
+    },
+    "step512": {
+      "nl_inc_baseline": 0.003,
+      "nl_dec_mid": 0.0007,
+      "nl_dec_to_zero": 0.0016
+    },
+    "step1000": {
+      "nl_inc_baseline": 0.1001,
+      "nl_dec_mid": 0.0217,
+      "nl_dec_to_zero": 0.0131
+    },
+    "step2000": {
+      "nl_inc_baseline": 0.1648,
+      "nl_dec_mid": 0.0255,
+      "nl_dec_to_zero": 0.0662
+    },
+    "step4000": {
+      "nl_inc_baseline": 0.8345,
+      "nl_dec_mid": 0.0386,
+      "nl_dec_to_zero": 0.1525
+    },
+    "step8000": {
+      "nl_inc_baseline": 0.8198,
+      "nl_dec_mid": 0.124,
+      "nl_dec_to_zero": 0.3397
+    },
+    "step16000": {
+      "nl_inc_baseline": 0.9361,
+      "nl_dec_mid": 0.751,
+      "nl_dec_to_zero": 0.5975
+    },
+    "step32000": {
+      "nl_inc_baseline": 0.9465,
+      "nl_dec_mid": 0.8438,
+      "nl_dec_to_zero": 0.7556
+    },
+    "step64000": {
+      "nl_inc_baseline": 0.9779,
+      "nl_dec_mid": 0.7919,
+      "nl_dec_to_zero": 0.8526
+    },
+    "step100000": {
+      "nl_inc_baseline": 0.9714,
+      "nl_dec_mid": 0.9316,
+      "nl_dec_to_zero": 0.9204
+    },
+    "step143000": {
+      "nl_inc_baseline": 0.9852,
+      "nl_dec_mid": 0.9746,
+      "nl_dec_to_zero": 0.954
+    }
+  }
+}

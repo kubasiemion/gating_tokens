@@ -1,0 +1,95 @@
+{
+  "synthetic": {
+    "1D line": {
+      "true_d": "1",
+      "lid_global": 1.0506154439254773,
+      "lid_junction": NaN,
+      "lid_branch": NaN
+    },
+    "2D disk": {
+      "true_d": "2",
+      "lid_global": 2.0059617770459295,
+      "lid_junction": NaN,
+      "lid_branch": NaN
+    },
+    "3-sphere surface": {
+      "true_d": "3",
+      "lid_global": 2.9771902544566324,
+      "lid_junction": NaN,
+      "lid_branch": NaN
+    },
+    "10D ball": {
+      "true_d": "10",
+      "lid_global": 8.80468103813982,
+      "lid_junction": NaN,
+      "lid_branch": NaN
+    },
+    "6-star (thin)": {
+      "true_d": "1*",
+      "lid_global": 0.9987388945122971,
+      "lid_junction": 1.119746562047723,
+      "lid_branch": 0.9816836016889589
+    },
+    "6-star (thick, 2D)": {
+      "true_d": "2*",
+      "lid_global": 2.0783661267368316,
+      "lid_junction": 2.0014485919585434,
+      "lid_branch": 2.0909071602352483
+    },
+    "6-star (512D dirs)": {
+      "true_d": "1*",
+      "lid_global": 1.0204037454276793,
+      "lid_junction": 0.9515717506132447,
+      "lid_branch": 1.0315036844220735
+    },
+    "6 clusters (local\u2248128)": {
+      "true_d": "128",
+      "lid_global": 16.26473085894519,
+      "lid_junction": NaN,
+      "lid_branch": NaN
+    },
+    "512D random (ambient)": {
+      "true_d": "512",
+      "lid_global": 130.3133354537332,
+      "lid_junction": NaN,
+      "lid_branch": NaN
+    }
+  },
+  "embedding_audit": {
+    "Q1": {
+      "n": 629,
+      "lid_twonn": 28.11103036673779,
+      "note": "n_valid=629  \u2016x\u2016 median=0.69"
+    },
+    "Q2": {
+      "n": 629,
+      "lid_twonn": 26.30396067720057,
+      "note": "n_valid=629  \u2016x\u2016 median=0.70"
+    },
+    "Q3": {
+      "n": 629,
+      "lid_twonn": 49.66840089248395,
+      "note": "n_valid=629  \u2016x\u2016 median=0.66"
+    },
+    "Q4": {
+      "n": 629,
+      "lid_twonn": 157.28554991447612,
+      "note": "n_valid=628  \u2016x\u2016 median=0.53"
+    },
+    "middle": {
+      "n": 22636,
+      "lid_twonn": 14.958761155424149,
+      "note": "n_valid=22636  \u2016x\u2016 median=0.70"
+    },
+    "interior": {
+      "n": 25152,
+      "lid_twonn": 9.232704190651834,
+      "note": "n_valid=25152  \u2016x\u2016 median=0.72"
+    },
+    "switchboard": {
+      "n": 2516,
+      "lid_twonn": 53.58310636872525,
+      "note": "n_valid=2514  \u2016x\u2016 median=0.67"
+    }
+  }
+}

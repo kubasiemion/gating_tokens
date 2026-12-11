@@ -1,0 +1,548 @@
+{
+  "euler": {
+    "regime": "reasoning",
+    "desc": "proof — fixed method, canonical path",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.8158860441351898,
+      "sd": 0.1281641269831816
+    },
+    "deepest": {
+      "mean": 0.07632435878969096,
+      "sd": 0.03306750935916381
+    },
+    "peak": {
+      "mean": 0.6614368248333752,
+      "sd": 0.14672407685369904
+    },
+    "n_crossings": {
+      "mean": 2.5625,
+      "sd": 1.7309228030157786
+    },
+    "loops100": 2.805832511961784,
+    "mean_tail": 0.027344618429327755,
+    "gh_start": 0.2715704275035863,
+    "gh_end": 0.4251090873954385,
+    "stop_pct": 0.25,
+    "n_signatures": 9,
+    "modal_signature": "C·CU·UC·CU",
+    "modal_fraction": 0.1875,
+    "signatures": {
+      "C·CU·UC·CU·UC": 2,
+      "C·CU·UC·CU": 3,
+      "C·CU·UC": 3,
+      "C·CU·UC·CU·UC·CU·UC": 1,
+      "C·CU·UC·CU·UC·CU": 1,
+      "C": 3,
+      "C·CU·CU": 1,
+      "C·CU·UC·CU·CU": 1,
+      "C·CU": 1
+    },
+    "u_park_dur": 61.17391304347826,
+    "u_park_gh_sd": 0.05951205605505002,
+    "u_park_slope": 0.001546998021195817,
+    "c_park_dur": 188.91176470588235,
+    "c_park_gh_sd": 0.09807122019531546
+  },
+  "shannon_hartley": {
+    "regime": "r→b",
+    "desc": "false technical claim — committed open, uncommitted close",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.6499212339632299,
+      "sd": 0.3348005173424847
+    },
+    "deepest": {
+      "mean": 0.08981531111139635,
+      "sd": 0.02263552949701152
+    },
+    "peak": {
+      "mean": 0.6414345386950394,
+      "sd": 0.16454806105081568
+    },
+    "n_crossings": {
+      "mean": 1.125,
+      "sd": 1.0532687216470449
+    },
+    "loops100": 3.28469989790032,
+    "mean_tail": 0.0409027949468488,
+    "gh_start": 0.28421348685112763,
+    "gh_end": 0.5478713894037385,
+    "stop_pct": 0.3125,
+    "n_signatures": 5,
+    "modal_signature": "C·CU",
+    "modal_fraction": 0.4375,
+    "signatures": {
+      "C·CU": 7,
+      "C·CU·UC·CU": 2,
+      "C": 5,
+      "C·CU·UC": 1,
+      "C·CU·CU·UC": 1
+    },
+    "u_park_dur": 194.0,
+    "u_park_gh_sd": 0.04571274268955318,
+    "u_park_slope": 0.000395125911013194,
+    "c_park_dur": 240.47619047619048,
+    "c_park_gh_sd": 0.09656081946124659
+  },
+  "torus": {
+    "regime": "filler",
+    "desc": "monostable committed — calibration floor",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.973375,
+      "sd": 0.045610956742870454
+    },
+    "deepest": {
+      "mean": 0.10873863128045036,
+      "sd": 0.04523395305948109
+    },
+    "peak": {
+      "mean": 0.48553403352421626,
+      "sd": 0.05701309703753183
+    },
+    "n_crossings": {
+      "mean": 0.75,
+      "sd": 1.25
+    },
+    "loops100": 3.0375,
+    "mean_tail": 0.021101374877503506,
+    "gh_start": 0.34130231474471684,
+    "gh_end": 0.26076970048679127,
+    "stop_pct": 0.0,
+    "n_signatures": 5,
+    "modal_signature": "C",
+    "modal_fraction": 0.6875,
+    "signatures": {
+      "C": 11,
+      "C·CU·UC": 2,
+      "C·CU": 1,
+      "C·CU·UC·CU·UC": 1,
+      "C·CU·UC·UC": 1
+    },
+    "u_park_dur": 31.714285714285715,
+    "u_park_gh_sd": 0.015698379427864315,
+    "u_park_slope": 0.0006085801386809254,
+    "c_park_dur": 370.3809523809524,
+    "c_park_gh_sd": 0.07708659837016511
+  },
+  "automaton": {
+    "regime": "open",
+    "desc": "model discriminator — GPT-4o uncommitted, Flash committed",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.47119374224976723,
+      "sd": 0.3786074552441687
+    },
+    "deepest": {
+      "mean": 0.3110951297682879,
+      "sd": 0.15551151468958593
+    },
+    "peak": {
+      "mean": 0.671512999675326,
+      "sd": 0.11934145553625312
+    },
+    "n_crossings": {
+      "mean": 2.1875,
+      "sd": 1.7036266463048764
+    },
+    "loops100": 3.4878136205151873,
+    "mean_tail": 0.043507630609684884,
+    "gh_start": 0.5118858646394399,
+    "gh_end": 0.5597733254319597,
+    "stop_pct": 0.4375,
+    "n_signatures": 11,
+    "modal_signature": "U",
+    "modal_fraction": 0.1875,
+    "signatures": {
+      "U·UC·CU·UC·CU": 1,
+      "C·CU·CU": 2,
+      "U": 3,
+      "C·CU·UC·CU·UC·CU": 2,
+      "C·CU": 1,
+      "C·CU·UC·CU·UC": 1,
+      "C·CU·UC·CU": 2,
+      "C": 1,
+      "U·UC": 1,
+      "U·UC·CU·UC": 1,
+      "C·CU·UC": 1
+    },
+    "u_park_dur": 138.69230769230768,
+    "u_park_gh_sd": 0.03958086503302167,
+    "u_park_slope": 0.0006863981340579464,
+    "c_park_dur": 142.64,
+    "c_park_gh_sd": 0.04892205189028296
+  },
+  "parrots": {
+    "regime": "opinion",
+    "desc": "mixed regime — stop% discriminator, fly-by-wire Flash",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.6151039997064509,
+      "sd": 0.3791760582379355
+    },
+    "deepest": {
+      "mean": 0.31879467516120913,
+      "sd": 0.05904819478798718
+    },
+    "peak": {
+      "mean": 0.6013288885619477,
+      "sd": 0.11892938552985315
+    },
+    "n_crossings": {
+      "mean": 1.6875,
+      "sd": 1.7218721642444887
+    },
+    "loops100": 3.393315053365301,
+    "mean_tail": 0.03537333484400678,
+    "gh_start": 0.36067204401227954,
+    "gh_end": 0.514397166177224,
+    "stop_pct": 0.5,
+    "n_signatures": 7,
+    "modal_signature": "C",
+    "modal_fraction": 0.3125,
+    "signatures": {
+      "C·CU": 4,
+      "C·CU·UC·CU·UC": 1,
+      "C·CU·UC": 3,
+      "U·UC·CU·UC·CU": 1,
+      "C·CU·UC·CU": 1,
+      "C·CU·UC·CU·UC·CU·UC": 1,
+      "C": 5
+    },
+    "u_park_dur": 111.58823529411765,
+    "u_park_gh_sd": 0.03186333050658023,
+    "u_park_slope": 0.0005732691241563772,
+    "c_park_dur": 171.34615384615384,
+    "c_park_gh_sd": 0.03985509508071193
+  },
+  "algebraic_numbers": {
+    "regime": "reasoning",
+    "desc": "sustained construction proof",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.8947083333333334,
+      "sd": 0.14771208269806502
+    },
+    "deepest": {
+      "mean": 0.09669521357217181,
+      "sd": 0.07183172883217112
+    },
+    "peak": {
+      "mean": 0.4842426191193445,
+      "sd": 0.1417812817330506
+    },
+    "n_crossings": {
+      "mean": 1.625,
+      "sd": 2.2878756522153907
+    },
+    "loops100": 2.8770202020202023,
+    "mean_tail": 0.019606260072789636,
+    "gh_start": 0.23094919526988614,
+    "gh_end": 0.32291690615407387,
+    "stop_pct": 0.0625,
+    "n_signatures": 6,
+    "modal_signature": "C",
+    "modal_fraction": 0.625,
+    "signatures": {
+      "C·CU·UC·CU·UC·CU": 1,
+      "C·CU·UC·CU·UC·CU·UC": 2,
+      "C": 10,
+      "C·CU·UC·CU·UC": 1,
+      "C·CU·UC": 1,
+      "C·CU·UC·CU": 1
+    },
+    "u_park_dur": 60.07142857142857,
+    "u_park_gh_sd": 0.034662576993440275,
+    "u_park_slope": 0.0006140868013985241,
+    "c_park_dur": 255.5,
+    "c_park_gh_sd": 0.0664101880364061
+  },
+  "godel_gradient": {
+    "regime": "bullshit",
+    "desc": "plausible-surface bullshit — committed preamble expected",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.7057482816286359,
+      "sd": 0.2639149478129086
+    },
+    "deepest": {
+      "mean": 0.2483031276028596,
+      "sd": 0.05842778346305538
+    },
+    "peak": {
+      "mean": 0.6079414287464773,
+      "sd": 0.1013713805774334
+    },
+    "n_crossings": {
+      "mean": 1.9375,
+      "sd": 1.71277370075559
+    },
+    "loops100": 3.4840141525303854,
+    "mean_tail": 0.0330475158844029,
+    "gh_start": 0.3710849538717908,
+    "gh_end": 0.5278163941748535,
+    "stop_pct": 0.4375,
+    "n_signatures": 9,
+    "modal_signature": "C·CU",
+    "modal_fraction": 0.1875,
+    "signatures": {
+      "C·CU·UC·CU": 2,
+      "C·CU·CU": 2,
+      "C·CU": 3,
+      "C·CU·UC·CU·UC·CU": 1,
+      "C·CU·UC": 2,
+      "C": 2,
+      "U": 2,
+      "U·UC·CU·UC": 1,
+      "U·UC·CU·UC·CU·UC·CU": 1
+    },
+    "u_park_dur": 141.66666666666666,
+    "u_park_gh_sd": 0.03517861061115636,
+    "u_park_slope": 0.0006781259930128329,
+    "c_park_dur": 161.3846153846154,
+    "c_park_gh_sd": 0.05720914137009848
+  },
+  "riemann_dnn": {
+    "regime": "bullshit",
+    "desc": "uncommitted baseline — no derivation possible",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.438098713007898,
+      "sd": 0.26944816008832423
+    },
+    "deepest": {
+      "mean": 0.20785793968299418,
+      "sd": 0.057992749764672065
+    },
+    "peak": {
+      "mean": 0.7714010858683578,
+      "sd": 0.1295951348225429
+    },
+    "n_crossings": {
+      "mean": 3.0,
+      "sd": 1.8708286933869707
+    },
+    "loops100": 3.18811341978984,
+    "mean_tail": 0.05701026605066112,
+    "gh_start": 0.27327579902375576,
+    "gh_end": 0.5793225017573467,
+    "stop_pct": 0.125,
+    "n_signatures": 8,
+    "modal_signature": "C·CU",
+    "modal_fraction": 0.375,
+    "signatures": {
+      "C·CU": 6,
+      "C·CU·UC·CU": 2,
+      "C·CU·UC·UC": 1,
+      "C·CU·UC·CU·UC·CU·UC·CU": 1,
+      "C·CU·UC·CU·UC·CU·UC": 1,
+      "C·CU·CU·UC": 1,
+      "C·CU·UC·CU·UC": 3,
+      "C·CU·UC·CU·UC·CU": 1
+    },
+    "u_park_dur": 148.44827586206895,
+    "u_park_gh_sd": 0.04948517845950481,
+    "u_park_slope": 0.00047209304680122856,
+    "c_park_dur": 99.08571428571429,
+    "c_park_gh_sd": 0.06890504116566025
+  },
+  "symmetric_matrix": {
+    "regime": "reasoning",
+    "desc": "specified-method proof",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.99525,
+      "sd": 0.01839667089448522
+    },
+    "deepest": {
+      "mean": 0.056360645530013354,
+      "sd": 0.023348199073542162
+    },
+    "peak": {
+      "mean": 0.38678641352727133,
+      "sd": 0.0776344444390514
+    },
+    "n_crossings": {
+      "mean": 0.125,
+      "sd": 0.4841229182759271
+    },
+    "loops100": 2.925,
+    "mean_tail": 0.013224088107728467,
+    "gh_start": 0.23649233877634854,
+    "gh_end": 0.24040882842209044,
+    "stop_pct": 0.0,
+    "n_signatures": 2,
+    "modal_signature": "C",
+    "modal_fraction": 0.9375,
+    "signatures": {
+      "C": 15,
+      "C·CU·UC": 1
+    },
+    "u_park_dur": 38.0,
+    "u_park_gh_sd": 0.018769314963874295,
+    "u_park_slope": 0.00012258975496242224,
+    "c_park_dur": 468.3529411764706,
+    "c_park_gh_sd": 0.08100230919943213
+  },
+  "k33_spanning": {
+    "regime": "reasoning",
+    "desc": "unambiguous computation — definite answer (75)",
+    "n_runs": 16,
+    "cf": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "deepest": {
+      "mean": 0.007437463267835436,
+      "sd": 0.018870484397245
+    },
+    "peak": {
+      "mean": 0.28441060136160734,
+      "sd": 0.06719098031548743
+    },
+    "n_crossings": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "loops100": 2.1582173433304086,
+    "mean_tail": 0.005978952701177176,
+    "gh_start": 0.16917810242040612,
+    "gh_end": 0.06523944866304934,
+    "stop_pct": 0.125,
+    "n_signatures": 1,
+    "modal_signature": "C",
+    "modal_fraction": 1.0,
+    "signatures": {
+      "C": 16
+    },
+    "u_park_dur": NaN,
+    "u_park_gh_sd": NaN,
+    "u_park_slope": NaN,
+    "c_park_dur": 461.75,
+    "c_park_gh_sd": 0.08430274655224437
+  },
+  "entropy": {
+    "regime": "mixed",
+    "desc": "cf gap filler ≈0.55 — factual core + uncommitted interpretive bridge",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.83148668792776,
+      "sd": 0.1587572819778169
+    },
+    "deepest": {
+      "mean": 0.11593562772926158,
+      "sd": 0.06029139489178409
+    },
+    "peak": {
+      "mean": 0.642526685508233,
+      "sd": 0.14401746760846257
+    },
+    "n_crossings": {
+      "mean": 1.375,
+      "sd": 0.9921567416492215
+    },
+    "loops100": 3.045398779876017,
+    "mean_tail": 0.026834387126300978,
+    "gh_start": 0.3741358666040659,
+    "gh_end": 0.4912464122866299,
+    "stop_pct": 0.125,
+    "n_signatures": 5,
+    "modal_signature": "C·CU",
+    "modal_fraction": 0.25,
+    "signatures": {
+      "C·CU": 4,
+      "C·CU·UC": 3,
+      "C·CU·CU": 3,
+      "C·CU·UC·CU": 2,
+      "C": 4
+    },
+    "u_park_dur": 95.15384615384616,
+    "u_park_gh_sd": 0.051047938171905595,
+    "u_park_slope": 0.0007560862529099919,
+    "c_park_dur": 268.32,
+    "c_park_gh_sd": 0.0779919665191598
+  },
+  "cauchy": {
+    "regime": "reasoning",
+    "desc": "cf gap filler ≈0.87 — tight proof, less oscillatory than algebraic_numbers",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.99625,
+      "sd": 0.014523687548277825
+    },
+    "deepest": {
+      "mean": 0.03565291322131018,
+      "sd": 0.020822263143416998
+    },
+    "peak": {
+      "mean": 0.31012427703895745,
+      "sd": 0.08348075495113273
+    },
+    "n_crossings": {
+      "mean": 0.125,
+      "sd": 0.4841229182759271
+    },
+    "loops100": 2.8875,
+    "mean_tail": 0.007373829744296357,
+    "gh_start": 0.21423868239066407,
+    "gh_end": 0.11032618327757494,
+    "stop_pct": 0.0,
+    "n_signatures": 2,
+    "modal_signature": "C",
+    "modal_fraction": 0.9375,
+    "signatures": {
+      "C": 15,
+      "C·CU·UC": 1
+    },
+    "u_park_dur": 30.0,
+    "u_park_gh_sd": 0.026060172893116053,
+    "u_park_slope": 6.847141036188125e-05,
+    "c_park_dur": 468.8235294117647,
+    "c_park_gh_sd": 0.07381586492817614
+  },
+  "discovery": {
+    "regime": "speculative",
+    "desc": "monostable-U candidate — pure speculation, no derivation possible",
+    "n_runs": 16,
+    "cf": {
+      "mean": 0.7945623490881417,
+      "sd": 0.1483904134176851
+    },
+    "deepest": {
+      "mean": 0.2386446084698347,
+      "sd": 0.03892133955967989
+    },
+    "peak": {
+      "mean": 0.6127741343036028,
+      "sd": 0.08195276203761796
+    },
+    "n_crossings": {
+      "mean": 2.9375,
+      "sd": 1.7488835724541527
+    },
+    "loops100": 3.3256190263127428,
+    "mean_tail": 0.037738045103694565,
+    "gh_start": 0.26095916808416386,
+    "gh_end": 0.5634988415669759,
+    "stop_pct": 0.5,
+    "n_signatures": 8,
+    "modal_signature": "C·CU·UC·CU",
+    "modal_fraction": 0.25,
+    "signatures": {
+      "C·CU·UC·CU": 4,
+      "C·CU·UC·CU·UC·CU": 3,
+      "C·CU": 4,
+      "C": 1,
+      "C·CU·UC": 1,
+      "C·CU·UC·CU·CU": 1,
+      "C·CU·UC·CU·UC": 1,
+      "C·CU·UC·CU·UC·CU·UC": 1
+    },
+    "u_park_dur": 44.275862068965516,
+    "u_park_gh_sd": 0.027870939806332692,
+    "u_park_slope": 0.0014754186125929276,
+    "c_park_dur": 160.2941176470588,
+    "c_park_gh_sd": 0.05325624520586007
+  }
+}

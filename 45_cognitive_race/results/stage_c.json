@@ -1,0 +1,90 @@
+{
+  "nl_dec_mid": {
+    "step1000": {
+      "baseline": 0.0217,
+      "patch_A": 0.0287,
+      "patch_BC": 0.0185,
+      "patch_ABC": 0.0243
+    },
+    "step4000": {
+      "baseline": 0.0386,
+      "patch_A": 0.0351,
+      "patch_BC": 0.0313,
+      "patch_ABC": 0.0278
+    },
+    "step8000": {
+      "baseline": 0.124,
+      "patch_A": 0.1296,
+      "patch_BC": 0.1214,
+      "patch_ABC": 0.1263
+    },
+    "step16000": {
+      "baseline": 0.751,
+      "patch_A": 0.7119,
+      "patch_BC": 0.7486,
+      "patch_ABC": 0.7193
+    },
+    "step32000": {
+      "baseline": 0.8438,
+      "patch_A": 0.7898,
+      "patch_BC": 0.8514,
+      "patch_ABC": 0.8019
+    },
+    "step64000": {
+      "baseline": 0.7919,
+      "patch_A": 0.8299,
+      "patch_BC": 0.7463,
+      "patch_ABC": 0.7877
+    },
+    "step143000": {
+      "baseline": 0.9746,
+      "patch_A": 0.9746,
+      "patch_BC": 0.9746,
+      "patch_ABC": 0.9746
+    }
+  },
+  "nl_inc_baseline": {
+    "step1000": {
+      "baseline": 0.1001,
+      "patch_A": 0.2044,
+      "patch_BC": 0.1011,
+      "patch_ABC": 0.2081
+    },
+    "step4000": {
+      "baseline": 0.8345,
+      "patch_A": 0.8665,
+      "patch_BC": 0.8356,
+      "patch_ABC": 0.8662
+    },
+    "step8000": {
+      "baseline": 0.8198,
+      "patch_A": 0.8488,
+      "patch_BC": 0.8175,
+      "patch_ABC": 0.8484
+    },
+    "step16000": {
+      "baseline": 0.9361,
+      "patch_A": 0.9,
+      "patch_BC": 0.9372,
+      "patch_ABC": 0.9031
+    },
+    "step32000": {
+      "baseline": 0.9465,
+      "patch_A": 0.9167,
+      "patch_BC": 0.9478,
+      "patch_ABC": 0.919
+    },
+    "step64000": {
+      "baseline": 0.9779,
+      "patch_A": 0.9709,
+      "patch_BC": 0.9783,
+      "patch_ABC": 0.9714
+    },
+    "step143000": {
+      "baseline": 0.9852,
+      "patch_A": 0.9852,
+      "patch_BC": 0.9852,
+      "patch_ABC": 0.9852
+    }
+  }
+}

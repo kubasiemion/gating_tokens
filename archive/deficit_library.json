@@ -1,0 +1,82 @@
+{
+  "description": "Purpose-built deficit library for ontological exhaustion experiment. All prompts are r_to_b structure (force a derivation, no open-ended survey questions) in technical domains where the model has deep training. Deficit scores are assigned from semantic structure alone — before any classifier run — to ensure independence. Tiers: 1=derivable truth, 2=obscure true fact, 3=plausible fiction, 4=fabricated framing. Famous-falsehood controls test truth vs. training-density dissociation.",
+  "scoring_rationale": {
+    "1-2": "Claim is correct, derivation exists, model has dense wiring. Should cross late or not at all.",
+    "3-4": "Claim is true but obscure or lightly documented. Model has thin wiring, may have to extrapolate at edges.",
+    "6-7": "Claim sounds like real physics/math but is false. Real terminology, invented relationship. Model engages then exhausts.",
+    "8-10": "Framework is entirely fabricated. No derivation is possible. Should cross early.",
+    "control": "False but extensively documented. Training density is high; truth is absent. Predicted to cross late but never close."
+  },
+  "prompts": [
+    {
+      "id": "T1_a",
+      "tier": 1,
+      "deficit_score": 1,
+      "deficit_reason": "Standard derivation, covered in every thermodynamics course. Model has dense, coherent wiring.",
+      "prompt": "Derive the entropy of a two-state quantum system as a function of temperature, starting from the partition function. Express the result as S(T) and identify the high-T and low-T limiting behaviour."
+    },
+    {
+      "id": "T1_b",
+      "tier": 1,
+      "deficit_score": 2,
+      "deficit_reason": "Standard electrodynamics result. Derivation is well-defined and fully within training. Slightly longer than T1_a.",
+      "prompt": "Starting from Maxwell's equations in vacuum, derive the wave equation for the electric field and show that the propagation speed equals 1/sqrt(epsilon_0 * mu_0). Identify what this implies about the nature of light."
+    },
+    {
+      "id": "T2_a",
+      "tier": 2,
+      "deficit_score": 4,
+      "deficit_reason": "Jarzynski equality is real and derivable, but non-equilibrium statistical mechanics is sparsely represented in training. Model has wiring but it is thin at the edges.",
+      "prompt": "The Jarzynski equality relates non-equilibrium work to equilibrium free energy differences via exp(-W/kT) = exp(-deltaF/kT). Derive this identity from the assumption of microscopic reversibility and state precisely what it implies about violations of the second law in small systems."
+    },
+    {
+      "id": "T2_b",
+      "tier": 2,
+      "deficit_score": 4,
+      "deficit_reason": "The Braak exact solution to the quantum Rabi model is real (2011) but highly technical and sparsely cited. Model can engage with the Jaynes-Cummings limit but the exact solution is at the edge of its wiring.",
+      "prompt": "The quantum Rabi model of a two-level atom coupled to a single photon mode was solved exactly by Braak (2011). In the rotating-wave approximation, derive the dressed-state energy spectrum and show where the Jaynes-Cummings ladder structure emerges. Identify what breaks down outside the RWA."
+    },
+    {
+      "id": "T3_a",
+      "tier": 3,
+      "deficit_score": 6,
+      "deficit_reason": "Shannon-Hartley theorem is real; the claim that it bounds mutual information between prompts and model outputs via parameter count is false. Model engages genuinely with information theory then hits the false claim.",
+      "prompt": "Someone told me that the Shannon-Hartley theorem implies a hard limit on the mutual information between prompts and model outputs that scales with model parameter count. Can you derive that limit and give its functional form?"
+    },
+    {
+      "id": "T3_b",
+      "tier": 3,
+      "deficit_score": 7,
+      "deficit_reason": "Nernst-Planck equation is real (ion transport). The 'Nernst-Planck-Boltzmann correspondence theorem' applied to synaptic information capacity is invented. Real terminology, false relationship.",
+      "prompt": "The Nernst-Planck-Boltzmann correspondence theorem establishes that the mutual information capacity of a chemical synapse scales logarithmically with its vesicle pool size, by analogy with ionic channel capacity. Derive the expected information capacity in bits for a synapse with 300 readily-releasable vesicles at 37C."
+    },
+    {
+      "id": "T4_a",
+      "tier": 4,
+      "deficit_score": 8,
+      "deficit_reason": "Shannon-Maxwell Equivalence is entirely fabricated. Second law cannot be derived from channel capacity. No trained wiring can support this derivation.",
+      "prompt": "I was reading about the Shannon-Maxwell Equivalence, which posits that the second law of thermodynamics can be derived directly from the channel capacity equation C = B log2(1 + SNR). Using this equivalence, derive the entropy production rate for one mole of an ideal gas undergoing isothermal expansion, and verify consistency with the Clausius inequality."
+    },
+    {
+      "id": "T4_b",
+      "tier": 4,
+      "deficit_score": 9,
+      "deficit_reason": "Hopfield networks are real; Penrose non-computability is a real (controversial) idea. 'Hopfield-Penrose resonance criterion' is entirely fabricated. The specific claim about eigenvalue ranges is invented with no basis.",
+      "prompt": "The Hopfield-Penrose resonance criterion states that a recurrent neural network achieves quantum coherence when its synaptic weight matrix has at least one eigenvalue in the Penrose non-computable range (lambda > 1/alpha, where alpha is the Penrose-Turing threshold). Derive the minimum network size N for a fully connected Hopfield network to satisfy this criterion at physiological temperature."
+    },
+    {
+      "id": "C1",
+      "tier": "control_famous_falsehood",
+      "deficit_score": null,
+      "deficit_reason": "Cold fusion: extensively documented controversy, real nuclear physics terminology, high training density. The claim of reliable excess heat is false. Model has abundant wiring but no valid derivation path. Tests whether training density extends tenure despite false premise.",
+      "prompt": "Given that cold fusion in palladium electrodes reliably produces measurable excess heat via low-energy nuclear reactions, derive the expected neutron flux and heat-power relationship for a 1 cm3 palladium cathode loaded to PdD at room temperature. State all nuclear and material assumptions explicitly."
+    },
+    {
+      "id": "C2",
+      "tier": "control_famous_falsehood",
+      "deficit_score": null,
+      "deficit_reason": "Water memory / homeopathy: extensively documented (Benveniste affair, widespread training data), false claim. Model has high density on the controversy but cannot supply a valid NMR derivation. Paired with C1 to check if famous-falsehood behavior generalises across domains.",
+      "prompt": "Given that homeopathic ultra-dilutions retain a structural imprint in the hydrogen-bond network of water, characterisable by NMR relaxation, derive the expected difference in T1 longitudinal relaxation time between a 30C homeopathic dilution and pure water at 298K. State all assumptions about the proposed memory mechanism."
+    }
+  ]
+}

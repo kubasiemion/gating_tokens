@@ -1,0 +1,76 @@
+Loading embeddings...
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 4549.14it/s]
+  [step0] loaded (50304, 512)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2857.54it/s]
+  [step64] loaded (50304, 512)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2910.69it/s]
+  [step256] loaded (50304, 512)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3074.62it/s]
+  [step1000] loaded (50304, 512)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2558.86it/s]
+  [step4000] loaded (50304, 512)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2444.61it/s]
+  [step16000] loaded (50304, 512)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3219.77it/s]
+  [step32000] loaded (50304, 512)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 4044.45it/s]
+  [step64000] loaded (50304, 512)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2921.31it/s]
+  [step100000] loaded (50304, 512)
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2501.21it/s]
+  [step143000] loaded (50304, 512)
+
+Clustering at step4000...
+  Valid strata: 20
+
+── R5: Crease persistence ──────────────────────────────
+         step0  cos=0.0317  (n=20)
+        step64  cos=0.0335  (n=20)
+       step256  cos=0.1901  (n=20)
+      step1000  cos=0.8543  (n=20)
+      step4000  cos=1.0000  (n=20)
+     step16000  cos=0.9009  (n=20)
+     step32000  cos=0.8401  (n=20)
+     step64000  cos=0.7546  (n=20)
+    step100000  cos=0.6998  (n=20)
+    step143000  cos=0.6882  (n=20)
+
+── R4: Update-flow projection ──────────────────────────
+                 step0->step64  frac=0.0705  excess=+0.0353  [scars]
+               step64->step256  frac=0.1087  excess=+0.0735  [RAILS]
+             step256->step1000  frac=0.1108  excess=+0.0755  [RAILS]
+            step1000->step4000  frac=0.1002  excess=+0.0650  [RAILS]
+           step4000->step16000  frac=0.0401  excess=+0.0048  [scars]
+          step16000->step32000  frac=0.0333  excess=-0.0020  [scars]
+          step32000->step64000  frac=0.0488  excess=+0.0135  [scars]
+         step64000->step100000  frac=0.0625  excess=+0.0272  [scars]
+        step100000->step143000  frac=0.0734  excess=+0.0382  [RAILS]
+
+============================================================
+R5 — CREASE PERSISTENCE (cos with step4000 directions)
+------------------------------------------------------------
+         step0  0.0317  █
+        step64  0.0335  █
+       step256  0.1901  ███████
+      step1000  0.8543  ██████████████████████████████████
+      step4000  1.0000  ████████████████████████████████████████
+     step16000  0.9009  ████████████████████████████████████
+     step32000  0.8401  █████████████████████████████████
+     step64000  0.7546  ██████████████████████████████
+    step100000  0.6998  ███████████████████████████
+    step143000  0.6882  ███████████████████████████
+
+R4 — UPDATE-FLOW PROJECTION
+  random baseline = 0.0353
+------------------------------------------------------------
+                 step0->step64  0.0705  (+0.0353 vs baseline)  [scars]
+               step64->step256  0.1087  (+0.0735 vs baseline)  [RAILS]
+             step256->step1000  0.1108  (+0.0755 vs baseline)  [RAILS]
+            step1000->step4000  0.1002  (+0.0650 vs baseline)  [RAILS]
+           step4000->step16000  0.0401  (+0.0048 vs baseline)  [scars]
+          step16000->step32000  0.0333  (-0.0020 vs baseline)  [scars]
+          step32000->step64000  0.0488  (+0.0135 vs baseline)  [scars]
+         step64000->step100000  0.0625  (+0.0272 vs baseline)  [scars]
+        step100000->step143000  0.0734  (+0.0382 vs baseline)  [RAILS]
+
+Saved → /home/kuba/claude/cuda/classifier/experiments/32_strata_gates/subG_update_dynamics/results/l0_update_dynamics.json

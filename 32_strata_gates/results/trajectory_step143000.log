@@ -1,0 +1,47 @@
+Resuming — loaded 135 rows from {'step143000', 'step0', 'step64', 'step256', 'step4000', 'step1000'}
+
+── step143000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 8966.73it/s]
+[transformers] The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+  rote: median mean_h=0.520
+  ease: median mean_h=0.406
+
+============================================================================
+TRAJECTORY CLASSIFICATION vs FRAMING LABELS
+============================================================================
+          content   lbl   s4k_h  s143k_h        Δ  traj     match?
+----------------------------------------------------------------------------
+              ftc  rote   0.665    0.601   -0.064  rote       ✓
+              ftc  ease   0.361    0.262   -0.099  rote       ✗
+           primes  rote   0.271    0.596   +0.324  ease       ✗
+           primes  ease   0.495    0.514   +0.019  stable     ✓
+       pythagoras  rote   0.610    0.356   -0.254  rote       ✓
+       pythagoras  ease   0.341    0.263   -0.078  rote       ✗
+           newton  rote   0.520    0.516   -0.003  stable     ✓
+           newton  ease   0.286    0.304   +0.019  stable     ✓
+        recursion  rote   0.441    0.618   +0.177  ease       ✗
+        recursion  ease   0.672    0.333   -0.339  rote       ✗
+       french_rev  rote   0.590    0.531   -0.059  rote       ✓
+       french_rev  ease   0.317    0.429   +0.111  ease       ✓
+          nat_sel  rote   0.296    0.202   -0.094  rote       ✓
+          nat_sel  ease   0.339    0.472   +0.133  ease       ✓
+         periodic  rote   0.459    0.524   +0.066  ease       ✗
+
+PE1 (confirming pairs trajectory-consistent): CONFIRMED
+  nat_sel/rote: Δ=-0.094 → rote ✓
+  nat_sel/ease: Δ=+0.133 → ease ✓
+
+PE2 (≥4 violating 'rote' probes have non-rote trajectory): CONFIRMED (4/9)
+  primes/rote: Δ=+0.324 → ease
+  newton/rote: Δ=-0.003 → stable
+  recursion/rote: Δ=+0.177 → ease
+  periodic/rote: Δ=+0.066 → ease
+
+PE3a (FTC formal is flat-high/ease): FALSIFIED  (traj=rote, Δ=-0.064)
+PE3b (FTC intuition is rote): CONFIRMED  (traj=rote, Δ=-0.099)
+
+PE4 (content determines mode, intra-content trajectory agreement >50%): FALSIFIED (4/8 content areas agree)
+
+Label accuracy (framing matches trajectory): 9/15
+  'ease' labels correct: 4/14
+  'rote' labels correct: 5/14

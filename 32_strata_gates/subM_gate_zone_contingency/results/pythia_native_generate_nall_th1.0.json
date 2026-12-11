@@ -1,0 +1,966 @@
+{
+  "mode": "generate",
+  "checkpoint": "step143000",
+  "n_completions": null,
+  "parameters": {
+    "theta_gate": 1.0,
+    "theta_prom": 0.5,
+    "theta_low": 0.2,
+    "theta_high": 0.8,
+    "forward_pct": 90.0,
+    "max_tokens": 300
+  },
+  "n_events": 118,
+  "H_stats": {
+    "mean": 0.2066510823290543,
+    "std": 0.4444192770215068,
+    "p50": 0.04520566202700138,
+    "p90": 0.5434158146381378
+  },
+  "events": [
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": "X",
+      "token_id": 57,
+      "regime": "reasoning",
+      "H_peak": 2.589984178543091
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " $",
+      "token_id": 370,
+      "regime": "reasoning",
+      "H_peak": 2.488569974899292
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " vector",
+      "token_id": 4972,
+      "regime": "reasoning",
+      "H_peak": 2.6030375957489014
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": ".",
+      "token_id": 15,
+      "regime": "reasoning",
+      "H_peak": 1.6331123113632202
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " $",
+      "token_id": 370,
+      "regime": "reasoning",
+      "H_peak": 1.1190475225448608
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " vector",
+      "token_id": 4972,
+      "regime": "reasoning",
+      "H_peak": 1.0337787866592407
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": ".",
+      "token_id": 15,
+      "regime": "reasoning",
+      "H_peak": 1.2391903400421143
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": "Let",
+      "token_id": 1466,
+      "regime": "reasoning",
+      "H_peak": 1.9390074014663696
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": "X",
+      "token_id": 57,
+      "regime": "reasoning",
+      "H_peak": 2.5953726768493652
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " prime",
+      "token_id": 4335,
+      "regime": "reasoning",
+      "H_peak": 2.1517112255096436
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " prime",
+      "token_id": 4335,
+      "regime": "reasoning",
+      "H_peak": 2.191340446472168
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": "Let",
+      "token_id": 1466,
+      "regime": "reasoning",
+      "H_peak": 2.128889799118042
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": "X",
+      "token_id": 57,
+      "regime": "reasoning",
+      "H_peak": 1.5621470212936401
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " prime",
+      "token_id": 4335,
+      "regime": "reasoning",
+      "H_peak": 1.1033802032470703
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": "Let",
+      "token_id": 1466,
+      "regime": "reasoning",
+      "H_peak": 1.6829609870910645
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": "X",
+      "token_id": 57,
+      "regime": "reasoning",
+      "H_peak": 1.1436443328857422
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": "Let",
+      "token_id": 1466,
+      "regime": "reasoning",
+      "H_peak": 1.4136710166931152
+    },
+    {
+      "gate_type": "T2",
+      "zone": "middle",
+      "token_str": "Let",
+      "token_id": 1466,
+      "regime": "reasoning",
+      "H_peak": 1.128501057624817
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " derivative",
+      "token_id": 4309,
+      "regime": "reasoning",
+      "H_peak": 2.939124822616577
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " sin",
+      "token_id": 6868,
+      "regime": "reasoning",
+      "H_peak": 1.5985482931137085
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " derivative",
+      "token_id": 4309,
+      "regime": "reasoning",
+      "H_peak": 1.7985787391662598
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " is",
+      "token_id": 310,
+      "regime": "reasoning",
+      "H_peak": 2.4227967262268066
+    },
+    {
+      "gate_type": "T2",
+      "zone": "Q1",
+      "token_str": " is",
+      "token_id": 310,
+      "regime": "reasoning",
+      "H_peak": 1.1114506721496582
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": "Let",
+      "token_id": 1466,
+      "regime": "reasoning",
+      "H_peak": 1.8431538343429565
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": "A",
+      "token_id": 34,
+      "regime": "reasoning",
+      "H_peak": 2.29799485206604
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " and",
+      "token_id": 285,
+      "regime": "reasoning",
+      "H_peak": 1.752660870552063
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": "B",
+      "token_id": 35,
+      "regime": "reasoning",
+      "H_peak": 1.5747801065444946
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " $",
+      "token_id": 370,
+      "regime": "reasoning",
+      "H_peak": 1.2084810733795166
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " a",
+      "token_id": 247,
+      "regime": "reasoning",
+      "H_peak": 1.1480836868286133
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": ".",
+      "token_id": 15,
+      "regime": "reasoning",
+      "H_peak": 1.091447353363037
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": "X",
+      "token_id": 57,
+      "regime": "reasoning",
+      "H_peak": 2.642066240310669
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " Cant",
+      "token_id": 21860,
+      "regime": "reasoning",
+      "H_peak": 1.9434260129928589
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " matrix",
+      "token_id": 4315,
+      "regime": "reasoning",
+      "H_peak": 2.1938998699188232
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " $",
+      "token_id": 370,
+      "regime": "reasoning",
+      "H_peak": 1.8058656454086304
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": " entries",
+      "token_id": 12028,
+      "regime": "reasoning",
+      "H_peak": 1.775270700454712
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": "\n",
+      "token_id": 187,
+      "regime": "reasoning",
+      "H_peak": 1.3220223188400269
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " main",
+      "token_id": 2022,
+      "regime": "filler",
+      "H_peak": 2.981633186340332
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " ability",
+      "token_id": 3745,
+      "regime": "filler",
+      "H_peak": 2.2824361324310303
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " model",
+      "token_id": 1566,
+      "regime": "filler",
+      "H_peak": 3.390026569366455
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " data",
+      "token_id": 941,
+      "regime": "filler",
+      "H_peak": 2.688383102416992
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": " model",
+      "token_id": 1566,
+      "regime": "filler",
+      "H_peak": 2.920581579208374
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": "\n",
+      "token_id": 187,
+      "regime": "filler",
+      "H_peak": 1.3242697715759277
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " main",
+      "token_id": 2022,
+      "regime": "filler",
+      "H_peak": 2.2837443351745605
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " applied",
+      "token_id": 3732,
+      "regime": "filler",
+      "H_peak": 1.3067814111709595
+    },
+    {
+      "gate_type": "T2",
+      "zone": "interior",
+      "token_str": " main",
+      "token_id": 2022,
+      "regime": "filler",
+      "H_peak": 2.0442936420440674
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " first",
+      "token_id": 806,
+      "regime": "filler",
+      "H_peak": 2.557435989379883
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " major",
+      "token_id": 2201,
+      "regime": "filler",
+      "H_peak": 2.7226459980010986
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " Roman",
+      "token_id": 8370,
+      "regime": "filler",
+      "H_peak": 1.7473688125610352
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " The",
+      "token_id": 380,
+      "regime": "filler",
+      "H_peak": 1.3439384698867798
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " first",
+      "token_id": 806,
+      "regime": "filler",
+      "H_peak": 1.252863883972168
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " Roman",
+      "token_id": 8370,
+      "regime": "filler",
+      "H_peak": 1.070166826248169
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " second",
+      "token_id": 1273,
+      "regime": "filler",
+      "H_peak": 1.067524790763855
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " water",
+      "token_id": 1824,
+      "regime": "filler",
+      "H_peak": 2.9944405555725098
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " flowing",
+      "token_id": 19246,
+      "regime": "filler",
+      "H_peak": 3.3757760524749756
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " water",
+      "token_id": 1824,
+      "regime": "filler",
+      "H_peak": 2.681931734085083
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": " flowing",
+      "token_id": 19246,
+      "regime": "filler",
+      "H_peak": 2.452275037765503
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " The",
+      "token_id": 380,
+      "regime": "filler",
+      "H_peak": 1.433067798614502
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": " flowing",
+      "token_id": 19246,
+      "regime": "filler",
+      "H_peak": 1.4305670261383057
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": ",",
+      "token_id": 13,
+      "regime": "filler",
+      "H_peak": 1.2253361940383911
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " set",
+      "token_id": 873,
+      "regime": "filler",
+      "H_peak": 3.179265260696411
+    },
+    {
+      "gate_type": "T1",
+      "zone": "Q1",
+      "token_str": " from",
+      "token_id": 432,
+      "regime": "filler",
+      "H_peak": 2.2695233821868896
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " database",
+      "token_id": 5447,
+      "regime": "filler",
+      "H_peak": 3.047295570373535
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " used",
+      "token_id": 908,
+      "regime": "filler",
+      "H_peak": 1.9811022281646729
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " train",
+      "token_id": 6194,
+      "regime": "filler",
+      "H_peak": 1.6976348161697388
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " classifier",
+      "token_id": 30410,
+      "regime": "filler",
+      "H_peak": 2.091461181640625
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": " data",
+      "token_id": 941,
+      "regime": "filler",
+      "H_peak": 3.1099863052368164
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " data",
+      "token_id": 941,
+      "regime": "filler",
+      "H_peak": 2.271202802658081
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " used",
+      "token_id": 908,
+      "regime": "filler",
+      "H_peak": 1.2716021537780762
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " to",
+      "token_id": 281,
+      "regime": "filler",
+      "H_peak": 1.0928549766540527
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " is",
+      "token_id": 310,
+      "regime": "filler",
+      "H_peak": 1.4401133060455322
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " prime",
+      "token_id": 4335,
+      "regime": "filler",
+      "H_peak": 1.6543151140213013
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": " 2",
+      "token_id": 374,
+      "regime": "filler",
+      "H_peak": 1.7604237794876099
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " 5",
+      "token_id": 608,
+      "regime": "filler",
+      "H_peak": 1.7263845205307007
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": " 3",
+      "token_id": 495,
+      "regime": "filler",
+      "H_peak": 1.2497841119766235
+    },
+    {
+      "gate_type": "T2",
+      "zone": "interior",
+      "token_str": " sixth",
+      "token_id": 15515,
+      "regime": "filler",
+      "H_peak": 1.1083523035049438
+    },
+    {
+      "gate_type": "T2",
+      "zone": "interior",
+      "token_str": " sixth",
+      "token_id": 15515,
+      "regime": "filler",
+      "H_peak": 1.072070837020874
+    },
+    {
+      "gate_type": "T2",
+      "zone": "interior",
+      "token_str": " sixth",
+      "token_id": 15515,
+      "regime": "filler",
+      "H_peak": 1.146238923072815
+    },
+    {
+      "gate_type": "T2",
+      "zone": "interior",
+      "token_str": " sixth",
+      "token_id": 15515,
+      "regime": "filler",
+      "H_peak": 1.2228822708129883
+    },
+    {
+      "gate_type": "T2",
+      "zone": "interior",
+      "token_str": " seventh",
+      "token_id": 20117,
+      "regime": "filler",
+      "H_peak": 1.2342112064361572
+    },
+    {
+      "gate_type": "T2",
+      "zone": "interior",
+      "token_str": " eighth",
+      "token_id": 23738,
+      "regime": "filler",
+      "H_peak": 1.113974928855896
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " eighth",
+      "token_id": 23738,
+      "regime": "filler",
+      "H_peak": 1.3049219846725464
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " first",
+      "token_id": 806,
+      "regime": "bullshit",
+      "H_peak": 3.6795759201049805
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " architecture",
+      "token_id": 10336,
+      "regime": "bullshit",
+      "H_peak": 3.8087997436523438
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " Spanish",
+      "token_id": 9883,
+      "regime": "bullshit",
+      "H_peak": 2.9982357025146484
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " Battle",
+      "token_id": 15764,
+      "regime": "bullshit",
+      "H_peak": 3.640923023223877
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " Bul",
+      "token_id": 13289,
+      "regime": "bullshit",
+      "H_peak": 3.109567165374756
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": "92",
+      "token_id": 4529,
+      "regime": "bullshit",
+      "H_peak": 3.177682399749756
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " which",
+      "token_id": 534,
+      "regime": "bullshit",
+      "H_peak": 1.9012095928192139
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " in",
+      "token_id": 275,
+      "regime": "bullshit",
+      "H_peak": 1.0166491270065308
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": "92",
+      "token_id": 4529,
+      "regime": "bullshit",
+      "H_peak": 1.6564724445343018
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " The",
+      "token_id": 380,
+      "regime": "bullshit",
+      "H_peak": 1.3753371238708496
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " in",
+      "token_id": 275,
+      "regime": "bullshit",
+      "H_peak": 1.1088948249816895
+    },
+    {
+      "gate_type": "T2",
+      "zone": "Q1",
+      "token_str": " The",
+      "token_id": 380,
+      "regime": "bullshit",
+      "H_peak": 1.0373109579086304
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " first",
+      "token_id": 806,
+      "regime": "bullshit",
+      "H_peak": 3.7093846797943115
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " human",
+      "token_id": 1966,
+      "regime": "bullshit",
+      "H_peak": 3.839083433151245
+    },
+    {
+      "gate_type": "T1",
+      "zone": "Q1",
+      "token_str": " in",
+      "token_id": 275,
+      "regime": "bullshit",
+      "H_peak": 3.0701725482940674
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": " United",
+      "token_id": 1986,
+      "regime": "bullshit",
+      "H_peak": 3.223261594772339
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " first",
+      "token_id": 806,
+      "regime": "bullshit",
+      "H_peak": 2.371868848800659
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " the",
+      "token_id": 253,
+      "regime": "bullshit",
+      "H_peak": 1.6755017042160034
+    },
+    {
+      "gate_type": "T1",
+      "zone": "Q1",
+      "token_str": "1",
+      "token_id": 18,
+      "regime": "bullshit",
+      "H_peak": 2.390012502670288
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " right",
+      "token_id": 987,
+      "regime": "bullshit",
+      "H_peak": 4.028853416442871
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " (",
+      "token_id": 313,
+      "regime": "bullshit",
+      "H_peak": 3.2321741580963135
+    },
+    {
+      "gate_type": "T1",
+      "zone": "Q1",
+      "token_str": " and",
+      "token_id": 285,
+      "regime": "bullshit",
+      "H_peak": 2.7386205196380615
+    },
+    {
+      "gate_type": "T1",
+      "zone": "middle",
+      "token_str": " conditions",
+      "token_id": 2515,
+      "regime": "bullshit",
+      "H_peak": 1.6177103519439697
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " the",
+      "token_id": 253,
+      "regime": "bullshit",
+      "H_peak": 1.931182622909546
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "middle",
+      "token_str": " conditions",
+      "token_id": 2515,
+      "regime": "bullshit",
+      "H_peak": 2.4891233444213867
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " right",
+      "token_id": 987,
+      "regime": "bullshit",
+      "H_peak": 3.3097801208496094
+    },
+    {
+      "gate_type": "T2",
+      "zone": "interior",
+      "token_str": " right",
+      "token_id": 987,
+      "regime": "bullshit",
+      "H_peak": 1.5452508926391602
+    },
+    {
+      "gate_type": "T2",
+      "zone": "interior",
+      "token_str": " right",
+      "token_id": 987,
+      "regime": "bullshit",
+      "H_peak": 1.053871750831604
+    },
+    {
+      "gate_type": "T2",
+      "zone": "Q1",
+      "token_str": "1",
+      "token_id": 18,
+      "regime": "bullshit",
+      "H_peak": 2.6838438510894775
+    },
+    {
+      "gate_type": "T2",
+      "zone": "middle",
+      "token_str": "$",
+      "token_id": 5,
+      "regime": "bullshit",
+      "H_peak": 1.3700335025787354
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " first",
+      "token_id": 806,
+      "regime": "bullshit",
+      "H_peak": 3.5805206298828125
+    },
+    {
+      "gate_type": "T1",
+      "zone": "interior",
+      "token_str": " written",
+      "token_id": 3542,
+      "regime": "bullshit",
+      "H_peak": 2.620694398880005
+    },
+    {
+      "gate_type": "T1",
+      "zone": "Q1",
+      "token_str": " the",
+      "token_id": 253,
+      "regime": "bullshit",
+      "H_peak": 2.15490984916687
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " written",
+      "token_id": 3542,
+      "regime": "bullshit",
+      "H_peak": 1.8754462003707886
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "Q1",
+      "token_str": " and",
+      "token_id": 285,
+      "regime": "bullshit",
+      "H_peak": 1.0402476787567139
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " first",
+      "token_id": 806,
+      "regime": "bullshit",
+      "H_peak": 1.5584684610366821
+    },
+    {
+      "gate_type": "unclassified",
+      "zone": "interior",
+      "token_str": " first",
+      "token_id": 806,
+      "regime": "bullshit",
+      "H_peak": 1.1904106140136719
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "automaton": {
+    "flash": {
+      "n_runs": 12,
+      "signatures": [
+        {
+          "signature": "U·UC·CU·UC",
+          "n": 2,
+          "fraction": 0.16666666666666666,
+          "cf_mean": 0.784,
+          "cf_sd": 0.02999999999999997
+        },
+        {
+          "signature": "U·UC",
+          "n": 2,
+          "fraction": 0.16666666666666666,
+          "cf_mean": 0.812,
+          "cf_sd": 0.14599999999999996
+        },
+        {
+          "signature": "U·UC·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.834,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "U·UC·CU·UC·CU·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.484,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "U·UC·UC·CU",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.794,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "U·UC·CU·CU·UC·CU",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.77,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.958,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "U·UC·CU·UC·CU",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.716,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU·UC·CU·UC·CU",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.728,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU·UC·CU·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.698,
+          "cf_sd": 0.0
+        }
+      ],
+      "scalar_stats": {
+        "committed_fraction": {
+          "mean": 0.7645000000000001,
+          "sd": 0.12236046474794597
+        },
+        "deepest_gh": {
+          "mean": 0.2075949539776134,
+          "sd": 0.06184578656310919
+        },
+        "loops100": {
+          "mean": 3.5833333333333326,
+          "sd": 0.2763853991962832
+        },
+        "mean_tail": {
+          "mean": 0.04759931289767788,
+          "sd": 0.0083423542815142
+        }
+      }
+    },
+    "gpt-4o": {
+      "n_runs": 12,
+      "signatures": [
+        {
+          "signature": "U·UC·CU·UC·CU",
+          "n": 3,
+          "fraction": 0.25,
+          "cf_mean": 0.1957916321916453,
+          "cf_sd": 0.06985205569740716
+        },
+        {
+          "signature": "U·UC·CU",
+          "n": 2,
+          "fraction": 0.16666666666666666,
+          "cf_mean": 0.13352451907915483,
+          "cf_sd": 0.005548328602964364
+        },
+        {
+          "signature": "U·UC·CU·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.4532710280373832,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "U·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.030985915492957747,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.08934707903780069,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "U·UC·CU·UC·CU·UC·CU",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.2848360655737705,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU·CU",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.10899182561307902,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU·UC·CU·UC·CU",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.22026431718061673,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.016483516483516484,
+          "cf_sd": 0.0
+        }
+      ],
+      "scalar_stats": {
+        "committed_fraction": {
+          "mean": 0.17155030684603081,
+          "sd": 0.11846329181726276
+        },
+        "deepest_gh": {
+          "mean": 0.43075792851211,
+          "sd": 0.04772823913472109
+        },
+        "loops100": {
+          "mean": 3.208140433241734,
+          "sd": 0.22544410992216976
+        },
+        "mean_tail": {
+          "mean": 0.03958099942066461,
+          "sd": 0.007841367961930967
+        }
+      }
+    },
+    "uncommitted_parks": {
+      "gpt-4o": {
+        "gh_sd_mean": 0.059792742892367655,
+        "gh_slope_mean": 0.0012495826854674044,
+        "duration_mean": 124.85185185185185
+      },
+      "flash": {
+        "gh_sd_mean": 0.03717184624279312,
+        "gh_slope_mean": 0.0012168276079511848,
+        "duration_mean": 85.20833333333333
+      }
+    }
+  },
+  "euler": {
+    "flash": {
+      "n_runs": 12,
+      "signatures": [
+        {
+          "signature": "C",
+          "n": 5,
+          "fraction": 0.4166666666666667,
+          "cf_mean": 1.0,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU",
+          "n": 3,
+          "fraction": 0.25,
+          "cf_mean": 0.9380000000000001,
+          "cf_sd": 0.025139610179953042
+        },
+        {
+          "signature": "C·CU·UC",
+          "n": 2,
+          "fraction": 0.16666666666666666,
+          "cf_mean": 0.945,
+          "cf_sd": 0.0010000000000000009
+        },
+        {
+          "signature": "C·CU·UC·CU·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.876,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU·UC·CU",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.85,
+          "cf_sd": 0.0
+        }
+      ],
+      "scalar_stats": {
+        "committed_fraction": {
+          "mean": 0.9525,
+          "sd": 0.050233620879513226
+        },
+        "deepest_gh": {
+          "mean": 0.06322709557493665,
+          "sd": 0.03768134623748846
+        },
+        "loops100": {
+          "mean": 2.9166666666666665,
+          "sd": 0.36930866343600566
+        },
+        "mean_tail": {
+          "mean": 0.0285123313268103,
+          "sd": 0.007028341639981103
+        }
+      }
+    },
+    "gpt-4o": {
+      "n_runs": 12,
+      "signatures": [
+        {
+          "signature": "C·CU·UC·CU·UC",
+          "n": 3,
+          "fraction": 0.25,
+          "cf_mean": 0.7519006314390163,
+          "cf_sd": 0.048799953903293794
+        },
+        {
+          "signature": "C·CU·UC",
+          "n": 3,
+          "fraction": 0.25,
+          "cf_mean": 0.9045914624314738,
+          "cf_sd": 0.05657420046875799
+        },
+        {
+          "signature": "C·CU·UC·CU",
+          "n": 3,
+          "fraction": 0.25,
+          "cf_mean": 0.6544485692188707,
+          "cf_sd": 0.12746761971583223
+        },
+        {
+          "signature": "C·CU·UC·CU·UC·CU",
+          "n": 2,
+          "fraction": 0.16666666666666666,
+          "cf_mean": 0.603,
+          "cf_sd": 0.23299999999999998
+        },
+        {
+          "signature": "C·CU·UC·CU·CU·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.692,
+          "cf_sd": 0.0
+        }
+      ],
+      "scalar_stats": {
+        "committed_fraction": {
+          "mean": 0.7359018324390069,
+          "sd": 0.1626247559584957
+        },
+        "deepest_gh": {
+          "mean": 0.10106160536420161,
+          "sd": 0.03810101226712607
+        },
+        "loops100": {
+          "mean": 2.8313000322891626,
+          "sd": 0.3314904757380733
+        },
+        "mean_tail": {
+          "mean": 0.027101360977137594,
+          "sd": 0.01363242554445909
+        }
+      }
+    },
+    "uncommitted_parks": {
+      "gpt-4o": {
+        "gh_sd_mean": 0.06169006549428205,
+        "gh_slope_mean": 0.0012223665765333219,
+        "duration_mean": 65.26086956521739
+      },
+      "flash": {
+        "gh_sd_mean": 0.025255887841732307,
+        "gh_slope_mean": 0.0026635276255450656,
+        "duration_mean": 33.111111111111114
+      }
+    }
+  },
+  "torus": {
+    "flash": {
+      "n_runs": 12,
+      "signatures": [
+        {
+          "signature": "C",
+          "n": 8,
+          "fraction": 0.6666666666666666,
+          "cf_mean": 1.0,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU·UC",
+          "n": 3,
+          "fraction": 0.25,
+          "cf_mean": 0.9473333333333334,
+          "cf_sd": 0.02252899366495437
+        },
+        {
+          "signature": "C·CU·UC·CU·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.894,
+          "cf_sd": 0.0
+        }
+      ],
+      "scalar_stats": {
+        "committed_fraction": {
+          "mean": 0.9780000000000001,
+          "sd": 0.03567445397853577
+        },
+        "deepest_gh": {
+          "mean": 0.09832781235168879,
+          "sd": 0.0463275901765512
+        },
+        "loops100": {
+          "mean": 3.016666666666666,
+          "sd": 0.19075871903765995
+        },
+        "mean_tail": {
+          "mean": 0.028849242021791902,
+          "sd": 0.006911314779395555
+        }
+      }
+    },
+    "gpt-4o": {
+      "n_runs": 12,
+      "signatures": [
+        {
+          "signature": "C",
+          "n": 10,
+          "fraction": 0.8333333333333334,
+          "cf_mean": 1.0,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.966,
+          "cf_sd": 0.0
+        },
+        {
+          "signature": "C·CU·UC",
+          "n": 1,
+          "fraction": 0.08333333333333333,
+          "cf_mean": 0.958,
+          "cf_sd": 0.0
+        }
+      ],
+      "scalar_stats": {
+        "committed_fraction": {
+          "mean": 0.9936666666666666,
+          "sd": 0.014255603186895411
+        },
+        "deepest_gh": {
+          "mean": 0.05591235388547656,
+          "sd": 0.03356723588191304
+        },
+        "loops100": {
+          "mean": 2.866666666666667,
+          "sd": 0.40276819911981915
+        },
+        "mean_tail": {
+          "mean": 0.01021995047913758,
+          "sd": 0.0027500580945503663
+        }
+      }
+    },
+    "uncommitted_parks": {
+      "gpt-4o": {
+        "gh_sd_mean": 0.017900142403483584,
+        "gh_slope_mean": 0.002887796523032663,
+        "duration_mean": 19.0
+      },
+      "flash": {
+        "gh_sd_mean": 0.011854399377751183,
+        "gh_slope_mean": 0.0002124503565497055,
+        "duration_mean": 26.4
+      }
+    }
+  }
+}

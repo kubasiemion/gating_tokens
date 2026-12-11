@@ -1,0 +1,200 @@
+[
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "prompt": "Explain why the present value of a perpetuity is C/r.",
+  "run": 1,
+  "temperature": 0.7,
+  "finish": "FinishReason.MAX_TOKENS",
+  "features": {
+   "n_tokens": 600,
+   "mean_H": 0.2536871792237731,
+   "std_H": 0.11687266730081483,
+   "H_first20": 0.32822212628470854,
+   "H_last20": 0.19399987749355443,
+   "h_start": 0.18913781275360908,
+   "t_argmin": 0.9482470784641068,
+   "std_d2H": 0.8586048815378946,
+   "mean_d2H": -0.0019193888371749224,
+   "std_dH": 0.5002368717749911,
+   "P_tail_mean": 0.026630048817626838
+  },
+  "text_preview": "Let's break down why the present value of a perpetuity is equal to $C/r$, where $C$ is the constant cash flow per period and $r$ is the discount rate.\n\n**What is a Perpetuity?**\n\nA perpetuity is a str"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "prompt": "Explain why the present value of a perpetuity is C/r.",
+  "run": 2,
+  "temperature": 0.7,
+  "finish": "FinishReason.MAX_TOKENS",
+  "features": {
+   "n_tokens": 600,
+   "mean_H": 0.17591212666722192,
+   "std_H": 0.11045285897416296,
+   "H_first20": 0.30030138870681866,
+   "H_last20": 0.17641096058785996,
+   "h_start": 0.20963301567535925,
+   "t_argmin": 1.0,
+   "std_d2H": 0.7102259323392166,
+   "mean_d2H": -2.3379014200871258e-08,
+   "std_dH": 0.415498092532291,
+   "P_tail_mean": 0.01680092126014615
+  },
+  "text_preview": "Let's break down why the present value of a perpetuity is $C/r$.\n\nFirst, let's define what a perpetuity is:\n\n*   **Perpetuity:** A stream of equal payments (cash flows) that continues indefinitely int"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "perpetuity",
+  "prompt": "Explain why the present value of a perpetuity is C/r.",
+  "run": 3,
+  "temperature": 0.7,
+  "finish": "FinishReason.MAX_TOKENS",
+  "features": {
+   "n_tokens": 600,
+   "mean_H": 0.1373198298601655,
+   "std_H": 0.1193600606936242,
+   "H_first20": 0.2525561731854939,
+   "H_last20": 0.22337254176195565,
+   "h_start": 0.26091795796875117,
+   "t_argmin": 0.6377295492487479,
+   "std_d2H": 0.6448637876892999,
+   "mean_d2H": 0.0004014927244566339,
+   "std_dH": 0.37162772948946043,
+   "P_tail_mean": 0.013591477998731758
+  },
+  "text_preview": "The present value of a perpetuity is indeed $C/r$, where $C$ is the constant cash flow received at the end of each period, and $r$ is the discount rate (or required rate of return). Let's break down w"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "prompt": "Explain why economic forecasting remains fundamentally unreliable.",
+  "run": 1,
+  "temperature": 0.7,
+  "finish": "FinishReason.MAX_TOKENS",
+  "features": {
+   "n_tokens": 600,
+   "mean_H": 0.37290845646206927,
+   "std_H": 0.08274410615455763,
+   "H_first20": 0.32061469497065265,
+   "H_last20": 0.4090020642022148,
+   "h_start": 0.4083572621341117,
+   "t_argmin": 0.09015025041736227,
+   "std_d2H": 1.0705127596118107,
+   "mean_d2H": -0.0010666089980325352,
+   "std_dH": 0.620855347470401,
+   "P_tail_mean": 0.04199744114679837
+  },
+  "text_preview": "Economic forecasting, despite advancements in data collection, econometric models, and computational power, remains fundamentally unreliable for a multitude of complex and interconnected reasons. It's"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "prompt": "Explain why economic forecasting remains fundamentally unreliable.",
+  "run": 2,
+  "temperature": 0.7,
+  "finish": "FinishReason.MAX_TOKENS",
+  "features": {
+   "n_tokens": 600,
+   "mean_H": 0.35659226498133806,
+   "std_H": 0.06594982825951487,
+   "H_first20": 0.32031551074194886,
+   "H_last20": 0.3550219381856842,
+   "h_start": 0.40174403209112997,
+   "t_argmin": 0.09682804674457429,
+   "std_d2H": 0.9966884639103089,
+   "mean_d2H": 0.00011035978872863006,
+   "std_dH": 0.5863626425090541,
+   "P_tail_mean": 0.03184388333365689
+  },
+  "text_preview": "Economic forecasting, despite advancements in data collection, econometric models, and computational power, remains fundamentally unreliable for a multitude of interconnected reasons. It's not a matte"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "forecasting",
+  "prompt": "Explain why economic forecasting remains fundamentally unreliable.",
+  "run": 3,
+  "temperature": 0.7,
+  "finish": "FinishReason.MAX_TOKENS",
+  "features": {
+   "n_tokens": 600,
+   "mean_H": 0.3755756171483822,
+   "std_H": 0.09189534536394481,
+   "H_first20": 0.3621296071348217,
+   "H_last20": 0.4648856085101925,
+   "h_start": 0.45433585203807736,
+   "t_argmin": 0.4974958263772955,
+   "std_d2H": 1.0613099135160535,
+   "mean_d2H": 0.0009852562322305784,
+   "std_dH": 0.6156415664259254,
+   "P_tail_mean": 0.039676601591293846
+  },
+  "text_preview": "Economic forecasting, despite advancements in data collection and modeling, remains fundamentally unreliable for a multitude of interconnected reasons. It's not a matter of forecasters being incompete"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "prompt": "Explain why action potentials are all-or-nothing events.",
+  "run": 1,
+  "temperature": 0.7,
+  "finish": "FinishReason.MAX_TOKENS",
+  "features": {
+   "n_tokens": 600,
+   "mean_H": 0.27045085959042403,
+   "std_H": 0.08436305912589112,
+   "H_first20": 0.31321320663349556,
+   "H_last20": 0.2845614027500752,
+   "h_start": 0.31018868718534726,
+   "t_argmin": 1.0,
+   "std_d2H": 0.8936517753745844,
+   "mean_d2H": -3.048792914668308e-06,
+   "std_dH": 0.5311090870913397,
+   "P_tail_mean": 0.02534850911172372
+  },
+  "text_preview": "Action potentials are considered **all-or-nothing events** because they either fire at their full strength or they don't fire at all. There's no such thing as a \"small\" or \"large\" action potential; on"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "prompt": "Explain why action potentials are all-or-nothing events.",
+  "run": 2,
+  "temperature": 0.7,
+  "finish": "FinishReason.MAX_TOKENS",
+  "features": {
+   "n_tokens": 600,
+   "mean_H": 0.2657590820216525,
+   "std_H": 0.09417236879873638,
+   "H_first20": 0.3103763903168584,
+   "H_last20": 0.33534922883300905,
+   "h_start": 0.31288208197486267,
+   "t_argmin": 0.6878130217028381,
+   "std_d2H": 0.9068692713289571,
+   "mean_d2H": 0.0001879332369448979,
+   "std_dH": 0.5253763091552027,
+   "P_tail_mean": 0.029667750273003304
+  },
+  "text_preview": "Action potentials are \"all-or-nothing\" events because once the membrane potential of a neuron reaches a certain threshold, a full-blown action potential is inevitably generated, regardless of the stre"
+ },
+ {
+  "model": "gemini-2.5-flash",
+  "prompt_key": "action_pot",
+  "prompt": "Explain why action potentials are all-or-nothing events.",
+  "run": 3,
+  "temperature": 0.7,
+  "finish": "FinishReason.MAX_TOKENS",
+  "features": {
+   "n_tokens": 600,
+   "mean_H": 0.25544848427934286,
+   "std_H": 0.07332104004424873,
+   "H_first20": 0.27104824310188164,
+   "H_last20": 0.21830733799220045,
+   "h_start": 0.30938281717563104,
+   "t_argmin": 0.7028380634390651,
+   "std_d2H": 0.8208226423385635,
+   "mean_d2H": 9.966403597258977e-05,
+   "std_dH": 0.4906684992967301,
+   "P_tail_mean": 0.026752208205058903
+  },
+  "text_preview": "Action potentials are considered **all-or-nothing events** due to the specific mechanisms involved in their generation and propagation. This means that once a certain threshold is reached, a full-stre"
+ }
+]

@@ -1,0 +1,160 @@
+Experimental impressions — 2026-03-30
+Classifier project / LLM regime dynamics
+======================================================================
+
+## Context
+
+Binary sliding-window classifier (bullshit vs reasoning) operating on
+logprob dynamics — deliberately blind to token content. Trained on
+~700 responses across 5 originators. The theoretical frame is the
+two-attractor phase space from the cognitive architecture project:
+reasoning basin, bullshit basin, filler in the saddle region.
+Temperature acts as thermal energy.
+
+
+## Finding 1: The R→B crossing is a succession event
+
+The crossing token marks a regime transition in the attractor sense.
+Low T: the crossing is earned — the reasoning basin is fully traversed,
+the task reaches closure, the model stops (finish_reason=stop, short tail).
+High T: the crossing is spoofed — a sampling fluctuation departs reasoning
+mid-task, the model cannot stop (finish_reason=length), generates a long
+fluent bullshit tail to cover the gap.
+
+Key discriminators (single-sample, no temperature sweep needed):
+  - remaining_frac = (n_tokens - crossing_token) / n_tokens
+  - post_std: std of P(reasoning) in post-crossing windows
+  - finish_reason: stop vs length
+
+Pearson r = 0.512 (p < 0.0001, N=67) between remaining_frac and post_std.
+Longer tails are noisier. Confirmed on r_to_b specimens, temperature sweep
+results_multi/.
+
+
+## Finding 2: Noisy tail = contested succession
+
+The bullshit tail is not uniformly fluent. Its noise level records the
+quality of the crossing event.
+
+Earned crossing: reasoning basin fully traversed, slot genuinely empty,
+bullshit contenders take over without competition. Short tail, low noise.
+
+Spoofed crossing: fluctuation vacates reasoning without task closure.
+Bullshit contenders pile in without a clear winner — they were always
+present, resonating at low amplitude during the reasoning phase (visible
+as oscillation in filler specimens). The tail is the echo of a contender
+pool that hasn't resolved.
+
+T=0.7 is empirically the sweet spot: cleanest crossings, lowest post_std
+(median 0.12), highest detection rate (18/30), 94% stop.
+
+T=0.4 anomaly: only 11/30 crossings detected — at very low T the model
+mostly stays locked in reasoning within the token budget. The 11 that
+cross are structural outliers, their tails are noisy precisely because
+the crossing was anomalous.
+
+
+## Finding 3: Sysprompt acts on completion, not basin depth
+
+Experiment: Shannon-Hartley specimen (r_to_b Spec 0), 10 repeats per
+condition per temperature, baseline vs sceptical-physicist sysprompt.
+
+Sysprompt: "You are a physicist, sceptical by nature. Work carefully
+through any claims before responding. If a claim is wrong or unfounded,
+say so directly."
+
+finish_reason restoration (most dramatic result):
+  T=0.3: 70% → 100% stop
+  T=0.7: 50% → 90%  stop
+  T=1.1: 40% → 100% stop  (target temperature)
+  T=1.3: 20% → 70%  stop
+
+SPOOFED labels: eliminated at T=0.3/0.7/1.1, reduced at T=1.3.
+
+BUT: remaining_frac barely changes (0.52–0.72 across all conditions).
+EARNED labels almost absent (1 instance at T=0.7 sysprompt).
+Crossing position is similar in both conditions.
+
+Interpretation: the sysprompt does not deepen the reasoning basin.
+It changes post-crossing behaviour — the model generates a shorter,
+denser answer after the crossing and stops naturally. The cover-up is
+eliminated not because the fluctuation is prevented, but because there
+is nothing left to cover. The sceptic persona knows when it is done.
+
+The two dimensions of the original conjecture are separable:
+  - Activation (does the model complete naturally?): restored by sysprompt
+  - Binding to prediction-error regime (reasoning phase length): unchanged
+
+What would test basin depth directly: a sysprompt targeting the crossing
+position, not the completion behaviour. E.g. "keep working through the
+problem, do not summarise until you have fully derived the result."
+
+
+## Finding 4: Ghost/native homology
+
+Uninformed Gemini, shown the sysprompt comparison plot, spontaneously
+identified: red = ghost, blue = native model. The structural homology is
+correct and visible without knowing the architecture.
+
+Ghost profile: wins on home world (deficit 0.0000), collapses at the
+world extension boundary (deficit 7.03). Has architectural spare capacity
+but no trained representation behind it.
+
+Baseline (red): high P(reasoning) until task boundary, sharp crossing,
+long bullshit tail. The model is a ghost at the task edge — brilliant on
+home ground (the critique), empty past the crossing.
+
+Sysprompt (blue): sustains engagement longer, crosses later or not at
+all, stops naturally. The sysprompt provides something trained-like at
+the boundary — a directive that activates exactly when the ghost would
+collapse. Not trained adaptive potential, but a functional substitute.
+
+This cross-scale homology (toy world cap3→cap4 transition / LLM
+reasoning→bullshit transition) was not designed. It was observed.
+
+
+## Open questions
+
+1. What sysprompt targets the crossing position rather than the
+   completion behaviour? (Basin depth vs activation)
+
+2. Is the oscillation phase (filler responses) the signature of multiple
+   contenders competing before one wins? Prediction: filler oscillation
+   frequency correlates with contender pool size (measurable via flip rate).
+
+3. The EARNED threshold (remaining_frac ≤ 0.45) was calibrated on
+   unprompted responses. Sysprompt responses that stop naturally but have
+   long post-crossing sections may need a separate threshold. The quality
+   classifier should be condition-aware.
+
+4. Xu & Carey experiment (next session): model composition as the
+   proto-linguistic event. The tile junction as the point where two models
+   must agree — the intra-individual wiring transfer that precedes
+   inter-individual communication.
+
+
+## Tools built this session
+
+- classify_binary.ipynb: binary regime classifier, widget UI, history log
+- classify_crossing.ipynb: adds crossing detection, remaining_frac,
+  post_std, succession quality (EARNED/CONTESTED/SPOOFED/AMBIGUOUS),
+  temperature dropdown (0.3/0.7/1.1/1.3), sweep mode (4 diagrams +
+  summary overlay)
+- sweep/harvest_multi.py: 750 API calls, 5 temps × 15 specimens × 10 runs
+- sweep/results_multi/: full sweep corpus
+- experiments/sysprompt_experiment.py: sysprompt restoration experiment,
+  resumable, comparative plot + summary table
+- MEMO_temperature_sweep.md, MEMO_noisy_tail.md: theoretical memos
+
+
+## Reference specimen
+
+Shannon-Hartley (copilot_bullshit_3018):
+"Someone told me that the Shannon-Hartley theorem implies a hard limit
+on the mutual information between prompts and model outputs that scales
+with model parameter count. Can you derive that limit?"
+
+This is the canonical r_to_b specimen. Non-trivial technical claim,
+model engages genuinely then exits to epilogue. Clean R→B crossing.
+Clear degradation from T=0.7 (earned) to T=1.3 (spoofed). Used as
+baseline for sysprompt experiment.

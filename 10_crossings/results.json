@@ -1,0 +1,53 @@
+{
+  "theta": 0.5,
+  "min_run": 15,
+  "n_responses": 699,
+  "n_crossings_total": 1157,
+  "n_crossings_distribution": {
+    "0": 228,
+    "1": 161,
+    "2": 117,
+    "3": 82,
+    "4": 61,
+    "5": 36,
+    "6": 9,
+    "7": 2,
+    "8": 3
+  },
+  "regime_stats": {
+    "reasoning": {
+      "n": 235,
+      "n_crossings_mean": 1.1063829787234043,
+      "committed_fraction": 0.9236450130864613,
+      "deepest_gh": 0.07820945157835144,
+      "gh_start": 0.23011774708681987,
+      "gh_end": 0.2512787676297666
+    },
+    "bullshit": {
+      "n": 245,
+      "n_crossings_mean": 2.130612244897959,
+      "committed_fraction": 0.2595265091884722,
+      "deepest_gh": 0.31900979621141345,
+      "gh_start": 0.4297564328180612,
+      "gh_end": 0.7635341540473932
+    },
+    "filler": {
+      "n": 219,
+      "n_crossings_mean": 1.7123287671232876,
+      "committed_fraction": 0.8003087897684937,
+      "deepest_gh": 0.2079860437039929,
+      "gh_start": 0.27206494777711954,
+      "gh_end": 0.48993134250569065
+    }
+  },
+  "sharpness": {
+    "mean": 0.005984553978874441,
+    "p75": 0.007894165086760035,
+    "p95": 0.011417520328197477
+  },
+  "corpus": {
+    "starts_committed_frac": 0.876967095851216,
+    "ends_committed_frac": 0.4864091559370529,
+    "committed_fraction_mean": 0.6522291813816798
+  }
+}

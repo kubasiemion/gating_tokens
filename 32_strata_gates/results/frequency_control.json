@@ -1,0 +1,35 @@
+{
+  "T1": {
+    "spearman_rho": -0.2883212392349034,
+    "p": 0.0
+  },
+  "T2": {
+    "n_migrants": 1549,
+    "n_stable_sw": 967,
+    "n_stable_int": 15337,
+    "median_freq_rank": {
+      "migrants": 16919.0,
+      "stable_sw": 47316.0,
+      "stable_int": 21540.0
+    },
+    "ks_migrants_vs_stable_sw": {
+      "D": 0.4404976890718434,
+      "p": 1.7483866689152752e-104
+    },
+    "ks_migrants_vs_stable_int": {
+      "D": 0.1743637973342861,
+      "p": 7.00694324769596e-38
+    }
+  },
+  "T3": {
+    "median_freq_rank": {
+      "switchboard": 26308.75,
+      "middle": 30766.0,
+      "interior": 20039.25
+    },
+    "ks_switchboard_vs_interior": {
+      "D": 0.2607864375376724,
+      "p": 1.0459675212182715e-137
+    }
+  }
+}

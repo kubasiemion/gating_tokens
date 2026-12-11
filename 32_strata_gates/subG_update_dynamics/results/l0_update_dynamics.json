@@ -1,0 +1,120 @@
+{
+  "step_ref": "step4000",
+  "random_baseline": 0.03526184897173477,
+  "persistence": {
+    "step0": {
+      "mean_cos": 0.03165934251155704,
+      "n_strata": 20
+    },
+    "step64": {
+      "mean_cos": 0.033540850738063455,
+      "n_strata": 20
+    },
+    "step256": {
+      "mean_cos": 0.1900820370807196,
+      "n_strata": 20
+    },
+    "step1000": {
+      "mean_cos": 0.854310542345047,
+      "n_strata": 20
+    },
+    "step4000": {
+      "mean_cos": 1.0000001162290573,
+      "n_strata": 20
+    },
+    "step16000": {
+      "mean_cos": 0.900884035229683,
+      "n_strata": 20
+    },
+    "step32000": {
+      "mean_cos": 0.8401191353797912,
+      "n_strata": 20
+    },
+    "step64000": {
+      "mean_cos": 0.7545816153287888,
+      "n_strata": 20
+    },
+    "step100000": {
+      "mean_cos": 0.6997703984379768,
+      "n_strata": 20
+    },
+    "step143000": {
+      "mean_cos": 0.6881642580032349,
+      "n_strata": 20
+    }
+  },
+  "rails": {
+    "step0->step64": {
+      "mean_frac_parallel": 0.07051857393234968,
+      "excess_over_random": 0.03525672496061492,
+      "random_baseline": 0.03526184897173477,
+      "n_strata": 20,
+      "step_a": "step0",
+      "step_b": "step64"
+    },
+    "step64->step256": {
+      "mean_frac_parallel": 0.10871377997100354,
+      "excess_over_random": 0.07345193099926878,
+      "random_baseline": 0.03526184897173477,
+      "n_strata": 20,
+      "step_a": "step64",
+      "step_b": "step256"
+    },
+    "step256->step1000": {
+      "mean_frac_parallel": 0.11075286455452442,
+      "excess_over_random": 0.07549101558278964,
+      "random_baseline": 0.03526184897173477,
+      "n_strata": 20,
+      "step_a": "step256",
+      "step_b": "step1000"
+    },
+    "step1000->step4000": {
+      "mean_frac_parallel": 0.10021262057125568,
+      "excess_over_random": 0.06495077159952092,
+      "random_baseline": 0.03526184897173477,
+      "n_strata": 20,
+      "step_a": "step1000",
+      "step_b": "step4000"
+    },
+    "step4000->step16000": {
+      "mean_frac_parallel": 0.040082274563610555,
+      "excess_over_random": 0.004820425591875788,
+      "random_baseline": 0.03526184897173477,
+      "n_strata": 20,
+      "step_a": "step4000",
+      "step_b": "step16000"
+    },
+    "step16000->step32000": {
+      "mean_frac_parallel": 0.03325917301699519,
+      "excess_over_random": -0.0020026759547395745,
+      "random_baseline": 0.03526184897173477,
+      "n_strata": 20,
+      "step_a": "step16000",
+      "step_b": "step32000"
+    },
+    "step32000->step64000": {
+      "mean_frac_parallel": 0.04876212440431118,
+      "excess_over_random": 0.013500275432576411,
+      "random_baseline": 0.03526184897173477,
+      "n_strata": 20,
+      "step_a": "step32000",
+      "step_b": "step64000"
+    },
+    "step64000->step100000": {
+      "mean_frac_parallel": 0.06247570086270571,
+      "excess_over_random": 0.02721385189097094,
+      "random_baseline": 0.03526184897173477,
+      "n_strata": 20,
+      "step_a": "step64000",
+      "step_b": "step100000"
+    },
+    "step100000->step143000": {
+      "mean_frac_parallel": 0.07342520710080862,
+      "excess_over_random": 0.03816335812907385,
+      "random_baseline": 0.03526184897173477,
+      "n_strata": 20,
+      "step_a": "step100000",
+      "step_b": "step143000"
+    }
+  }
+}

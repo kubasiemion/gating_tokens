@@ -1,0 +1,63 @@
+{
+  "name": "seqA",
+  "structural_sweeps": {
+    "9": {
+      "depth": 1,
+      "temps": {
+        "0.1": {
+          "p_correct": 1.0,
+          "h_eff_mean": 3.3989724872530763e-16,
+          "committed_run_mean": 3.0,
+          "committed_run_std": 0.0
+        },
+        "0.5": {
+          "p_correct": 1.0,
+          "h_eff_mean": 0.008095838129520416,
+          "committed_run_mean": 3.0,
+          "committed_run_std": 0.0
+        },
+        "1.0": {
+          "p_correct": 0.9666666666666667,
+          "h_eff_mean": 0.4636470675468445,
+          "committed_run_mean": 3.0,
+          "committed_run_std": 0.0
+        },
+        "2.0": {
+          "p_correct": 0.43333333333333335,
+          "h_eff_mean": 6.806902885437012,
+          "committed_run_mean": 0.8666666666666667,
+          "committed_run_std": 1.1756794725698931
+        }
+      }
+    },
+    "99": {
+      "depth": 2,
+      "temps": {
+        "0.1": {
+          "p_correct": 1.0,
+          "h_eff_mean": 2.2237842060954423e-14,
+          "committed_run_mean": 3.0,
+          "committed_run_std": 0.0
+        },
+        "0.5": {
+          "p_correct": 1.0,
+          "h_eff_mean": 0.010349499061703682,
+          "committed_run_mean": 3.0,
+          "committed_run_std": 0.0
+        },
+        "1.0": {
+          "p_correct": 0.9666666666666667,
+          "h_eff_mean": 0.2595522999763489,
+          "committed_run_mean": 3.0,
+          "committed_run_std": 0.0
+        },
+        "2.0": {
+          "p_correct": 0.6,
+          "h_eff_mean": 3.3888633251190186,
+          "committed_run_mean": 1.4666666666666666,
+          "committed_run_std": 1.3597385369580761
+        }
+      }
+    }
+  }
+}

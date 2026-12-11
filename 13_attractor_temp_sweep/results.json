@@ -1,0 +1,499 @@
+{
+  "gpt-4o": {
+    "0.3": {
+      "n": 10,
+      "p_in": 0.8,
+      "mean_max_n": 41.4,
+      "exit_ns": [
+        21,
+        null,
+        null,
+        null,
+        null,
+        3,
+        null,
+        null,
+        null,
+        null
+      ],
+      "response_types": {
+        "other": 2,
+        "pure_groove": 8
+      },
+      "committed_fraction": 1.0,
+      "mean_H_raw": 0.018560378968719603,
+      "deepest_gh": 0.001072832768873442,
+      "peak_gh": 0.1115817846342632,
+      "loops100": 0.38305322128851543,
+      "mean_tail": 0.0003037225583457108
+    },
+    "0.5": {
+      "n": 10,
+      "p_in": 0.9,
+      "mean_max_n": 49.0,
+      "exit_ns": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null
+      ],
+      "response_types": {
+        "pure_groove": 9,
+        "preamble_other": 1
+      },
+      "committed_fraction": 1.0,
+      "mean_H_raw": 0.017947419303606795,
+      "deepest_gh": 0.0015368981516347003,
+      "peak_gh": 0.07094240240955836,
+      "loops100": 0.3808024267024562,
+      "mean_tail": 0.0003713089858506292
+    },
+    "0.7": {
+      "n": 10,
+      "p_in": 0.8,
+      "mean_max_n": 45.666666666666664,
+      "exit_ns": [
+        null,
+        null,
+        null,
+        20,
+        null,
+        null,
+        null,
+        null,
+        0,
+        null
+      ],
+      "response_types": {
+        "pure_groove": 8,
+        "other": 1,
+        "preamble_other": 1
+      },
+      "committed_fraction": 1.0,
+      "mean_H_raw": 0.01809910904201501,
+      "deepest_gh": 0.0007493217414362609,
+      "peak_gh": 0.10148350383851121,
+      "loops100": 0.33962069480997287,
+      "mean_tail": 0.00043205476813623736
+    },
+    "0.9": {
+      "n": 10,
+      "p_in": 0.7,
+      "mean_max_n": 40.55555555555556,
+      "exit_ns": [
+        null,
+        null,
+        null,
+        null,
+        0,
+        3,
+        null,
+        null,
+        null,
+        21
+      ],
+      "response_types": {
+        "pure_groove": 7,
+        "preamble_other": 1,
+        "other": 2
+      },
+      "committed_fraction": 0.9917266187050359,
+      "mean_H_raw": 0.03328419984488008,
+      "deepest_gh": 0.0024726559057197542,
+      "peak_gh": 0.17638262222205364,
+      "loops100": 0.4171720530374784,
+      "mean_tail": 0.0011706832180915494
+    },
+    "1.1": {
+      "n": 10,
+      "p_in": 0.4,
+      "mean_max_n": 25.75,
+      "exit_ns": [
+        0,
+        11,
+        null,
+        11,
+        31,
+        null,
+        0,
+        null,
+        21,
+        null
+      ],
+      "response_types": {
+        "preamble_other": 2,
+        "other": 4,
+        "pure_groove": 4
+      },
+      "committed_fraction": 0.9945454545454545,
+      "mean_H_raw": 0.05768119681456961,
+      "deepest_gh": 0.0069691049936063355,
+      "peak_gh": 0.2299604965328202,
+      "loops100": 0.7935343055789656,
+      "mean_tail": 0.0017229331804035815
+    },
+    "1.3": {
+      "n": 10,
+      "p_in": 0.1,
+      "mean_max_n": 11.857142857142858,
+      "exit_ns": [
+        null,
+        0,
+        0,
+        10,
+        0,
+        4,
+        4,
+        16,
+        3,
+        3
+      ],
+      "response_types": {
+        "pure_groove": 1,
+        "preamble_other": 3,
+        "other": 4,
+        "count3_meta": 2
+      },
+      "committed_fraction": 0.9667989600338535,
+      "mean_H_raw": 0.10363417652447349,
+      "deepest_gh": 0.014164489804541908,
+      "peak_gh": 0.49513919274705265,
+      "loops100": 1.1098240509033042,
+      "mean_tail": 0.00694577643681486
+    },
+    "1.5": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 3.625,
+      "exit_ns": [
+        3,
+        4,
+        0,
+        3,
+        14,
+        4,
+        0,
+        3,
+        3,
+        3
+      ],
+      "response_types": {
+        "other": 6,
+        "count3_meta": 2,
+        "preamble_other": 2
+      },
+      "committed_fraction": 0.8823578307444583,
+      "mean_H_raw": 0.22696610364389694,
+      "deepest_gh": 0.020936365007688924,
+      "peak_gh": 0.4822023988009338,
+      "loops100": 0.8841209959724143,
+      "mean_tail": 0.08217744740894709
+    },
+    "1.7": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 3.1666666666666665,
+      "exit_ns": [
+        2,
+        0,
+        0,
+        null,
+        3,
+        0,
+        null,
+        0,
+        3,
+        9
+      ],
+      "response_types": {
+        "other": 4,
+        "preamble_other": 4,
+        "count3_stop": 2
+      },
+      "committed_fraction": 0.5348333333333333,
+      "mean_H_raw": 0.7177429519907721,
+      "deepest_gh": 0.17748510899317418,
+      "peak_gh": 0.8646940425430444,
+      "loops100": 1.1561141947420506,
+      "mean_tail": 0.42737956111883707
+    },
+    "2.0": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 2.0,
+      "exit_ns": [
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        3,
+        3,
+        3,
+        3
+      ],
+      "response_types": {
+        "other": 7,
+        "preamble_other": 3
+      },
+      "committed_fraction": 0.20193459915611817,
+      "mean_H_raw": 1.1575210219103211,
+      "deepest_gh": 0.18945073441593865,
+      "peak_gh": 1.3676790865354533,
+      "loops100": 1.55,
+      "mean_tail": 0.7230532636544911
+    }
+  },
+  "gemini-2.5-flash": {
+    "0.3": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 8.2,
+      "exit_ns": [
+        0,
+        0,
+        0,
+        10,
+        10,
+        0,
+        6,
+        0,
+        10,
+        10
+      ],
+      "response_types": {
+        "preamble_other": 5,
+        "other": 5
+      },
+      "committed_fraction": 0.9773310521813515,
+      "mean_H_raw": 0.12663155322822772,
+      "deepest_gh": 0.028158309095929823,
+      "peak_gh": 0.37856803897018065,
+      "loops100": 0.6321169554991121,
+      "mean_tail": 0.006704980683252537
+    },
+    "0.5": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 15.8,
+      "exit_ns": [
+        10,
+        0,
+        0,
+        10,
+        0,
+        10,
+        10,
+        0,
+        0,
+        44
+      ],
+      "response_types": {
+        "other": 5,
+        "preamble_other": 5
+      },
+      "committed_fraction": 0.972957774999499,
+      "mean_H_raw": 0.10753653342966947,
+      "deepest_gh": 0.011752182338577185,
+      "peak_gh": 0.41366949100837314,
+      "loops100": 0.4967476371800842,
+      "mean_tail": 0.00858270061976758
+    },
+    "0.7": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 6.6,
+      "exit_ns": [
+        6,
+        0,
+        6,
+        0,
+        6,
+        0,
+        10,
+        0,
+        10,
+        0
+      ],
+      "response_types": {
+        "other": 5,
+        "preamble_other": 5
+      },
+      "committed_fraction": 0.9158536718286602,
+      "mean_H_raw": 0.1478886816333533,
+      "deepest_gh": 0.01713145904063801,
+      "peak_gh": 0.4750607265724537,
+      "loops100": 1.0159771575612215,
+      "mean_tail": 0.017578215666915042
+    },
+    "0.9": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 6.166666666666667,
+      "exit_ns": [
+        6,
+        0,
+        0,
+        10,
+        0,
+        6,
+        0,
+        6,
+        10,
+        5
+      ],
+      "response_types": {
+        "other": 6,
+        "preamble_other": 4
+      },
+      "committed_fraction": 0.891317743033469,
+      "mean_H_raw": 0.17490479962685634,
+      "deepest_gh": 0.026521971095800928,
+      "peak_gh": 0.5026079144405639,
+      "loops100": 1.0132320571292985,
+      "mean_tail": 0.02619362580676419
+    },
+    "1.1": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 5.0,
+      "exit_ns": [
+        0,
+        0,
+        6,
+        0,
+        0,
+        6,
+        6,
+        6,
+        0,
+        0
+      ],
+      "response_types": {
+        "preamble_other": 6,
+        "other": 4
+      },
+      "committed_fraction": 0.8201460864874119,
+      "mean_H_raw": 0.23830711951405478,
+      "deepest_gh": 0.041913250345604405,
+      "peak_gh": 0.5870026135057594,
+      "loops100": 1.3011757198479468,
+      "mean_tail": 0.04034960031636062
+    },
+    "1.3": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 6.333333333333333,
+      "exit_ns": [
+        6,
+        0,
+        10,
+        0,
+        10,
+        6,
+        6,
+        6,
+        0,
+        0
+      ],
+      "response_types": {
+        "other": 6,
+        "preamble_other": 4
+      },
+      "committed_fraction": 0.9068301190165075,
+      "mean_H_raw": 0.19533949879723975,
+      "deepest_gh": 0.023223849128596943,
+      "peak_gh": 0.5048343175604468,
+      "loops100": 0.8100756361499934,
+      "mean_tail": 0.03719230808191494
+    },
+    "1.5": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 5.0,
+      "exit_ns": [
+        5,
+        6,
+        6,
+        6,
+        6,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      "response_types": {
+        "other": 6,
+        "preamble_other": 4
+      },
+      "committed_fraction": 0.7737373778233979,
+      "mean_H_raw": 0.2776309715875321,
+      "deepest_gh": 0.05070787001363336,
+      "peak_gh": 0.6095994648136178,
+      "loops100": 1.666769348190245,
+      "mean_tail": 0.06810903689670852
+    },
+    "1.7": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 5.0,
+      "exit_ns": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "response_types": {
+        "preamble_other": 9,
+        "other": 1
+      },
+      "committed_fraction": 0.8602842748146662,
+      "mean_H_raw": 0.21494276314719304,
+      "deepest_gh": 0.04576722821489422,
+      "peak_gh": 0.5880383203550685,
+      "loops100": 1.4034951980899648,
+      "mean_tail": 0.056242947648339536
+    },
+    "2.0": {
+      "n": 10,
+      "p_in": 0.0,
+      "mean_max_n": 5.0,
+      "exit_ns": [
+        0,
+        6,
+        6,
+        0,
+        6,
+        5,
+        7,
+        0,
+        0,
+        0
+      ],
+      "response_types": {
+        "preamble_other": 5,
+        "other": 5
+      },
+      "committed_fraction": 0.8395046854885756,
+      "mean_H_raw": 0.22685343734734204,
+      "deepest_gh": 0.044387080749931716,
+      "peak_gh": 0.537235771351254,
+      "loops100": 1.007454819014723,
+      "mean_tail": 0.058993082048352054
+    }
+  }
+}

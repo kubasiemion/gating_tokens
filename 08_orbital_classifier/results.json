@@ -1,0 +1,117 @@
+{
+  "gpt4o": {
+    "n": 3274,
+    "speed_mean": 0.16693435360907022,
+    "speed_std": 0.0533797759720587,
+    "gh_mean_mean": 0.4389869967949808,
+    "gh_mean_std": 0.21249564556352568,
+    "speed_cliff_threshold": 0.27235206235272447,
+    "speed_cliff_gap": 0.0025911541234056035,
+    "gh_cliff_threshold": 0.8787137196759135,
+    "gh_cliff_gap": 0.005600530832227113,
+    "carrier_baseline": 2.941176470588235,
+    "fraction_committed": 0.966707391569945
+  },
+  "flash": {
+    "n": 4125,
+    "speed_mean": 0.14083580490013506,
+    "speed_std": 0.05068986962628744,
+    "gh_mean_mean": 0.30400686757410583,
+    "gh_mean_std": 0.13830660580849055,
+    "speed_cliff_threshold": 0.257251423563278,
+    "speed_cliff_gap": 0.001136203899154753,
+    "gh_cliff_threshold": 0.547873501167428,
+    "gh_cliff_gap": 0.002445542171350734,
+    "carrier_baseline": 3.0,
+    "fraction_committed": 0.9781818181818182
+  },
+  "n_gpt4o_sections": 3274,
+  "n_flash_sections": 4125,
+  "gpt4o_density": {
+    "n_tokens": 281469,
+    "gh_mean": 0.41773247345647074,
+    "gh_std": 0.23154410549676172,
+    "n_kde_peaks": 1,
+    "kde_peak_positions": [
+      0.2823780872066168
+    ]
+  },
+  "flash_density": {
+    "n_tokens": 466278,
+    "gh_mean": 0.26841800384073067,
+    "gh_std": 0.15968354962019407,
+    "n_kde_peaks": 1,
+    "kde_peak_positions": [
+      0.16713216441351672
+    ]
+  },
+  "gpt4o_refinement": {
+    "direction": {
+      "wired_tight": {
+        "slope_H": 0.0003640840948052903,
+        "entry_H": 0.08270400364816619,
+        "exit_H": 0.09152669930315245,
+        "delta_H": 0.008822695654986256
+      },
+      "wired_prose": {
+        "slope_H": 0.001654433681593001,
+        "entry_H": 0.1546622166583493,
+        "exit_H": 0.21453134371622262,
+        "delta_H": 0.059869127057873346
+      },
+      "shallow_vacuum": {
+        "slope_H": 0.0010980104552907588,
+        "entry_H": 0.36284842532109146,
+        "exit_H": 0.4009131479048714,
+        "delta_H": 0.038064722583779936
+      },
+      "deep_vacuum": {
+        "slope_H": 0.0025309444574434688,
+        "entry_H": 0.39506055705032683,
+        "exit_H": 0.5520650720290489,
+        "delta_H": 0.15700451497872212
+      }
+    },
+    "d2h": {
+      "wired_tight": {
+        "d2h_per100": 8.225499830253177,
+        "d2h_spacing": 9.970966928734061,
+        "d2h_to_H_ratio": 2.9563852910102306
+      },
+      "wired_prose": {
+        "d2h_per100": 8.732771059377834,
+        "d2h_spacing": 9.79438044211952,
+        "d2h_to_H_ratio": 2.8185309471100055
+      },
+      "shallow_vacuum": {
+        "d2h_per100": 8.277733067580064,
+        "d2h_spacing": 9.994833089378163,
+        "d2h_to_H_ratio": 2.719295197528667
+      },
+      "deep_vacuum": {
+        "d2h_per100": 8.344697932835569,
+        "d2h_spacing": 10.155262561465051,
+        "d2h_to_H_ratio": 2.7152356956550885
+      }
+    },
+    "lp": {
+      "wired_tight": {
+        "mean_lp": -0.11135428455343085,
+        "lp_gh_sum": 0.10287566749195817
+      },
+      "wired_prose": {
+        "mean_lp": -0.22805048361065286,
+        "lp_gh_sum": 0.17736886673043153
+      },
+      "shallow_vacuum": {
+        "mean_lp": -0.37478435358831375,
+        "lp_gh_sum": 0.23528477784632593
+      },
+      "deep_vacuum": {
+        "mean_lp": -0.49596047813635025,
+        "lp_gh_sum": 0.23561192800327535
+      }
+    }
+  },
+  "flash_refinement": {}
+}

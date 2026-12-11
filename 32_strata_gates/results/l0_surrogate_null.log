@@ -1,0 +1,44 @@
+
+── step4000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3472.82it/s]
+  Embedding shape: (50304, 512)
+  Computing trained metrics...
+  Trained:  gap=1.430  isotropy=0.2071  bnd_align=0.154
+  Computing 20 surrogates...
+    5/20 done
+    10/20 done
+    15/20 done
+    20/20 done
+
+  Surrogate bnd_align: mean=0.074  p95=0.099
+  Trained   bnd_align: 0.154  z=+5.24  exceeds_p95=True
+  Surrogate isotropy:  mean=0.5512
+  Trained   isotropy:  0.2071  z=-120.17
+  Surrogate gap:       mean=1.035
+  Trained   gap:       1.430  z=+139.60
+
+── step143000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2004.53it/s]
+  Embedding shape: (50304, 512)
+  Computing trained metrics...
+  Trained:  gap=1.415  isotropy=0.2090  bnd_align=0.109
+  Computing 20 surrogates...
+    5/20 done
+    10/20 done
+    15/20 done
+    20/20 done
+
+  Surrogate bnd_align: mean=0.068  p95=0.084
+  Trained   bnd_align: 0.109  z=+3.54  exceeds_p95=True
+  Surrogate isotropy:  mean=0.5758
+  Trained   isotropy:  0.2090  z=-76.88
+  Surrogate gap:       mean=1.045
+  Trained   gap:       1.415  z=+61.62
+
+Saved → /home/kuba/claude/cuda/classifier/experiments/32_strata_gates/results/l0_surrogate_null.json
+
+============================================================
+VERDICT
+============================================================
+  step4000: bnd_align z=+5.24  [SIGNAL]  isotropy z=-120.17  gap z=+139.60
+  step143000: bnd_align z=+3.54  [SIGNAL]  isotropy z=-76.88  gap z=+61.62

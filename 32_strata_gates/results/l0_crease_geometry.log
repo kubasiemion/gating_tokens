@@ -1,0 +1,146 @@
+
+── step0 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 10865.70it/s]
+  Embedding: (50304, 512), norm mean=0.632
+  Global gap=1.002  PC1_frac=0.002
+  K-means k=20...
+  Stratum sizes: min=2243  max=2614  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.011  median=1.011  max=1.020
+  Isotropy: mean=0.8214  (1=sphere, 0=needle)
+  PC1 frac: mean=0.004
+  Centroid alignment: mean=0.009
+  Boundary alignment: mean=0.020  (leading eigvec vs direction to nearest stratum)
+
+── step64 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2697.94it/s]
+  Embedding: (50304, 512), norm mean=0.632
+  Global gap=1.002  PC1_frac=0.002
+  K-means k=20...
+  Stratum sizes: min=2366  max=2642  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.014  median=1.016  max=1.026
+  Isotropy: mean=0.8204  (1=sphere, 0=needle)
+  PC1 frac: mean=0.004
+  Centroid alignment: mean=0.006
+  Boundary alignment: mean=0.017  (leading eigvec vs direction to nearest stratum)
+
+── step256 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3842.00it/s]
+  Embedding: (50304, 512), norm mean=0.633
+  Global gap=1.295  PC1_frac=0.003
+  K-means k=20...
+  Stratum sizes: min=2249  max=3590  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.017  median=1.012  max=1.056
+  Isotropy: mean=0.8116  (1=sphere, 0=needle)
+  PC1 frac: mean=0.004
+  Centroid alignment: mean=0.018
+  Boundary alignment: mean=0.024  (leading eigvec vs direction to nearest stratum)
+
+── step1000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2801.26it/s]
+  Embedding: (50304, 512), norm mean=0.675
+  Global gap=1.291  PC1_frac=0.010
+  K-means k=20...
+  Stratum sizes: min=999  max=4366  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.249  median=1.206  max=1.746
+  Isotropy: mean=0.3738  (1=sphere, 0=needle)
+  PC1 frac: mean=0.010
+  Centroid alignment: mean=0.118
+  Boundary alignment: mean=0.113  (leading eigvec vs direction to nearest stratum)
+
+── step4000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2495.91it/s]
+  Embedding: (50304, 512), norm mean=1.123
+  Global gap=1.094  PC1_frac=0.014
+  K-means k=20...
+  Stratum sizes: min=254  max=4116  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.430  median=1.456  max=2.169
+  Isotropy: mean=0.2072  (1=sphere, 0=needle)
+  PC1 frac: mean=0.029
+  Centroid alignment: mean=0.109
+  Boundary alignment: mean=0.154  (leading eigvec vs direction to nearest stratum)
+
+── step16000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2462.26it/s]
+  Embedding: (50304, 512), norm mean=1.479
+  Global gap=1.065  PC1_frac=0.012
+  K-means k=20...
+  Stratum sizes: min=252  max=4706  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.431  median=1.362  max=1.934
+  Isotropy: mean=0.2025  (1=sphere, 0=needle)
+  PC1 frac: mean=0.032
+  Centroid alignment: mean=0.117
+  Boundary alignment: mean=0.121  (leading eigvec vs direction to nearest stratum)
+
+── step32000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2706.78it/s]
+  Embedding: (50304, 512), norm mean=1.464
+  Global gap=1.021  PC1_frac=0.011
+  K-means k=20...
+  Stratum sizes: min=226  max=5133  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.441  median=1.408  max=2.271
+  Isotropy: mean=0.1980  (1=sphere, 0=needle)
+  PC1 frac: mean=0.031
+  Centroid alignment: mean=0.106
+  Boundary alignment: mean=0.135  (leading eigvec vs direction to nearest stratum)
+
+── step64000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2882.81it/s]
+  Embedding: (50304, 512), norm mean=1.257
+  Global gap=1.051  PC1_frac=0.011
+  K-means k=20...
+  Stratum sizes: min=656  max=5278  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.380  median=1.340  max=2.139
+  Isotropy: mean=0.2070  (1=sphere, 0=needle)
+  PC1 frac: mean=0.027
+  Centroid alignment: mean=0.140
+  Boundary alignment: mean=0.118  (leading eigvec vs direction to nearest stratum)
+
+── step100000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2535.39it/s]
+  Embedding: (50304, 512), norm mean=0.935
+  Global gap=1.125  PC1_frac=0.013
+  K-means k=20...
+  Stratum sizes: min=252  max=4132  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.372  median=1.359  max=1.789
+  Isotropy: mean=0.1985  (1=sphere, 0=needle)
+  PC1 frac: mean=0.032
+  Centroid alignment: mean=0.127
+  Boundary alignment: mean=0.092  (leading eigvec vs direction to nearest stratum)
+
+── step143000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 13732.86it/s]
+  Embedding: (50304, 512), norm mean=0.704
+  Global gap=1.120  PC1_frac=0.013
+  K-means k=20...
+  Stratum sizes: min=853  max=5235  mean=2515
+  Strata analysed: 20
+  Gap:      mean=1.415  median=1.316  max=2.354
+  Isotropy: mean=0.2102  (1=sphere, 0=needle)
+  PC1 frac: mean=0.028
+  Centroid alignment: mean=0.150
+  Boundary alignment: mean=0.109  (leading eigvec vs direction to nearest stratum)
+
+Saved → /home/kuba/claude/cuda/classifier/experiments/32_strata_gates/results/l0_crease_geometry.json
+
+========================================================================
+        step  glob_gap   str_gap  isotropy  bnd_align
+------------------------------------------------------------------------
+       step0     1.002     1.011    0.8214      0.020
+      step64     1.002     1.014    0.8204      0.017
+     step256     1.295     1.017    0.8116      0.024
+    step1000     1.291     1.249    0.3738      0.113
+    step4000     1.094     1.430    0.2072      0.154
+   step16000     1.065     1.431    0.2025      0.121
+   step32000     1.021     1.441    0.1980      0.135
+   step64000     1.051     1.380    0.2070      0.118
+  step100000     1.125     1.372    0.1985      0.092
+  step143000     1.120     1.415    0.2102      0.109

@@ -1,0 +1,423 @@
+{
+  "results": {
+    "70m": {
+      "step1000": {
+        "meeting": {
+          "day": {
+            "n": 100,
+            "deadlock_frac": 0.95,
+            "contested_frac": 0.04,
+            "decided_frac": 0.01,
+            "margin_mean": 0.26718749821186066,
+            "margin_median": 0.24609375,
+            "varentropy_mean": 0.14615714027340412,
+            "T1_frac": 0.98,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.02,
+            "H_peak_mean": 2.2252308642864227,
+            "committed_run_mean": 1.48
+          },
+          "other": {
+            "n": 102,
+            "deadlock_frac": 0.9313725490196079,
+            "contested_frac": 0.058823529411764705,
+            "decided_frac": 0.00980392156862745,
+            "margin_mean": 0.20626532096488803,
+            "margin_median": 0.1015625,
+            "varentropy_mean": 0.07914999408574477,
+            "T1_frac": 0.9803921568627451,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.0196078431372549,
+            "H_peak_mean": 4.416777758037343,
+            "committed_run_mean": 0.0
+          },
+          "n_total_gates": 202,
+          "n_tokens": 706
+        },
+        "topology": {
+          "day": {
+            "n": 0,
+            "deadlock_frac": NaN,
+            "contested_frac": NaN,
+            "decided_frac": NaN,
+            "margin_mean": NaN,
+            "margin_median": NaN,
+            "varentropy_mean": NaN,
+            "T1_frac": NaN,
+            "T2_frac": NaN,
+            "unclass_frac": NaN,
+            "H_peak_mean": NaN,
+            "committed_run_mean": NaN
+          },
+          "other": {
+            "n": 43,
+            "deadlock_frac": 0.5581395348837209,
+            "contested_frac": 0.27906976744186046,
+            "decided_frac": 0.16279069767441862,
+            "margin_mean": 1.0173510195210922,
+            "margin_median": 0.4453125,
+            "varentropy_mean": 0.5121231610807073,
+            "T1_frac": 0.8837209302325582,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.11627906976744186,
+            "H_peak_mean": 6.721384056778842,
+            "committed_run_mean": 0.06976744186046512
+          },
+          "n_total_gates": 43,
+          "n_tokens": 138
+        }
+      },
+      "step4000": {
+        "meeting": {
+          "day": {
+            "n": 100,
+            "deadlock_frac": 0.91,
+            "contested_frac": 0.09,
+            "decided_frac": 0.0,
+            "margin_mean": 0.3278125,
+            "margin_median": 0.3203125,
+            "varentropy_mean": 0.08361109180948766,
+            "T1_frac": 0.98,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.02,
+            "H_peak_mean": 2.25216477394104,
+            "committed_run_mean": 2.96
+          },
+          "other": {
+            "n": 93,
+            "deadlock_frac": 0.43010752688172044,
+            "contested_frac": 0.5591397849462365,
+            "decided_frac": 0.010752688172043012,
+            "margin_mean": 0.7004368298797197,
+            "margin_median": 0.6718750596046448,
+            "varentropy_mean": 0.51620128306675,
+            "T1_frac": 0.9032258064516129,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.0967741935483871,
+            "H_peak_mean": 1.601308399631131,
+            "committed_run_mean": 1.956989247311828
+          },
+          "n_total_gates": 193,
+          "n_tokens": 706
+        },
+        "topology": {
+          "day": {
+            "n": 0,
+            "deadlock_frac": NaN,
+            "contested_frac": NaN,
+            "decided_frac": NaN,
+            "margin_mean": NaN,
+            "margin_median": NaN,
+            "varentropy_mean": NaN,
+            "T1_frac": NaN,
+            "T2_frac": NaN,
+            "unclass_frac": NaN,
+            "H_peak_mean": NaN,
+            "committed_run_mean": NaN
+          },
+          "other": {
+            "n": 42,
+            "deadlock_frac": 0.38095238095238093,
+            "contested_frac": 0.4523809523809524,
+            "decided_frac": 0.16666666666666666,
+            "margin_mean": 1.162388372988928,
+            "margin_median": 0.828125,
+            "varentropy_mean": 0.5618919959329012,
+            "T1_frac": 0.8809523809523809,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.11904761904761904,
+            "H_peak_mean": 5.83798904362179,
+            "committed_run_mean": 0.11904761904761904
+          },
+          "n_total_gates": 42,
+          "n_tokens": 138
+        }
+      },
+      "step143000": {
+        "meeting": {
+          "day": {
+            "n": 100,
+            "deadlock_frac": 0.64,
+            "contested_frac": 0.34,
+            "decided_frac": 0.02,
+            "margin_mean": 0.3899999988079071,
+            "margin_median": 0.0,
+            "varentropy_mean": 0.31042807676436734,
+            "T1_frac": 0.71,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.29,
+            "H_peak_mean": 2.4327772176265716,
+            "committed_run_mean": 5.31
+          },
+          "other": {
+            "n": 4,
+            "deadlock_frac": 0.0,
+            "contested_frac": 0.5,
+            "decided_frac": 0.5,
+            "margin_mean": 1.6249999850988388,
+            "margin_median": 1.7499999403953552,
+            "varentropy_mean": 0.9312201962849502,
+            "T1_frac": 0.5,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.5,
+            "H_peak_mean": 4.04831263422966,
+            "committed_run_mean": 0.5
+          },
+          "n_total_gates": 104,
+          "n_tokens": 706
+        },
+        "topology": {
+          "day": {
+            "n": 0,
+            "deadlock_frac": NaN,
+            "contested_frac": NaN,
+            "decided_frac": NaN,
+            "margin_mean": NaN,
+            "margin_median": NaN,
+            "varentropy_mean": NaN,
+            "T1_frac": NaN,
+            "T2_frac": NaN,
+            "unclass_frac": NaN,
+            "H_peak_mean": NaN,
+            "committed_run_mean": NaN
+          },
+          "other": {
+            "n": 44,
+            "deadlock_frac": 0.38636363636363635,
+            "contested_frac": 0.3409090909090909,
+            "decided_frac": 0.2727272727272727,
+            "margin_mean": 1.159090899608352,
+            "margin_median": 1.0,
+            "varentropy_mean": 0.6062800972360741,
+            "T1_frac": 0.8863636363636364,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.11363636363636363,
+            "H_peak_mean": 5.049590425057844,
+            "committed_run_mean": 0.09090909090909091
+          },
+          "n_total_gates": 44,
+          "n_tokens": 138
+        }
+      }
+    },
+    "160m": {
+      "step1000": {
+        "meeting": {
+          "day": {
+            "n": 99,
+            "deadlock_frac": 0.6262626262626263,
+            "contested_frac": 0.37373737373737376,
+            "decided_frac": 0.0,
+            "margin_mean": 0.46827651274324666,
+            "margin_median": 0.4765625,
+            "varentropy_mean": 0.09356493817676823,
+            "T1_frac": 0.9797979797979798,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.020202020202020204,
+            "H_peak_mean": 2.1572404859041927,
+            "committed_run_mean": 2.909090909090909
+          },
+          "other": {
+            "n": 100,
+            "deadlock_frac": 0.9,
+            "contested_frac": 0.09,
+            "decided_frac": 0.01,
+            "margin_mean": 0.24062500089406968,
+            "margin_median": 0.1171875,
+            "varentropy_mean": 0.0812349549693281,
+            "T1_frac": 0.98,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.02,
+            "H_peak_mean": 3.975862946510315,
+            "committed_run_mean": 0.0
+          },
+          "n_total_gates": 199,
+          "n_tokens": 706
+        },
+        "topology": {
+          "day": {
+            "n": 0,
+            "deadlock_frac": NaN,
+            "contested_frac": NaN,
+            "decided_frac": NaN,
+            "margin_mean": NaN,
+            "margin_median": NaN,
+            "varentropy_mean": NaN,
+            "T1_frac": NaN,
+            "T2_frac": NaN,
+            "unclass_frac": NaN,
+            "H_peak_mean": NaN,
+            "committed_run_mean": NaN
+          },
+          "other": {
+            "n": 43,
+            "deadlock_frac": 0.4418604651162791,
+            "contested_frac": 0.32558139534883723,
+            "decided_frac": 0.23255813953488372,
+            "margin_mean": 1.1784157011398049,
+            "margin_median": 0.6718751192092896,
+            "varentropy_mean": 0.5373970449059939,
+            "T1_frac": 0.9069767441860465,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.09302325581395349,
+            "H_peak_mean": 6.76408189535141,
+            "committed_run_mean": 0.06976744186046512
+          },
+          "n_total_gates": 43,
+          "n_tokens": 138
+        }
+      },
+      "step4000": {
+        "meeting": {
+          "day": {
+            "n": 99,
+            "deadlock_frac": 0.6363636363636364,
+            "contested_frac": 0.35353535353535354,
+            "decided_frac": 0.010101010101010102,
+            "margin_mean": 0.41461490019403324,
+            "margin_median": 0.34375,
+            "varentropy_mean": 0.21513493980721615,
+            "T1_frac": 0.9797979797979798,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.020202020202020204,
+            "H_peak_mean": 2.7809598891422,
+            "committed_run_mean": 3.6666666666666665
+          },
+          "other": {
+            "n": 22,
+            "deadlock_frac": 0.3181818181818182,
+            "contested_frac": 0.6363636363636364,
+            "decided_frac": 0.045454545454545456,
+            "margin_mean": 0.8192471590909091,
+            "margin_median": 0.76171875,
+            "varentropy_mean": 0.614129568596697,
+            "T1_frac": 0.4090909090909091,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.5909090909090909,
+            "H_peak_mean": 1.7175495814193378,
+            "committed_run_mean": 1.6818181818181819
+          },
+          "n_total_gates": 121,
+          "n_tokens": 706
+        },
+        "topology": {
+          "day": {
+            "n": 0,
+            "deadlock_frac": NaN,
+            "contested_frac": NaN,
+            "decided_frac": NaN,
+            "margin_mean": NaN,
+            "margin_median": NaN,
+            "varentropy_mean": NaN,
+            "T1_frac": NaN,
+            "T2_frac": NaN,
+            "unclass_frac": NaN,
+            "H_peak_mean": NaN,
+            "committed_run_mean": NaN
+          },
+          "other": {
+            "n": 45,
+            "deadlock_frac": 0.26666666666666666,
+            "contested_frac": 0.6222222222222222,
+            "decided_frac": 0.1111111111111111,
+            "margin_mean": 1.0741319333513577,
+            "margin_median": 0.953125,
+            "varentropy_mean": 0.5964187657996898,
+            "T1_frac": 0.8888888888888888,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.1111111111111111,
+            "H_peak_mean": 4.995821510420905,
+            "committed_run_mean": 0.13333333333333333
+          },
+          "n_total_gates": 45,
+          "n_tokens": 138
+        }
+      },
+      "step143000": {
+        "meeting": {
+          "day": {
+            "n": 83,
+            "deadlock_frac": 0.13253012048192772,
+            "contested_frac": 0.8072289156626506,
+            "decided_frac": 0.060240963855421686,
+            "margin_mean": 0.927710846425539,
+            "margin_median": 1.0,
+            "varentropy_mean": 0.6571116837353549,
+            "T1_frac": 0.060240963855421686,
+            "T2_frac": 0.18072289156626506,
+            "unclass_frac": 0.7590361445783133,
+            "H_peak_mean": 1.3622089811118252,
+            "committed_run_mean": 5.674698795180723
+          },
+          "other": {
+            "n": 5,
+            "deadlock_frac": 0.0,
+            "contested_frac": 0.8,
+            "decided_frac": 0.2,
+            "margin_mean": 1.7000000536441804,
+            "margin_median": 1.5,
+            "varentropy_mean": 0.841580159066103,
+            "T1_frac": 0.2,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.8,
+            "H_peak_mean": 3.2976301550865172,
+            "committed_run_mean": 1.8
+          },
+          "n_total_gates": 88,
+          "n_tokens": 706
+        },
+        "topology": {
+          "day": {
+            "n": 0,
+            "deadlock_frac": NaN,
+            "contested_frac": NaN,
+            "decided_frac": NaN,
+            "margin_mean": NaN,
+            "margin_median": NaN,
+            "varentropy_mean": NaN,
+            "T1_frac": NaN,
+            "T2_frac": NaN,
+            "unclass_frac": NaN,
+            "H_peak_mean": NaN,
+            "committed_run_mean": NaN
+          },
+          "other": {
+            "n": 42,
+            "deadlock_frac": 0.30952380952380953,
+            "contested_frac": 0.5714285714285714,
+            "decided_frac": 0.11904761904761904,
+            "margin_mean": 0.9404761723819233,
+            "margin_median": 0.7499999403953552,
+            "varentropy_mean": 0.5765331890866093,
+            "T1_frac": 0.9047619047619048,
+            "T2_frac": 0.0,
+            "unclass_frac": 0.09523809523809523,
+            "H_peak_mean": 4.540674954652786,
+            "committed_run_mean": 0.3333333333333333
+          },
+          "n_total_gates": 42,
+          "n_tokens": 138
+        }
+      }
+    }
+  },
+  "meta": {
+    "sizes": [
+      "70m",
+      "160m"
+    ],
+    "steps": [
+      "step1000",
+      "step4000",
+      "step143000"
+    ],
+    "texts": [
+      "meeting",
+      "topology"
+    ],
+    "THETA_GATE": 0.5,
+    "THETA_PROM": 0.3,
+    "THETA_LOW": 0.15,
+    "THETA_HIGH": 0.4
+  }
+}

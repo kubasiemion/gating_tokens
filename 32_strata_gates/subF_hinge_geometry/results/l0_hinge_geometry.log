@@ -1,0 +1,85 @@
+
+── step0 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3250.30it/s]
+  Embedding: (50304, 512)
+  K-means...
+  Hinge metrics...
+  mutual=0.017  single=0.018  face_r=0.018  bnd_id=151.98  int_id=150.95
+  Surrogate null (20 draws)...
+    5/20
+    10/20
+    15/20
+    20/20
+  z_mutual=-1.05  z_face=-0.70  z_bnd_id=+1.62
+
+── step64 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3855.67it/s]
+  Embedding: (50304, 512)
+  K-means...
+  Hinge metrics...
+  mutual=0.019  single=0.016  face_r=0.016  bnd_id=145.63  int_id=159.97
+
+── step256 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 4599.88it/s]
+  Embedding: (50304, 512)
+  K-means...
+  Hinge metrics...
+  mutual=0.019  single=0.020  face_r=0.020  bnd_id=150.11  int_id=151.83
+
+── step1000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3343.37it/s]
+  Embedding: (50304, 512)
+  K-means...
+  Hinge metrics...
+  mutual=0.133  single=0.113  face_r=0.115  bnd_id=131.08  int_id=130.08
+
+── step4000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5161.97it/s]
+  Embedding: (50304, 512)
+  K-means...
+  Hinge metrics...
+  mutual=0.137  single=0.154  face_r=0.159  bnd_id=121.32  int_id=77.98
+  Surrogate null (20 draws)...
+    5/20
+    10/20
+    15/20
+    20/20
+  z_mutual=+7.08  z_face=+7.81  z_bnd_id=-1.42
+
+── step32000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6309.72it/s]
+  Embedding: (50304, 512)
+  K-means...
+  Hinge metrics...
+  mutual=0.124  single=0.135  face_r=0.137  bnd_id=181.48  int_id=84.24
+
+── step143000 ──────────────────────────────────────
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3567.78it/s]
+  Embedding: (50304, 512)
+  K-means...
+  Hinge metrics...
+  mutual=0.110  single=0.109  face_r=0.111  bnd_id=162.28  int_id=74.98
+  Surrogate null (20 draws)...
+    5/20
+    10/20
+    15/20
+    20/20
+  z_mutual=+3.20  z_face=+2.99  z_bnd_id=+7.69
+
+Saved → /home/kuba/claude/cuda/classifier/experiments/32_strata_gates/subF_hinge_geometry/results/l0_hinge_geometry.json
+
+====================================================================================
+        step    mutual    single    face_r    bnd_id    int_id
+------------------------------------------------------------------------------------
+       step0     0.017     0.018     0.018    151.98    150.95
+      step64     0.019     0.016     0.016    145.63    159.97
+     step256     0.019     0.020     0.020    150.11    151.83
+    step1000     0.133     0.113     0.115    131.08    130.08
+    step4000     0.137     0.154     0.159    121.32     77.98
+   step32000     0.124     0.135     0.137    181.48     84.24
+  step143000     0.110     0.109     0.111    162.28     74.98
+
+SURROGATE NULL VERDICTS
+  step0: z_mutual=-1.05  z_face=-0.70  z_bnd_id=+1.62  mutual_p95=False  face_p05=False  id_drop=False
+  step4000: z_mutual=+7.08  z_face=+7.81  z_bnd_id=-1.42  mutual_p95=True  face_p05=False  id_drop=False
+  step143000: z_mutual=+3.20  z_face=+2.99  z_bnd_id=+7.69  mutual_p95=True  face_p05=False  id_drop=False

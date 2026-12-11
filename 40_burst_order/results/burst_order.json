@@ -1,0 +1,288 @@
+{
+  "records": [
+    {
+      "model": "pythia-70m",
+      "seq": "seqA",
+      "n": 9,
+      "depth": 1,
+      "H_first": 0.11427616328001022,
+      "n_gates": 0,
+      "burst_order": 0,
+      "status": "below_threshold",
+      "is_valid": null,
+      "is_clock_spaced": null,
+      "gaps": [],
+      "trough_H": [],
+      "gate_offsets": [],
+      "gate_H_peaks": [],
+      "n_valid_bursts": 0,
+      "n_total_bursts": 0
+    },
+    {
+      "model": "pythia-70m",
+      "seq": "seqA",
+      "n": 99,
+      "depth": 2,
+      "H_first": 0.06549209356307983,
+      "n_gates": 0,
+      "burst_order": 0,
+      "status": "below_threshold",
+      "is_valid": null,
+      "is_clock_spaced": null,
+      "gaps": [],
+      "trough_H": [],
+      "gate_offsets": [],
+      "gate_H_peaks": [],
+      "n_valid_bursts": 0,
+      "n_total_bursts": 0
+    },
+    {
+      "model": "pythia-70m",
+      "seq": "seqB",
+      "n": 999,
+      "depth": 3,
+      "H_first": 5.042109489440918,
+      "n_gates": 6,
+      "burst_order": 6,
+      "status": "burst",
+      "is_valid": true,
+      "is_clock_spaced": true,
+      "gaps": [
+        5,
+        6,
+        5,
+        6,
+        6
+      ],
+      "trough_H": [
+        0.0011,
+        0.0001,
+        0.001,
+        0.0001,
+        0.0011
+      ],
+      "gate_offsets": [
+        -11,
+        -6,
+        0,
+        5,
+        11,
+        17
+      ],
+      "gate_H_peaks": [
+        3.1503,
+        4.041,
+        5.0421,
+        5.0325,
+        3.4756,
+        2.2089
+      ],
+      "n_valid_bursts": 1,
+      "n_total_bursts": 1
+    },
+    {
+      "model": "pythia-14m",
+      "seq": "seqB",
+      "n": 999,
+      "depth": 3,
+      "H_first": 6.672483444213867,
+      "n_gates": 8,
+      "burst_order": 8,
+      "status": "burst",
+      "is_valid": true,
+      "is_clock_spaced": true,
+      "gaps": [
+        5,
+        6,
+        2,
+        3,
+        7,
+        2,
+        3
+      ],
+      "trough_H": [
+        0.0041,
+        0.0011,
+        0.009,
+        0.0677,
+        0.0013,
+        0.0023,
+        0.0658
+      ],
+      "gate_offsets": [
+        -11,
+        -6,
+        0,
+        2,
+        5,
+        12,
+        14,
+        17
+      ],
+      "gate_H_peaks": [
+        5.543,
+        4.7879,
+        6.6725,
+        0.8729,
+        6.6166,
+        6.9176,
+        1.3086,
+        4.5517
+      ],
+      "n_valid_bursts": 1,
+      "n_total_bursts": 1
+    },
+    {
+      "model": "pythia-160m",
+      "seq": "seqB",
+      "n": 999,
+      "depth": 3,
+      "H_first": 1.2410118579864502,
+      "n_gates": 2,
+      "burst_order": 1,
+      "status": "ragged_burst",
+      "is_valid": false,
+      "is_clock_spaced": null,
+      "gaps": [],
+      "trough_H": [],
+      "gate_offsets": [
+        -11,
+        0
+      ],
+      "gate_H_peaks": [
+        2.6959,
+        1.241
+      ],
+      "n_valid_bursts": 0,
+      "n_total_bursts": 0
+    },
+    {
+      "model": "pythia-31m",
+      "seq": "seqB",
+      "n": 999,
+      "depth": 3,
+      "H_first": 4.468606948852539,
+      "n_gates": 10,
+      "burst_order": 10,
+      "status": "burst",
+      "is_valid": true,
+      "is_clock_spaced": true,
+      "gaps": [
+        2,
+        5,
+        4,
+        2,
+        5,
+        2,
+        2,
+        3,
+        5
+      ],
+      "trough_H": [
+        0.0379,
+        0.0025,
+        0.0009,
+        0.0759,
+        0.0066,
+        0.0025,
+        0.0157,
+        0.0696,
+        0.0021
+      ],
+      "gate_offsets": [
+        -13,
+        -11,
+        -6,
+        -2,
+        0,
+        5,
+        7,
+        9,
+        12,
+        17
+      ],
+      "gate_H_peaks": [
+        0.7199,
+        4.6646,
+        3.8469,
+        2.2484,
+        4.4686,
+        4.1875,
+        0.5434,
+        1.333,
+        4.7566,
+        2.4351
+      ],
+      "n_valid_bursts": 1,
+      "n_total_bursts": 1
+    },
+    {
+      "model": "pythia-70m",
+      "seq": "seqC",
+      "n": 9999,
+      "depth": 4,
+      "H_first": 10.165657043457031,
+      "n_gates": 4,
+      "burst_order": 4,
+      "status": "burst",
+      "is_valid": true,
+      "is_clock_spaced": true,
+      "gaps": [
+        5,
+        6,
+        6
+      ],
+      "trough_H": [
+        0.0017,
+        0.0,
+        0.0012
+      ],
+      "gate_offsets": [
+        0,
+        5,
+        11,
+        17
+      ],
+      "gate_H_peaks": [
+        10.1657,
+        9.0408,
+        3.5545,
+        2.792
+      ],
+      "n_valid_bursts": 1,
+      "n_total_bursts": 1
+    },
+    {
+      "model": "pythia-160m",
+      "seq": "seqC",
+      "n": 9999,
+      "depth": 4,
+      "H_first": 6.46135139465332,
+      "n_gates": 2,
+      "burst_order": 1,
+      "status": "ragged_burst",
+      "is_valid": false,
+      "is_clock_spaced": null,
+      "gaps": [],
+      "trough_H": [],
+      "gate_offsets": [
+        0,
+        11
+      ],
+      "gate_H_peaks": [
+        6.4614,
+        3.8005
+      ],
+      "n_valid_bursts": 0,
+      "n_total_bursts": 0
+    }
+  ],
+  "meta": {
+    "THETA_GATE": 0.5,
+    "THETA_PROM": 0.3,
+    "BURST_WINDOW": 10,
+    "CLOCK_WINDOW": 6,
+    "PRE_WIN": 15,
+    "POST_WIN": 20
+  }
+}

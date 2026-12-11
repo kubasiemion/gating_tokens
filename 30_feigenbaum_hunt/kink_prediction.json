@@ -1,0 +1,22 @@
+{
+  "kink_step": 1000,
+  "kink_magnitude": 7.957845088777956,
+  "kink_log10_step": 3.000434077479319,
+  "loss_at_kink": 3.4657617807388306,
+  "kink_raw_step": 8,
+  "acceptance_window_log_decades": 0.5,
+  "acceptance_step_lo": 316,
+  "acceptance_step_hi": 3165,
+  "prediction_date": "2026-06-05",
+  "wandb_runs": [
+    "k70hh3gi",
+    "339s0ka6",
+    "1ena81fo",
+    "318z89xb"
+  ],
+  "percolation_loss_window": [
+    2.3,
+    5.0
+  ],
+  "note": "kink_step is the step where d\u00b2(loss)/d(log_step)\u00b2 is largest within the plausible percolation loss range. If Phase 2 T_dom snap falls within acceptance window, the geometry-pins-the-optimum story has a spine. If carrier appears where loss is already smoothly grinding, the claim weakens to 'passes through' not 'stops at'."
+}

@@ -1,0 +1,296 @@
+{
+  "algebraic_numbers": {
+    "n_runs": 8,
+    "n_informative": 0,
+    "u_park_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "automaton": {
+    "n_runs": 8,
+    "n_informative": 6,
+    "u_park_counts": [
+      3,
+      2,
+      2,
+      2,
+      0,
+      2,
+      2,
+      1
+    ],
+    "mono_rate": 0.5,
+    "mean_amplitude_slope": 0.018614097279192648,
+    "mean_positive_step_frac": 0.5,
+    "committed_floor_mean": 0.32712128157130893,
+    "committed_floor_sd": 0.10970838406048292,
+    "u_seq_examples": [
+      [
+        0.5059967499088489,
+        0.5305283320078059,
+        0.5331697085097045
+      ],
+      [
+        0.5235501870372512,
+        0.5108712615801072
+      ],
+      [
+        0.5360810992809278,
+        0.5306072519056414
+      ]
+    ]
+  },
+  "cauchy": {
+    "n_runs": 8,
+    "n_informative": 0,
+    "u_park_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "discovery": {
+    "n_runs": 8,
+    "n_informative": 6,
+    "u_park_counts": [
+      0,
+      3,
+      2,
+      1,
+      2,
+      2,
+      2,
+      3
+    ],
+    "mono_rate": 0.3333333333333333,
+    "mean_amplitude_slope": 0.014215324260248137,
+    "mean_positive_step_frac": 0.5,
+    "committed_floor_mean": 0.31778787402162173,
+    "committed_floor_sd": 0.03203336566545456,
+    "u_seq_examples": [
+      [
+        0.5346240757950224,
+        0.5679458180434073,
+        0.5663527253684696
+      ],
+      [
+        0.5384364887377162,
+        0.5137869625621032
+      ],
+      [
+        0.5056642665891583,
+        0.5398809723997852
+      ]
+    ]
+  },
+  "entropy": {
+    "n_runs": 8,
+    "n_informative": 0,
+    "u_park_counts": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "euler": {
+    "n_runs": 8,
+    "n_informative": 1,
+    "u_park_counts": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2,
+      1
+    ],
+    "mono_rate": 1.0,
+    "mean_amplitude_slope": 0.0934555229592466,
+    "mean_positive_step_frac": 1.0,
+    "committed_floor_mean": 0.1986186873224209,
+    "committed_floor_sd": 0.12525801787229832,
+    "u_seq_examples": [
+      [
+        0.521773417007847,
+        0.6152289399670937
+      ]
+    ]
+  },
+  "godel_gradient": {
+    "n_runs": 8,
+    "n_informative": 2,
+    "u_park_counts": [
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      4,
+      1
+    ],
+    "mono_rate": 1.0,
+    "mean_amplitude_slope": 0.031491471643691954,
+    "mean_positive_step_frac": 1.0,
+    "committed_floor_mean": 0.3071806212897288,
+    "committed_floor_sd": 0.05478130096592232,
+    "u_seq_examples": [
+      [
+        0.5502642307858432,
+        0.5717606762538306
+      ],
+      [
+        0.393732946030019,
+        0.5176165409704305,
+        0.5183178162968717,
+        0.531787513652527
+      ]
+    ]
+  },
+  "k33_spanning": {
+    "n_runs": 8,
+    "n_informative": 0,
+    "u_park_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "parrots": {
+    "n_runs": 8,
+    "n_informative": 1,
+    "u_park_counts": [
+      3,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "mono_rate": 0.0,
+    "mean_amplitude_slope": -0.013928427130090272,
+    "mean_positive_step_frac": 0.5,
+    "committed_floor_mean": 0.3407871519314991,
+    "committed_floor_sd": 0.08581136583851301,
+    "u_seq_examples": [
+      [
+        0.5426819811462902,
+        0.509153174584434,
+        0.5148251268861094
+      ]
+    ]
+  },
+  "riemann_dnn": {
+    "n_runs": 8,
+    "n_informative": 7,
+    "u_park_counts": [
+      3,
+      3,
+      1,
+      2,
+      2,
+      3,
+      2,
+      2
+    ],
+    "mono_rate": 0.42857142857142855,
+    "mean_amplitude_slope": 0.005780303521153489,
+    "mean_positive_step_frac": 0.5,
+    "committed_floor_mean": 0.2627346424824792,
+    "committed_floor_sd": 0.06709706428614615,
+    "u_seq_examples": [
+      [
+        0.5280431749998853,
+        0.559605698920771,
+        0.5420696727280951
+      ],
+      [
+        0.5243721989666317,
+        0.5784768973768255,
+        0.6199775435619284
+      ],
+      [
+        0.555511780046583,
+        0.5534334755259411
+      ]
+    ]
+  },
+  "shannon_hartley": {
+    "n_runs": 8,
+    "n_informative": 1,
+    "u_park_counts": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "mono_rate": 1.0,
+    "mean_amplitude_slope": 0.020034085038838304,
+    "mean_positive_step_frac": 1.0,
+    "committed_floor_mean": 0.2504313678503111,
+    "committed_floor_sd": 0.16467993229125516,
+    "u_seq_examples": [
+      [
+        0.5087724508427428,
+        0.5288065358815812
+      ]
+    ]
+  },
+  "symmetric_matrix": {
+    "n_runs": 8,
+    "n_informative": 0,
+    "u_park_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "torus": {
+    "n_runs": 8,
+    "n_informative": 0,
+    "u_park_counts": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

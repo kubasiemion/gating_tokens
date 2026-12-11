@@ -1,0 +1,34 @@
+{
+  "name": "seqC",
+  "structural_sweeps": {
+    "9999": {
+      "depth": 4,
+      "temps": {
+        "0.1": {
+          "p_correct": 0.0,
+          "h_eff_mean": 0.0004993972834199667,
+          "committed_run_mean": 5.0,
+          "committed_run_std": 0.0
+        },
+        "0.5": {
+          "p_correct": 0.0,
+          "h_eff_mean": 0.49364280700683594,
+          "committed_run_mean": 5.333333333333333,
+          "committed_run_std": 1.534781924429512
+        },
+        "1.0": {
+          "p_correct": 0.03333333333333333,
+          "h_eff_mean": 2.314182758331299,
+          "committed_run_mean": 4.8,
+          "committed_run_std": 1.9731531449264992
+        },
+        "2.0": {
+          "p_correct": 0.03333333333333333,
+          "h_eff_mean": 9.199976921081543,
+          "committed_run_mean": 1.6,
+          "committed_run_std": 1.9933221850301406
+        }
+      }
+    }
+  }
+}
